@@ -4,7 +4,7 @@ template = "xmas-movie-page.html"
 description = "In contemporary London, miserly British-Indian businessman Eshan Sood is compelled by three ghosts to reflect on his life and to consider the needs of those around him."
 
 [taxonomies]
-xmas_genres = ["Fantasy", "Comedy", "Drama"]
+xmas_genres = ["Fantasy", "Comedy", "Drama", "A Christmas Carol"]
 xmas_decades = ["2020s"]
 
 [extra]
