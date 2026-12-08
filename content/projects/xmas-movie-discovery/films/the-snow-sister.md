@@ -1,0 +1,23 @@
++++
+title = "The Snow Sister"
+template = "xmas-movie-page.html"
+description = "A young boy whose grieving family has forgotten about Christmas forms an unexpected, healing bond with a bubbly girl full of holiday spirit."
+
+[taxonomies]
+xmas_genres = ["Fantasy", "Family", "Adventure", "Drama", "Global"]
+
+[extra]
+film_url = "https://letterboxd.com/film/the-snow-sister/"
+tmdb_type = "movie"
+tmdb_id = "1365044"
+tmdb_poster_path = "/ArMZ9DEw3ajkLYNmj3iXdveO9oQ.jpg"
+year = 2024
+director = "Cecilie A. Mosli"
+runtime = 98
+countries = ["Norway"]
+original_language = "Norwegian"
+spoken_languages = ["Norwegian"]
+average_rating = 3.4
+cast = ["Mudit Gupta", "Celina Meyer Hovland", "Jan Sælid", "Sampda Sharma", "Gunnar Eiriksson", "Advika Bal", "Ole Steinkjer Øyen", "Nemi Wiklund", "Heidi Goldmann", "Jane Kelly"]
+cast_count = 28
++++

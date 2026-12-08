@@ -1,0 +1,23 @@
++++
+title = "Feeders 2: Slay Bells"
+template = "xmas-movie-page.html"
+description = "Aliens invade Earth over the Christmas holidays, and it's up to Santa Claus and his elves to save the world."
+
+[taxonomies]
+xmas_genres = ["Comedy", "Horror", "Science Fiction"]
+
+[extra]
+film_url = "https://letterboxd.com/film/feeders-2-slay-bells/"
+tmdb_type = "movie"
+tmdb_id = "146138"
+tmdb_poster_path = "/9m4Z9K34UjdS4py6xCcaFcv3BbW.jpg"
+year = 1998
+director = "John Polonia, Mark Polonia"
+runtime = 72
+countries = ["United States"]
+original_language = "English"
+spoken_languages = ["English"]
+average_rating = 2.47
+cast = ["Mark Polonia", "Maria Davis", "Courtney Polonia", "Anthony Thomas", "Jon McBride", "Todd Carpenter", "Gale Largey", "Patricia McBride", "Bob Dennis", "Todd Michael Smith"]
+cast_count = 13
++++

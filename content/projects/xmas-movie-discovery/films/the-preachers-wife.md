@@ -1,0 +1,23 @@
++++
+title = "The Preacher's Wife"
+template = "xmas-movie-page.html"
+description = "Good-natured Reverend Henry Biggs finds that his marriage to choir mistress Julia is flagging, due to his constant absence caring for the deprived neighborhood they live in. On top of all this, his church is coming under threat from property developer Joe Hamilton. In desperation, Biggs prays to God for help – which arrives in the form of an angel named Dudley."
+
+[taxonomies]
+xmas_genres = ["Family", "Fantasy", "Drama", "Comedy", "Romance"]
+
+[extra]
+film_url = "https://letterboxd.com/film/the-preachers-wife/"
+tmdb_type = "movie"
+tmdb_id = "21539"
+tmdb_poster_path = "/z1mU4g9poAgoDQRNLcfNdj3iiMs.jpg"
+year = 1996
+director = "Penny Marshall"
+runtime = 123
+countries = ["United States"]
+original_language = "English"
+spoken_languages = ["English", "Hausa", "Spanish"]
+average_rating = 3.2
+cast = ["Denzel Washington", "Whitney Houston", "Courtney B. Vance", "Gregory Hines", "Jenifer Lewis", "Loretta Devine", "Paul Bates", "Justin Pierre Edmund", "Lionel Richie", "Victor Williams"]
+cast_count = 56
++++

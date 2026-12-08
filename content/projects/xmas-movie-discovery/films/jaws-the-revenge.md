@@ -1,0 +1,23 @@
++++
+title = "Jaws: The Revenge"
+template = "xmas-movie-page.html"
+description = "After another deadly shark attack, Ellen Brody decides she has had enough of New England's Amity Island and moves to the Caribbean to join her son, Michael, and his family. But a great white shark has followed her there, hungry for more lives."
+
+[taxonomies]
+xmas_genres = ["Adventure", "Thriller", "Horror"]
+
+[extra]
+film_url = "https://letterboxd.com/film/jaws-the-revenge/"
+tmdb_type = "movie"
+tmdb_id = "580"
+tmdb_poster_path = "/ebYw9tR0iqBzDGA6HVBhtd2xJM3.jpg"
+year = 1987
+director = "Joseph Sargent"
+runtime = 89
+countries = ["United States"]
+original_language = "English"
+spoken_languages = ["English"]
+average_rating = 1.57
+cast = ["Lorraine Gary", "Lance Guest", "Mario Van Peebles", "Michael Caine", "Karen Young", "Judith Barsi", "Lynn Whitfield", "Mitchell Anderson", "Jay Mello", "Cedric Scott"]
+cast_count = 30
++++

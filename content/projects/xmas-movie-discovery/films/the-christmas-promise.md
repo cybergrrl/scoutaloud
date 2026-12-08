@@ -1,0 +1,23 @@
++++
+title = "The Christmas Promise"
+template = "xmas-movie-page.html"
+description = "Nicole learns to deal with grief, with the help of her grandfather and a carpenter she hires to renovate the home that was once meant for her and her fiancé."
+
+[taxonomies]
+xmas_genres = ["TV Movie", "Romance", "Drama", "Hallmark"]
+
+[extra]
+film_url = "https://letterboxd.com/film/the-christmas-promise/"
+tmdb_type = "movie"
+tmdb_id = "874147"
+tmdb_poster_path = "/cXLcwofSyioqmFdgya4utrt0zsd.jpg"
+year = 2021
+director = "Fred Gerber"
+runtime = 84
+countries = ["Canada", "United States"]
+original_language = "English"
+spoken_languages = ["English"]
+average_rating = 3.01
+cast = ["Torrey DeVitto", "Dylan Bruce", "Patrick Duffy", "Giles Panton", "Matthew James Dowden", "Karen Holness", "Jarod Joseph", "Tara Wilson", "Tristan Shire", "Jesse Moss"]
+cast_count = 19
++++
