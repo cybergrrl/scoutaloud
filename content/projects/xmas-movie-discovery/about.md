@@ -11,33 +11,39 @@ To build the database, I used many user-lists from [Letterboxd.com](https://lett
 
 - it is about Christmas directly (for example *A Christmas Carol*) or
 - it plays out entirely or mostly over the Christmasor mostly over the Christmasor mostly over the Christmas season (for example *Die Hard*) or
-- pivotal scenes of the film are set at Christmas (for example *Little Women*)
+- sometimes I will be generous and count a movie where pivotal scenes of the film are set at Christmas (for example *Little Women*) 
 
 Just having a random scene with a Christmas tree or a Santa in the background is not enough. Having a Christmas release date is also not enough. And being a popular watch over the holiday season definitely does not count (good-bye *Harry Potter* films).
 
 ## Attribution
 
-The information displayed for each film has been taken from [Letterboxd.com](https://letterboxd.com) (text content); the film posters come directly from [TMDB](https://www.themoviedb.org/). 
+The information displayed for each film has been taken from [Letterboxd.com](https://letterboxd.com) (rating); and [TMDB](https://www.themoviedb.org/) (the rest). 
 
 <div class="tmdb-attribution">
 
 ![TMDB Logo](/projects/xmas-movie-discovery/TMDB-logo.svg)
 
-*To obtain the posters, the TMDB API was used but this site is not endorsed, certified, or otherwise approved by TMDB.*
+*The TMDB API was used but this site is not endorsed, certified, or otherwise approved by TMDB.*
 
 </div>
 
 I would like to thank all the folks over on Letterboxd who created Christmas movie lists.
-I would also like to thank the owners of the following two github repositories as well as the other contributors - their code enabled me to scrape the lists of Christmas movies to build my database: [L-Dot](https://github.com/L-Dot/Letterboxd-list-scraper) and [cjpeterson](https://github.com/cjpeterson/Letterboxd-list-scraper/tree/master).
 
 Thanks also to [Toby](https://codepen.io/tobyj) on codepen who created the [twinkling christmas lights](https://codepen.io/tobyj/pen/QjvEex) on which i based my own adapted lights.
 
 ## How I built the app
 
 To build the database, I first identified many Christmas movie lists on Letterboxd. 
-I used the scripts mentioned above to scrape those lists. 
-I had to edit the scripts a bit too because I needed specific information moving forward, for example to get the link to TMDB.
-Then i wrote a number of Python scripts to enrich the data further: 
-- I added more genres (no Christmas move genre list is complete without "Hallmark" or "A Christmas Carol", right?)
-- I added a movie poster link (by use of the TMDB API)
-And finally, I used a Python script to create all the film pages for my app.
+
+I used python scripts to scrape those lists and get ratings and TMDB ID.
+
+I used the TMDB API to get all the rest of the information displayed for each film, including poster, cast (top 10), description and more.
+
+I enriched the data by adding more genres (no Christmas movie genre list is complete without "Hallmark", right? There are more, have fun discovering them.)
+
+Finally, I used a Python script to create markdown files for my static site.
+
+To enable search and sorting, I had to add some Javascript too.
+
+## Last updated
+8 Dec 2026
