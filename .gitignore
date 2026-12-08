@@ -25,3 +25,6 @@ yarn-error.log
 # Other temp files
 *.log
 *.tmp
+
+# Private notes
+XMAS_IDEAS.md
