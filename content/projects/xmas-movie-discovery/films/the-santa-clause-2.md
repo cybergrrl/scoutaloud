@@ -5,6 +5,7 @@ description = "Better watch out! The big guy in red is coming to town once again
 
 [taxonomies]
 xmas_genres = ["Fantasy", "Comedy", "Family"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-santa-clause-2/"

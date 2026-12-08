@@ -5,6 +5,7 @@ description = "Christmas has arrived. As a little girl and her parents enter the
 
 [taxonomies]
 xmas_genres = ["Animation", "Fantasy", "Global"]
+xmas_decades = ["1940s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-christmas-dream/"

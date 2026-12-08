@@ -5,6 +5,7 @@ description = "A young boy whose grieving family has forgotten about Christmas f
 
 [taxonomies]
 xmas_genres = ["Fantasy", "Family", "Adventure", "Drama", "Global"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-snow-sister/"

@@ -5,6 +5,7 @@ description = "An old-time movie-star singer/ hoofer rebonds with his estranged 
 
 [taxonomies]
 xmas_genres = ["Drama", "TV Movie", "Comedy", "Hallmark"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-grandpa-for-christmas/"

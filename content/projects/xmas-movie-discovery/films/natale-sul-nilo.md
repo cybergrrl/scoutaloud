@@ -5,6 +5,7 @@ description = "A womanizing lawyer follows his wife and son to a trip to Egypt i
 
 [taxonomies]
 xmas_genres = ["Comedy", "Global"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/natale-sul-nilo/"

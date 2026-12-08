@@ -5,6 +5,7 @@ description = "The multi-millionaire Eduard Schlüter takes part under the name 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Global"]
+xmas_decades = ["1950s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/three-men-in-the-snow/"

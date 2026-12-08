@@ -5,6 +5,7 @@ description = "The King is Born is a video classic about the birth of Jesus base
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "Drama"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-king-is-born/"

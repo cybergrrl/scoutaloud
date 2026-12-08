@@ -5,6 +5,7 @@ description = "Vera Parks, an overly intense and demanding Broadway director, ge
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Family", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-pageant/"

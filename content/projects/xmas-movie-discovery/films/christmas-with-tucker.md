@@ -5,6 +5,7 @@ description = "While coming to terms with his dad's recent passing in a tractor 
 
 [taxonomies]
 xmas_genres = ["Drama", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-with-tucker/"

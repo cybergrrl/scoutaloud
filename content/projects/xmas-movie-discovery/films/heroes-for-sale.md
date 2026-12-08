@@ -5,6 +5,7 @@ description = "World War I veteran Tom Holmes is marked by the unbearable suffer
 
 [taxonomies]
 xmas_genres = ["Drama", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/heroes-for-sale/"

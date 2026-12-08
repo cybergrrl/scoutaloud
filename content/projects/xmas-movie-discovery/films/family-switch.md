@@ -5,6 +5,7 @@ description = "When the Walker family members switch bodies with each other duri
 
 [taxonomies]
 xmas_genres = ["Comedy", "Fantasy", "Family"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/family-switch/"

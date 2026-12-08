@@ -5,6 +5,7 @@ description = "Kirk is enjoying the annual Christmas party extravaganza thrown b
 
 [taxonomies]
 xmas_genres = ["Comedy"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/saving-christmas/"

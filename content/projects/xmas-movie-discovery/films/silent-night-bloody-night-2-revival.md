@@ -5,6 +5,7 @@ description = "After a death in the family, siblings Angelica and James Zacherly
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/silent-night-bloody-night-2-revival/"

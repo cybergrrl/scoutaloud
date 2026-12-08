@@ -5,6 +5,7 @@ description = "When a snowstorm cancels her flight, Cassidy joins two siblings o
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Comedy", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/miles-to-christmas/"

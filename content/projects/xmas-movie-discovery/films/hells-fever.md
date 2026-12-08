@@ -5,6 +5,7 @@ description = "Christmas time. A group of students steal a considerable amount o
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/hells-fever/"

@@ -5,6 +5,7 @@ description = "The entire family stays at Dave and Sandy's home for the holidays
 
 [taxonomies]
 xmas_genres = ["Comedy", "Family"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-dog-for-christmas/"

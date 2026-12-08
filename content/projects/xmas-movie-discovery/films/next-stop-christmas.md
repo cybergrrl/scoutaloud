@@ -5,6 +5,7 @@ description = "Angie wonders what her life would be like if she had married a fo
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Fantasy", "Drama", "Romance", "Comedy", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/next-stop-christmas/"

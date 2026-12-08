@@ -5,6 +5,7 @@ description = "After being kidnapped and escaping, young drummer boy Aaron searc
 
 [taxonomies]
 xmas_genres = ["Animation", "Drama", "Family", "TV Movie"]
+xmas_decades = ["1960s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-little-drummer-boy/"

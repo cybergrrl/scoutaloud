@@ -5,6 +5,7 @@ description = "Dating expert Chelsey is determined to break her so-called “cur
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/second-chance-holiday/"

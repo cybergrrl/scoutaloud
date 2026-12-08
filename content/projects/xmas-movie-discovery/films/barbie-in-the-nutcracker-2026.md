@@ -5,6 +5,7 @@ description = "Barbie “Brooklyn” Roberts steps into the role of the Sugarplu
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "Fantasy", "Adventure"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/barbie-in-the-nutcracker-2026/"

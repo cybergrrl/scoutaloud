@@ -5,6 +5,7 @@ description = "When four generations of the Cooper clan come together for their 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Family", "Drama", "Queer"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/love-the-coopers/"

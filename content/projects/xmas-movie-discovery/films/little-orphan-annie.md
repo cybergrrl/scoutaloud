@@ -5,6 +5,7 @@ description = "Millionaire Daddy Warbucks goes bust in the Great Depression and 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/little-orphan-annie/"

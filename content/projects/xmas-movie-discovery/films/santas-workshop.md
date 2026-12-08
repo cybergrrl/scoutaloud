@@ -5,6 +5,7 @@ description = "Santa's little helpers must hurry to finish the toys before Chris
 
 [taxonomies]
 xmas_genres = ["Animation", "Comedy", "Fantasy", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/santas-workshop/"

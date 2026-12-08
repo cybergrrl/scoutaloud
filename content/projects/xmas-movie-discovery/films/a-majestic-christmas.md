@@ -5,6 +5,7 @@ description = "Christmas in the charming town of Briar Falls will be bittersweet
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Drama", "Romance", "Comedy", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-majestic-christmas/"

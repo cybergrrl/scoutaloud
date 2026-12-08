@@ -5,6 +5,7 @@ description = "Prince Alexander of Fredonia escapes to a cozy inn hoping to expe
 
 [taxonomies]
 xmas_genres = ["Romance", "Royal Christmas"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-royal-christmas-manor/"

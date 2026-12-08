@@ -5,6 +5,7 @@ description = "A plucky young Jewish boy traverses the globe on a quest to warm 
 
 [taxonomies]
 xmas_genres = ["Comedy"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-kitten-for-hitler/"

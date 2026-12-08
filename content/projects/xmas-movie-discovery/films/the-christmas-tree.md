@@ -5,6 +5,7 @@ description = "A story about a forming friendship between an elderly nun, Sister
 
 [taxonomies]
 xmas_genres = ["Drama", "Family", "TV Movie"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-tree/"

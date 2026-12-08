@@ -5,6 +5,7 @@ description = "Cubby Bear sneaks into the Roxy Opera House on its opening night 
 
 [taxonomies]
 xmas_genres = ["Animation", "Comedy", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/opening-night-1932/"

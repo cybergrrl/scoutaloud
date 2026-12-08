@@ -5,6 +5,7 @@ description = "It's Christmas Eve and Tori just wants to get drunk and party, bu
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-bloody-christmas/"

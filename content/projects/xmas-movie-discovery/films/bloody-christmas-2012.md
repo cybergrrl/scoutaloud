@@ -5,6 +5,7 @@ description = "In a small town Police are in search for a child murderer. Meanwh
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/bloody-christmas-2012/"

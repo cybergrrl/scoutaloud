@@ -5,6 +5,7 @@ description = "Recently divorced Melanie brings her son to a remote island for C
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Drama", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/navigating-christmas/"

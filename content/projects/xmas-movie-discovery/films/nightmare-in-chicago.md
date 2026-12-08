@@ -5,6 +5,7 @@ description = "The story of a serial killer known as \"Georgie Porgie.\" The Chi
 
 [taxonomies]
 xmas_genres = ["Crime", "Drama", "TV Movie"]
+xmas_decades = ["1960s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/nightmare-in-chicago/"

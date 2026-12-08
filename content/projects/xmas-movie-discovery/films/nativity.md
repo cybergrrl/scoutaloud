@@ -5,6 +5,7 @@ description = "Paul, charged with directing his school's Nativity play, falsely 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Family"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/nativity/"

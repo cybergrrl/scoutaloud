@@ -5,6 +5,7 @@ description = "Fred is cast as Ebenezer Scrooge in a stage adaption of the class
 
 [taxonomies]
 xmas_genres = ["Animation", "Comedy", "Family", "TV Movie"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-flintstones-christmas-carol/"

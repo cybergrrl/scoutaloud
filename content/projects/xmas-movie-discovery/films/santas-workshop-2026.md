@@ -5,6 +5,7 @@ description = "Nine-year-old Mari is really looking forward to Christmas. Her jo
 
 [taxonomies]
 xmas_genres = ["Comedy", "Family", "Animation"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/santas-workshop-2026/"

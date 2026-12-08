@@ -5,6 +5,7 @@ description = "The radical new take on Dickens’ classic seeks both to exhume t
 
 [taxonomies]
 xmas_genres = ["Drama", "Animation", "Fantasy", "A Christmas Carol"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-christmas-carol-2020/"

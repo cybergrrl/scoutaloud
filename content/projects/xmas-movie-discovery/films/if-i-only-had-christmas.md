@@ -5,6 +5,7 @@ description = "At Christmas, a cheerful publicist teams up with a cynical busine
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/if-i-only-had-christmas/"

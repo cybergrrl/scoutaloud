@@ -5,6 +5,7 @@ description = "A young romance author leaves New York City after her novel is pa
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Drama", "Mystery"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/letters-this-christmas/"

@@ -5,6 +5,7 @@ description = "When a mysterious antique menorah transports Hannah to different 
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Comedy", "Drama", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/eight-nights-for-love/"

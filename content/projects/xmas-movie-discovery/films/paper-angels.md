@@ -5,6 +5,7 @@ description = "An abused wife leaves her alcoholic husband and moves with her ch
 
 [taxonomies]
 xmas_genres = ["Drama", "TV Movie"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/paper-angels/"

@@ -5,6 +5,7 @@ description = "A 30-year-old slacker who lives with his mother finds his life tu
 
 [taxonomies]
 xmas_genres = ["Drama", "Comedy", "Romance"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/101-reykjavik/"

@@ -5,6 +5,7 @@ description = "A mid-level corporate employee finds out he’s not getting the C
 
 [taxonomies]
 xmas_genres = ["Horror", "Thriller", "TV Movie"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-nasty-piece-of-work/"

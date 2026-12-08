@@ -5,6 +5,7 @@ description = "A photographer uses his cash prize to anonymously give gifts, spa
 
 [taxonomies]
 xmas_genres = ["Drama", "TV Movie"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/12-days-of-giving/"

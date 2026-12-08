@@ -5,6 +5,7 @@ description = "When Santa's helper La Befana falls ill and must take off a Chris
 
 [taxonomies]
 xmas_genres = ["Family", "Animation", "Fantasy", "Global"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/how-the-toys-saved-christmas/"

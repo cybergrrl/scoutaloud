@@ -5,6 +5,7 @@ description = "Looking for a fresh angle to her book on relationships, Merry hea
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance", "Drama", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/tis-the-season-to-be-merry/"

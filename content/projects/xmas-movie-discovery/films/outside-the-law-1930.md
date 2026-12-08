@@ -5,6 +5,7 @@ description = "Fingers O'Dell is planning a half-million bank robbery in gang bo
 
 [taxonomies]
 xmas_genres = ["Crime", "Drama", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/outside-the-law-1930/"

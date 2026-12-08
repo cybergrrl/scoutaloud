@@ -5,6 +5,7 @@ description = "After her life in New York unexpectedly falls apart, powerhouse s
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/heart-of-the-holidays/"

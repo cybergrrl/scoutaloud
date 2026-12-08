@@ -5,6 +5,7 @@ description = "To inherit her father's company, socialite Ellen must first visit
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-inheritance/"

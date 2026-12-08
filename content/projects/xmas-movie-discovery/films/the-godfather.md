@@ -5,6 +5,7 @@ description = "Spanning the years 1945 to 1955, a chronicle of the fictional Ita
 
 [taxonomies]
 xmas_genres = ["Drama", "Crime"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-godfather/"

@@ -5,6 +5,7 @@ description = "A widower named Baldy (Karl Maka) longs for his lovely neighbor, 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance", "Global"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/merry-christmas-1984/"

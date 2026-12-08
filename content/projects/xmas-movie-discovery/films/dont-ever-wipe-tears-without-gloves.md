@@ -5,6 +5,7 @@ description = "Based on the Sweden novelist Jonas Gardell's novel Love, the stor
 
 [taxonomies]
 xmas_genres = ["Drama", "Queer"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/dont-ever-wipe-tears-without-gloves/"

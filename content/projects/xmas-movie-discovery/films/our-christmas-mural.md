@@ -5,6 +5,7 @@ description = "When single mom Olivia is secretly entered into a mural contest b
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance", "Drama", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/our-christmas-mural/"

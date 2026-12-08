@@ -5,6 +5,7 @@ description = "A 1923 version of the Charles Dickens classic with Russell Thornd
 
 [taxonomies]
 xmas_genres = ["A Christmas Carol"]
+xmas_decades = ["Before 1930"]
 
 [extra]
 film_url = "https://letterboxd.com/film/scrooge-1923/"

@@ -5,6 +5,7 @@ description = "A man investigates the grisly crimes that occurred in a former in
 
 [taxonomies]
 xmas_genres = ["Thriller", "Horror", "Mystery"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/night-of-the-dark-full-moon/"

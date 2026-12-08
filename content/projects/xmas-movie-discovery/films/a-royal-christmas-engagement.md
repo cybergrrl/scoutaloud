@@ -5,6 +5,7 @@ description = "A Manhattan ad agency boss, John Holiday, entrusts Lauren to deli
 
 [taxonomies]
 xmas_genres = ["Family", "Romance", "TV Movie", "Royal Christmas"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-royal-christmas-engagement/"

@@ -5,6 +5,7 @@ description = "Convinced that Santa Claus exists, one little boy asks him for th
 
 [taxonomies]
 xmas_genres = ["Comedy", "Family", "Global"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/my-very-own-santa-claus/"

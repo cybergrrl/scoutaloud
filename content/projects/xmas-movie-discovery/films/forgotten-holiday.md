@@ -5,6 +5,7 @@ description = "When Rob surprises Kathryn with a pre-Christmas proposal, her fea
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Comedy", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/forgotten-holiday/"

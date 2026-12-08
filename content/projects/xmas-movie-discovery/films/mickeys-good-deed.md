@@ -5,6 +5,7 @@ description = "Mickey is playing Christmas carols on a standup bass for change. 
 
 [taxonomies]
 xmas_genres = ["Animation", "Comedy", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/mickeys-good-deed/"

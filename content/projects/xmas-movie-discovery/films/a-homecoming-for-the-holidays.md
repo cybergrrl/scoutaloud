@@ -5,6 +5,7 @@ description = "Country singer Charlotte is home for the holidays and brother Rya
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-homecoming-for-the-holidays/"

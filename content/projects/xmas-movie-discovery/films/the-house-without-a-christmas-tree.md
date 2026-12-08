@@ -5,6 +5,7 @@ description = "A young girl named Addie, living in Nebraska in 1946 wants nothin
 
 [taxonomies]
 xmas_genres = ["Drama", "Family", "TV Movie"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-house-without-a-christmas-tree/"

@@ -5,6 +5,7 @@ description = "When a no-nonsense bodyguard is assigned to protect a charming ac
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/guarding-stars/"

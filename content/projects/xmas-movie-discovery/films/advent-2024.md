@@ -5,6 +5,7 @@ description = "A girl comes across a cursed advent calendar, and plays a game ag
 
 [taxonomies]
 xmas_genres = ["Horror", "Thriller", "Drama"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/advent-2024/"

@@ -5,6 +5,7 @@ description = "Young sweethearts Billy and Kate move to the Big Apple, land jobs
 
 [taxonomies]
 xmas_genres = ["Comedy", "Horror", "Fantasy"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/gremlins-2-the-new-batch/"

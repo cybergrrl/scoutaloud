@@ -5,6 +5,7 @@ description = "A couple spends their first Christmas together, but their holiday
 
 [taxonomies]
 xmas_genres = ["Horror", "Comedy", "Fantasy"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/krampus-2015/"

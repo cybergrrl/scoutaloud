@@ -5,6 +5,7 @@ description = "Malik and Jada are drowning in debt to a merciless drug dealer na
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/elf-in-the-hood/"

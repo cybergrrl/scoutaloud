@@ -5,6 +5,7 @@ description = "An American family fulfills their dream of moving back to their r
 
 [taxonomies]
 xmas_genres = ["Horror", "Comedy", "Fantasy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/theres-something-in-the-barn/"

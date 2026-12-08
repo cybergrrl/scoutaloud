@@ -5,6 +5,7 @@ description = "Eight-year-old Kevin McCallister makes the most of the situation 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Family"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/home-alone/"

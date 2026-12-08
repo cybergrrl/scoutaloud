@@ -5,6 +5,7 @@ description = "Sayuri Honda (Miki Nakatani) claims she has no interests in love 
 
 [taxonomies]
 xmas_genres = ["Drama", "Romance", "Comedy", "Global"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-on-july-24th-avenue/"

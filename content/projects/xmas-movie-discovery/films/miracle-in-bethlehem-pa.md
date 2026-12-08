@@ -5,6 +5,7 @@ description = "Successful Mary Ann Brubeck adopts a daughter right before Christ
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Drama", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/miracle-in-bethlehem-pa/"

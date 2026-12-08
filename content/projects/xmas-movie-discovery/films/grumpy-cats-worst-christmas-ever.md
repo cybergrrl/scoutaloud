@@ -5,6 +5,7 @@ description = "A lonely cat living in a mall pet shop has a sour outlook on life
 
 [taxonomies]
 xmas_genres = ["Comedy", "Family", "TV Movie"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/grumpy-cats-worst-christmas-ever/"

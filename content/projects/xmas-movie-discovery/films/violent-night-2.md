@@ -5,6 +5,7 @@ description = "When Santa forgets the true meaning of Christmas, he finds himsel
 
 [taxonomies]
 xmas_genres = ["Action", "Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/violent-night-2/"

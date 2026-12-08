@@ -5,6 +5,7 @@ description = "Christmas is supposed to be a magical time, but instead it’s di
 
 [taxonomies]
 xmas_genres = ["Animation", "Global"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-downfall-of-santa-claus/"

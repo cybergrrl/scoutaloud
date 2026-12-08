@@ -5,6 +5,7 @@ description = "A murder victim reaches out from beyond the grave in an attempt t
 
 [taxonomies]
 xmas_genres = ["Horror", "Crime", "Thriller", "Mystery"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-oracle/"

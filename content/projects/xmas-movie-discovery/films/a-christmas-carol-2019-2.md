@@ -5,6 +5,7 @@ description = "Christmas in Dickensian London. Curmudgeon Ebenezer Scrooge is vi
 
 [taxonomies]
 xmas_genres = ["Drama", "Science Fiction", "Horror", "A Christmas Carol"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-christmas-carol-2019-2/"

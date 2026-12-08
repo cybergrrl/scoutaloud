@@ -5,6 +5,7 @@ description = "This is a musical version of Charles Dickens' \"A Christmas Carol
 
 [taxonomies]
 xmas_genres = ["Fantasy", "Drama", "Family", "TV Movie", "Music", "A Christmas Carol", "Musical"]
+xmas_decades = ["1950s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-stingiest-man-in-town-1956/"

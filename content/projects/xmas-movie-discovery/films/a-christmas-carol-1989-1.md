@@ -5,6 +5,7 @@ description = "Here's one Christmas Carol that's not a lot of humbug. It's the c
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "A Christmas Carol"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-christmas-carol-1989-1/"

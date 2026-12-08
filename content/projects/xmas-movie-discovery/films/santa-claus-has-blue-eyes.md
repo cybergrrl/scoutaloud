@@ -5,6 +5,7 @@ description = "Daniel needs some money to buy a duffle coat that is in fashion, 
 
 [taxonomies]
 xmas_genres = ["Drama", "Global"]
+xmas_decades = ["1960s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/santa-claus-has-blue-eyes/"

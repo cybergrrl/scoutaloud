@@ -5,6 +5,7 @@ description = "A struggling chef living in a trendy New York borough, Jessica to
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Royal Christmas"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-christmas-princess/"

@@ -5,6 +5,7 @@ description = "Locked in a school closet during Halloween 1962, young Frank witn
 
 [taxonomies]
 xmas_genres = ["Mystery", "Horror", "Thriller"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/lady-in-white/"

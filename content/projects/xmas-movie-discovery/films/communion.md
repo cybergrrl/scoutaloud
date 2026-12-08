@@ -5,6 +5,7 @@ description = "A novelist's wife and son see him changed by an apparent encounte
 
 [taxonomies]
 xmas_genres = ["Drama", "Horror", "Science Fiction", "Thriller"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/communion/"

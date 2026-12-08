@@ -5,6 +5,7 @@ description = "While settling his father’s estate, Finn Conrad becomes suspici
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Drama", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-bramble-house-christmas/"

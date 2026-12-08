@@ -5,6 +5,7 @@ description = "A young orphan, Stephen, is sent to go and live with his strange,
 
 [taxonomies]
 xmas_genres = ["Horror", "Mystery", "TV Movie"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/lost-hearts/"

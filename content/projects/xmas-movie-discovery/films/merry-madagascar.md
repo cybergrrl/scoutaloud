@@ -5,6 +5,7 @@ description = "While trapped on the island of Madagascar, the Central Park Zoo e
 
 [taxonomies]
 xmas_genres = ["Animation", "Family"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/merry-madagascar/"

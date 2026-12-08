@@ -5,6 +5,7 @@ description = "Three stupid cowboys are lost in the woods without any food on th
 
 [taxonomies]
 xmas_genres = ["Western", "Horror"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/chowboys-an-american-folktale/"

@@ -5,6 +5,7 @@ description = "Rebecca must throw the company holiday party with office rival, C
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark", "Hanukkah"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/double-holiday/"

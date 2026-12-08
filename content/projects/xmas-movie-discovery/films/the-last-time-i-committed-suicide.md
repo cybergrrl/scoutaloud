@@ -5,6 +5,7 @@ description = "Neal Cassady is living the beat life during the 1940s, working at
 
 [taxonomies]
 xmas_genres = ["Drama"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-last-time-i-committed-suicide/"

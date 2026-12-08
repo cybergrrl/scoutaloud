@@ -5,6 +5,7 @@ description = "The infamous Camp Blackwood has a new owner intent on leaving its
 
 [taxonomies]
 xmas_genres = ["Horror", "Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/camp-blood-christmas/"

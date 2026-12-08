@@ -5,6 +5,7 @@ description = "Sam the snowman tells us the story of a young red-nosed reindeer 
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "Adventure", "Fantasy", "Musical"]
+xmas_decades = ["1960s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/rudolph-the-red-nosed-reindeer/"

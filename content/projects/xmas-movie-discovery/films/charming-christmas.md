@@ -5,6 +5,7 @@ description = "Meredith Rossman has made Rossman's Department store her entire l
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Drama", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/charming-christmas/"

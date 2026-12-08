@@ -5,6 +5,7 @@ description = "A fairy tale about a conceited young man and a young woman with a
 
 [taxonomies]
 xmas_genres = ["Family", "Fantasy", "Comedy", "Romance", "Global"]
+xmas_decades = ["1960s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/father-frost/"

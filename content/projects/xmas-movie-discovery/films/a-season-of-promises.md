@@ -5,6 +5,7 @@ description = "Though a years-ago rift following their mother's passing has pull
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Comedy", "Drama", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-season-of-promises/"

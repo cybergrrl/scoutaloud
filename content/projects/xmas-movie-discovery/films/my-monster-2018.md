@@ -5,6 +5,7 @@ description = "Christmas is coming. If that's not stressful enough, Lily has to 
 
 [taxonomies]
 xmas_genres = ["Horror", "Comedy"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/my-monster-2018/"

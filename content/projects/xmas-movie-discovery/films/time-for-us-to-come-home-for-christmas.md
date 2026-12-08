@@ -5,6 +5,7 @@ description = "Five guests are mysteriously invited to an inn to celebrate Chris
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/time-for-us-to-come-home-for-christmas/"

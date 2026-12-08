@@ -5,6 +5,7 @@ description = "When Marcella accidently leaves her dolls Raggedy Ann and Raggedy
 
 [taxonomies]
 xmas_genres = ["Animation"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/snowden-raggedy-ann-andys-adventure/"

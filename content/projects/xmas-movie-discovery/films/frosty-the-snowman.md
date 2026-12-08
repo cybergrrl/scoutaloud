@@ -5,6 +5,7 @@ description = "A discarded silk top-hat becomes the focus of a struggle between 
 
 [taxonomies]
 xmas_genres = ["Family", "Animation", "TV Movie"]
+xmas_decades = ["1960s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/frosty-the-snowman/"

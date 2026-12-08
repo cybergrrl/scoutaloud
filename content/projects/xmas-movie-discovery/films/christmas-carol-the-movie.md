@@ -5,6 +5,7 @@ description = "Warned by the ghost of his old business partner Marley that his s
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "Drama", "A Christmas Carol"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-carol-the-movie/"

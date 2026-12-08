@@ -5,6 +5,7 @@ description = "It's Christmas Eve and Nan receives some unexpected visitors, in 
 
 [taxonomies]
 xmas_genres = ["Fantasy", "Drama", "Science Fiction", "Family", "Comedy", "A Christmas Carol"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-catherine-tate-show-nans-christmas-carol/"

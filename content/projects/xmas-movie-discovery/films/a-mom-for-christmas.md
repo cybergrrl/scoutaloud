@@ -5,6 +5,7 @@ description = "A department store mannequin comes to life during the holiday sea
 
 [taxonomies]
 xmas_genres = ["Comedy", "Fantasy", "Family", "TV Movie"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-mom-for-christmas/"

@@ -5,6 +5,7 @@ description = "A wealthy landowner uncovers a bronze statue of Venus on his prop
 
 [taxonomies]
 xmas_genres = ["Drama", "Horror", "TV Movie", "Global"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-venus-of-ille/"

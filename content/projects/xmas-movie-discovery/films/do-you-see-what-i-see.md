@@ -5,6 +5,7 @@ description = "During the Christmas season, two sisters throw a house party, una
 
 [taxonomies]
 xmas_genres = ["Horror", "Thriller"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/do-you-see-what-i-see/"

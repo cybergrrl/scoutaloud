@@ -5,6 +5,7 @@ description = "A mischievous 14-year-old boy and his irresponsible uncle almost 
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Family", "Comedy"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/twas-the-night/"

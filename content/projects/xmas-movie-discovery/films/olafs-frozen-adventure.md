@@ -5,6 +5,7 @@ description = "Olaf is on a mission to harness the best holiday traditions for A
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "Adventure", "Comedy", "Fantasy"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/olafs-frozen-adventure/"

@@ -5,6 +5,7 @@ description = "A counterfeiter finds the true meaning of the holidays."
 
 [taxonomies]
 xmas_genres = ["Drama", "Family", "TV Movie"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-star/"

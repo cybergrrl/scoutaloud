@@ -5,6 +5,7 @@ description = "The multi-platinum selling comedian performs his first holiday-th
 
 [taxonomies]
 xmas_genres = ["Comedy"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/jeff-dunhams-very-special-christmas-special/"

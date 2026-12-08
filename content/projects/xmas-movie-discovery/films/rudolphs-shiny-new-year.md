@@ -5,6 +5,7 @@ description = "Rudolph must find Happy, the baby new year, before the midnight o
 
 [taxonomies]
 xmas_genres = ["Animation", "Fantasy", "Family", "TV Movie", "Comedy"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/rudolphs-shiny-new-year/"

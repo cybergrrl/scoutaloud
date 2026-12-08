@@ -5,6 +5,7 @@ description = "After a small-town photographer saves a man’s life, she learns 
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Drama", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/to-all-a-good-night/"

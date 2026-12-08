@@ -5,6 +5,7 @@ description = "High above the city of L.A. a team of terrorists has seized a bui
 
 [taxonomies]
 xmas_genres = ["Action", "Thriller"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/die-hard/"

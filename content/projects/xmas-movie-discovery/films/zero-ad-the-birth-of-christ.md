@@ -5,6 +5,7 @@ description = "A star rises over Bethlehem as Christ is born. But when Herod ord
 
 [taxonomies]
 xmas_genres = ["Drama", "Thriller"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/zero-ad-the-birth-of-christ/"

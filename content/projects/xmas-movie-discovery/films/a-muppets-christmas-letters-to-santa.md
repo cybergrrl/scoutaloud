@@ -5,6 +5,7 @@ description = "When Gonzo forgets to mail three letters to Santa, he convinces K
 
 [taxonomies]
 xmas_genres = ["Family", "Comedy", "Adventure", "TV Movie"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-muppets-christmas-letters-to-santa/"

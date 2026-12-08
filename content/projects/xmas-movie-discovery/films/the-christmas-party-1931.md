@@ -5,6 +5,7 @@ description = "In this holiday short, Jackie Cooper wants to throw a Christmas p
 
 [taxonomies]
 xmas_genres = ["Family", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-party-1931/"

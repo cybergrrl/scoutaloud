@@ -5,6 +5,7 @@ description = "Call him a city slicker. Call him a tenderfoot. But don't call hi
 
 [taxonomies]
 xmas_genres = ["Drama", "Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/what-i-did-for-love/"

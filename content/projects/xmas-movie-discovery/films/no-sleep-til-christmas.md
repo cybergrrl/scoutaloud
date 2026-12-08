@@ -5,6 +5,7 @@ description = "Lizzie, a high-end event planner, lies awake nightly while her de
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance", "TV Movie"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/no-sleep-til-christmas/"

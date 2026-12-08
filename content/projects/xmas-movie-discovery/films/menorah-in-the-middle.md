@@ -5,6 +5,7 @@ description = "Sarah is headed back to her hometown for Hanukkah with news of he
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Drama", "Fantasy", "Romance", "Hanukkah"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/menorah-in-the-middle/"

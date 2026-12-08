@@ -5,6 +5,7 @@ description = "One night in his near-empty tower block in contemporary London, A
 
 [taxonomies]
 xmas_genres = ["Romance", "Drama", "Fantasy", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/all-of-us-strangers/"

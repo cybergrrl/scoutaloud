@@ -5,6 +5,7 @@ description = "Songwriter Noel is struggling to write a hit song, and so he take
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "Music", "TV Movie"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/santa-baby-2001/"

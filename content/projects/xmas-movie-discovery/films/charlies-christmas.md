@@ -5,6 +5,7 @@ description = "Grand-Jacques the postman watches a mysterious wicker basket slow
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "Global"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/charlies-christmas/"

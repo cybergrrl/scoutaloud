@@ -5,6 +5,7 @@ description = "A group of friends gather for the Holiday season in a remote lodg
 
 [taxonomies]
 xmas_genres = []
+xmas_decades = []
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-presence-1/"

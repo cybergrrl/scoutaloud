@@ -5,6 +5,7 @@ description = "Two different social classes collide when Cary Scott, a wealthy u
 
 [taxonomies]
 xmas_genres = ["Drama", "Romance", "Oldies"]
+xmas_decades = ["1950s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/all-that-heaven-allows/"

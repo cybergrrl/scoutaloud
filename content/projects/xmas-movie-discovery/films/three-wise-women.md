@@ -5,6 +5,7 @@ description = "After a young girl witnesses her father having an affair, she dec
 
 [taxonomies]
 xmas_genres = ["Family", "Romance", "TV Movie", "Drama", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/three-wise-women/"

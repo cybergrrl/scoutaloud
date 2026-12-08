@@ -5,6 +5,7 @@ description = "After his wife leaves him, Paul seeks solace at a sophisticated h
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Horror"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-ice-house/"

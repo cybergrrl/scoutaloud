@@ -5,6 +5,7 @@ description = "Eight women gather to celebrate Christmas in a snowbound cottage,
 
 [taxonomies]
 xmas_genres = ["Comedy", "Thriller", "Mystery", "Global", "Musical", "Queer"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/8-women/"

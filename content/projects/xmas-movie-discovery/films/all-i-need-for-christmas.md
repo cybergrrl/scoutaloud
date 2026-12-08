@@ -5,6 +5,7 @@ description = "Struggling singer/songwriter Maggie is worried she's unable to co
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/all-i-need-for-christmas/"

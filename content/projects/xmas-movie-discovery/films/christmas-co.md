@@ -5,6 +5,7 @@ description = "Christmas is on its way and with it disaster. The 92,000 responsi
 
 [taxonomies]
 xmas_genres = ["Comedy", "Fantasy", "Family", "Global"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-co/"

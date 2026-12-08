@@ -5,6 +5,7 @@ description = "A rough and tough family and a mall Santa team up as they try to 
 
 [taxonomies]
 xmas_genres = []
+xmas_decades = []
 
 [extra]
 film_url = "https://letterboxd.com/film/a-zombie-christmas/"

@@ -5,6 +5,7 @@ description = "After inheriting her uncle's struggling Christmas-themed bar, a M
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "TV Movie", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/mistletoe-and-mimosas/"

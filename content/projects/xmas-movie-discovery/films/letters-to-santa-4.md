@@ -5,6 +5,7 @@ description = "Anything can happen during Christmas Eve. Mel has to face new pro
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance", "Global"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/letters-to-santa-4/"

@@ -5,6 +5,7 @@ description = "In 2010, the city of Leitchfield, Kentucky decided to outlaw any 
 
 [taxonomies]
 xmas_genres = ["Comedy"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/discarding-santa/"

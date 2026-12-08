@@ -5,6 +5,7 @@ description = "Billionaire businessman Noel Noel is long on cash but short on so
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "Global"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/noel-noel/"

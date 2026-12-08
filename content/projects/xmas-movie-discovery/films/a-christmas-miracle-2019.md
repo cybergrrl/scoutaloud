@@ -5,6 +5,7 @@ description = "Single mom Emma Sanderson is looking for a Christmas miracle to w
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-christmas-miracle-2019/"

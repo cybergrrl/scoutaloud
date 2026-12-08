@@ -5,6 +5,7 @@ description = "Zombie elves are unleashed on a tabloid writer who is determined 
 
 [taxonomies]
 xmas_genres = ["Horror", "Comedy"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/two-front-teeth/"

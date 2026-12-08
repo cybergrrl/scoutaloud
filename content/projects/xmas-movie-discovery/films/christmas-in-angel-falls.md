@@ -5,6 +5,7 @@ description = "Gabby Messinger, a Guardian Angel who has trouble following the r
 
 [taxonomies]
 xmas_genres = ["Drama", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-in-angel-falls/"

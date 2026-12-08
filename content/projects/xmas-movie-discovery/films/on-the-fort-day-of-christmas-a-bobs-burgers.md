@@ -5,6 +5,7 @@ description = "A record-breaking Christmas snowstorm means one thing to the Belc
 
 [taxonomies]
 xmas_genres = ["Animation", "Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/on-the-fort-day-of-christmas-a-bobs-burgers/"

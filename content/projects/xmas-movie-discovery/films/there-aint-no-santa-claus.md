@@ -5,6 +5,7 @@ description = "Charley has several dilemmas facing him at Christmas, all posed b
 
 [taxonomies]
 xmas_genres = ["Comedy"]
+xmas_decades = ["Before 1930"]
 
 [extra]
 film_url = "https://letterboxd.com/film/there-aint-no-santa-claus/"

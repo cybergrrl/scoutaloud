@@ -5,6 +5,7 @@ description = "A charming Christmas tale of hope, forgiveness and faith that cen
 
 [taxonomies]
 xmas_genres = ["Comedy", "Drama"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-least-of-these-a-christmas-story/"

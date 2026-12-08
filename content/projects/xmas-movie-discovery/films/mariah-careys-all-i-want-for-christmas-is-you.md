@@ -5,6 +5,7 @@ description = "When young Mariah sees a darling little puppy named \"Princess\" 
 
 [taxonomies]
 xmas_genres = ["Animation", "Family"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/mariah-careys-all-i-want-for-christmas-is-you/"

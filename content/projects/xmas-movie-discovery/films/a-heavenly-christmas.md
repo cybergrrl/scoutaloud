@@ -5,6 +5,7 @@ description = "Upon her untimely death, a workaholic finds herself in training t
 
 [taxonomies]
 xmas_genres = ["Drama", "Romance", "Fantasy", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-heavenly-christmas/"

@@ -5,6 +5,7 @@ description = "Taylor Lewis, a single father and expert in holiday displays, mov
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/mr-mrs-christmas/"

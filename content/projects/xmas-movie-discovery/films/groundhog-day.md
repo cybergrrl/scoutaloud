@@ -5,6 +5,7 @@ description = "A cynical TV weatherman, along with his idealistic producer and h
 
 [taxonomies]
 xmas_genres = ["Romance", "Fantasy", "Comedy"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/groundhog-day/"

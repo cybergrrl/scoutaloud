@@ -5,6 +5,7 @@ description = "Reynolds plays an ex-soldier-of-fortunish character in Vegas, tak
 
 [taxonomies]
 xmas_genres = ["Action", "Thriller"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/heat/"

@@ -5,6 +5,7 @@ description = "Weeks before the holidays, a married couple decides to take a one
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "Drama"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/single-before-christmas/"

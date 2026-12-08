@@ -5,6 +5,7 @@ description = "The Christmas tree isn't the only thing green in this new holiday
 
 [taxonomies]
 xmas_genres = ["Adventure", "Animation", "Comedy", "Fantasy", "Family"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/shrek-the-halls/"

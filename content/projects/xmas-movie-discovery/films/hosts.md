@@ -5,6 +5,7 @@ description = "On Christmas Eve, an innocent couple become hosts to a malicious 
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/hosts/"

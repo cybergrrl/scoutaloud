@@ -5,6 +5,7 @@ description = "A local champion skier and Vermont brew master team up as an unli
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-very-vermont-christmas/"

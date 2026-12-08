@@ -5,6 +5,7 @@ description = "The road-show troupe of a top Broadway show go cross-country whil
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "Drama", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/chasing-rainbows-1930/"

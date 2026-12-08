@@ -5,6 +5,7 @@ description = "When Olivia, a successful interior designer, finds an old letter 
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Comedy", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/santa-tell-me/"

@@ -5,6 +5,7 @@ description = "One-hour animated special surrounding a surly deli owner Murray W
 
 [taxonomies]
 xmas_genres = ["Animation", "Adventure", "Comedy", "Music"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/how-murray-saved-christmas/"

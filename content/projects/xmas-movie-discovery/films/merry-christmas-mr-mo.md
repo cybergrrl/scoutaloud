@@ -5,6 +5,7 @@ description = "Mo Geum-san is a barber living in the rural area, who once aspire
 
 [taxonomies]
 xmas_genres = ["Comedy", "Drama", "Global"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/merry-christmas-mr-mo/"

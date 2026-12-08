@@ -5,6 +5,7 @@ description = "Music store owner Meg spearheads the community effort to save the
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-tree-lane/"

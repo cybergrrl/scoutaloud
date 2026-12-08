@@ -5,6 +5,7 @@ description = "A couple falls in love and agrees to meet in six months at the Em
 
 [taxonomies]
 xmas_genres = ["Drama", "Romance", "Oldies"]
+xmas_decades = ["1950s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/an-affair-to-remember/"

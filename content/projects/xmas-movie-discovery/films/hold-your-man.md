@@ -5,6 +5,7 @@ description = "Ruby falls in love with small-time con man Eddie. During a botche
 
 [taxonomies]
 xmas_genres = ["Drama", "Romance", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/hold-your-man/"

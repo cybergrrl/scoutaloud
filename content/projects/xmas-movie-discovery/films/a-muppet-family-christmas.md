@@ -5,6 +5,7 @@ description = "Fozzie Bear surprises his mother on Christmas Eve by bringing the
 
 [taxonomies]
 xmas_genres = ["Family", "Comedy", "Music", "TV Movie"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-muppet-family-christmas/"

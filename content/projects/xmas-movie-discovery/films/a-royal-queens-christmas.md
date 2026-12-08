@@ -5,6 +5,7 @@ description = "A prince finds his way to Queens during Christmas when a local wo
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance", "Drama", "Hallmark", "Royal Christmas"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-royal-queens-christmas/"

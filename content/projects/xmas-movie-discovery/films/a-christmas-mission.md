@@ -5,6 +5,7 @@ description = "Emma is too busy curating handcrafted goods for her shop to go ho
 
 [taxonomies]
 xmas_genres = ["Drama", "TV Movie", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-christmas-mission/"

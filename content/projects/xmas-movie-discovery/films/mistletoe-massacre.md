@@ -5,6 +5,7 @@ description = "When a ruthless holiday power struggle fractures a powerful famil
 
 [taxonomies]
 xmas_genres = ["Comedy", "Horror"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/mistletoe-massacre/"

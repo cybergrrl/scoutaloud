@@ -5,6 +5,7 @@ description = "Young princess Anna of Arendelle dreams about finding true love a
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "Adventure", "Fantasy"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/frozen-2013/"

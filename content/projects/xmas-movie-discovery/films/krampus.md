@@ -5,6 +5,7 @@ description = "When his dysfunctional family clashes over the holidays, young Ma
 
 [taxonomies]
 xmas_genres = ["Horror", "Comedy", "Fantasy"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/krampus/"

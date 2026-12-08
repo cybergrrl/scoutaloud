@@ -5,6 +5,7 @@ description = "A grieving widow travels to Lisbon to meet the recipient of her l
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-from-the-heart/"

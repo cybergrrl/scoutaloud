@@ -5,6 +5,7 @@ description = "When her best friend's father is falsely accused of stealing the 
 
 [taxonomies]
 xmas_genres = ["Family", "Comedy", "Drama", "Mystery"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-christmas-mystery-2022/"

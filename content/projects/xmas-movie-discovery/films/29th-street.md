@@ -5,6 +5,7 @@ description = "After winning $6.2 million in the 1976 New York State Lottery, he
 
 [taxonomies]
 xmas_genres = ["Comedy"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/29th-street/"

@@ -5,6 +5,7 @@ description = "Deep in the heart of the English countryside lies the enchanting 
 
 [taxonomies]
 xmas_genres = ["Drama", "Family"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-candle/"

@@ -5,6 +5,7 @@ description = "A sheriff's deputy, some escaped prisoners and two young girls fi
 
 [taxonomies]
 xmas_genres = ["Drama", "Horror"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/trapped-alive/"

@@ -5,6 +5,7 @@ description = "Surly solitary truck driver is given an assistant for his daily r
 
 [taxonomies]
 xmas_genres = ["Drama", "Romance", "Global"]
+xmas_decades = ["1960s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-with-elisabeth/"

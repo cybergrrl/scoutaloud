@@ -5,6 +5,7 @@ description = "On December 24th, five seemingly random men are invited to a dive
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/13-slays-till-x-mas/"

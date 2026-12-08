@@ -5,6 +5,7 @@ description = "In order to earn her trust fund, Evie is tasked with granting Chr
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-reason-for-the-season/"

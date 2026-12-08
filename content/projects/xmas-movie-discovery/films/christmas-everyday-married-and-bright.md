@@ -5,6 +5,7 @@ description = "Fancy prepares for the biggest season of her life and to secure t
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-everyday-married-and-bright/"

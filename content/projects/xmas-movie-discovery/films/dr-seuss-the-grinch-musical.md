@@ -5,6 +5,7 @@ description = "A musical version of the classic story of the mean spirited Grinc
 
 [taxonomies]
 xmas_genres = ["Family", "Music", "TV Movie", "Fantasy", "Musical"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/dr-seuss-the-grinch-musical/"

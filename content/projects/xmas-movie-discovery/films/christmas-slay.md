@@ -5,6 +5,7 @@ description = "The story of 'CHRISTMAS SLAY' begins on a wintry Christmas Eve in
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-slay/"

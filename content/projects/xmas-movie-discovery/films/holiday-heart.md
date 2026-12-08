@@ -5,6 +5,7 @@ description = "After losing his police officer lover, Christian drag queen Holid
 
 [taxonomies]
 xmas_genres = ["Drama", "TV Movie", "Queer"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/holiday-heart/"

@@ -5,6 +5,7 @@ description = "A psychotic man, troubled by his childhood abuse, kills and mutil
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/maniac-1980/"

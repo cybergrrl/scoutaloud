@@ -5,6 +5,7 @@ description = "A desperate man and two romantic rivals encounter one another at 
 
 [taxonomies]
 xmas_genres = ["Comedy"]
+xmas_decades = ["Before 1930"]
 
 [extra]
 film_url = "https://letterboxd.com/film/santa-claus-vs-cupid/"

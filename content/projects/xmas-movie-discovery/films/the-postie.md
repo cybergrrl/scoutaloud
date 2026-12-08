@@ -5,6 +5,7 @@ description = "Amy falls head over heels for the new Postie but finding out whet
 
 [taxonomies]
 xmas_genres = ["Queer"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-postie/"

@@ -5,6 +5,7 @@ description = "Lindsay is faced with a life-altering decision as Christmas appro
 
 [taxonomies]
 xmas_genres = ["Fantasy", "TV Movie", "Romance", "Drama", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/just-in-time-for-christmas/"

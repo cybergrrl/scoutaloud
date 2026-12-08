@@ -5,6 +5,7 @@ description = "Sara invites her ex-husbands and their new families to celebrate 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Global"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/in-bed-with-santa/"

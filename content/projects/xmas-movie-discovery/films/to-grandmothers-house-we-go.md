@@ -5,6 +5,7 @@ description = "When precocious twins Sarah and Julie feel like Mom is tired of t
 
 [taxonomies]
 xmas_genres = ["Family", "Adventure", "Comedy", "TV Movie"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/to-grandmothers-house-we-go/"

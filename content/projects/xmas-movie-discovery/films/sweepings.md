@@ -5,6 +5,7 @@ description = "Daniel Pardway, starting with almost nothing after the great Chic
 
 [taxonomies]
 xmas_genres = ["Drama", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/sweepings/"

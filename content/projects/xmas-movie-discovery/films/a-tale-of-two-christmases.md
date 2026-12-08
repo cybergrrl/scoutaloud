@@ -5,6 +5,7 @@ description = "Thanks to some Christmas magic, Emma gets to experience two diffe
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Drama", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-tale-of-two-christmases/"

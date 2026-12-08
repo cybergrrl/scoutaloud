@@ -5,6 +5,7 @@ description = "After being told by her boss that the company needs to attract mo
 
 [taxonomies]
 xmas_genres = ["Family", "Fantasy", "Comedy", "TV Movie"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/all-i-want-for-christmas-2013/"

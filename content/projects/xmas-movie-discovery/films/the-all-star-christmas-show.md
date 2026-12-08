@@ -5,6 +5,7 @@ description = "This 1958 Christmas spectacular was produced by the USO for the e
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Documentary"]
+xmas_decades = ["1950s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-all-star-christmas-show/"

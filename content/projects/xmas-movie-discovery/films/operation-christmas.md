@@ -5,6 +5,7 @@ description = "As her new romance blossoms, a single mother, Olivia, is dismayed
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Drama", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/operation-christmas/"

@@ -5,6 +5,7 @@ description = "An imaginary world comes to life in a holiday tale of an eccentri
 
 [taxonomies]
 xmas_genres = ["Family", "Fantasy", "Music", "Musical"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/jingle-jangle-a-christmas-journey/"

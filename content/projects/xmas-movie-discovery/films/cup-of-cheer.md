@@ -5,6 +5,7 @@ description = "In a comedic shakeup of every cheesy Christmas movie, a big city 
 
 [taxonomies]
 xmas_genres = ["Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/cup-of-cheer/"

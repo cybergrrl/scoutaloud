@@ -5,6 +5,7 @@ description = "A boy waits for his parents to return from Italy for Christmas. H
 
 [taxonomies]
 xmas_genres = ["Global"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/un-alt-craciun/"

@@ -5,6 +5,7 @@ description = "Tongues begin to wag when a lonely widow becomes romantically inv
 
 [taxonomies]
 xmas_genres = ["Drama", "Romance"]
+xmas_decades = ["1940s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/my-reputation/"

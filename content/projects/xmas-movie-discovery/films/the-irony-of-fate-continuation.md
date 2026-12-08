@@ -5,6 +5,7 @@ description = "Thirty years have passed since Zhenya and Nadya met—they broke 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance", "Global"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-irony-of-fate-continuation/"

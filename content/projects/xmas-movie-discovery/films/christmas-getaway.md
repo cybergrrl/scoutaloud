@@ -5,6 +5,7 @@ description = "When a reservation mix-up at a mountain resort forces a newly-sin
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-getaway/"

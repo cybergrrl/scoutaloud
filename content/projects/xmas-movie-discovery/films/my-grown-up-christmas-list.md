@@ -5,6 +5,7 @@ description = "Taylor, a journalist, and Luke, in the military, share a special 
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/my-grown-up-christmas-list/"

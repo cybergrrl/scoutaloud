@@ -5,6 +5,7 @@ description = "On Christmas Eve, divorced dad Scott Calvin and his son discover 
 
 [taxonomies]
 xmas_genres = ["Fantasy", "Drama", "Comedy", "Family"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-santa-clause/"

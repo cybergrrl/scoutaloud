@@ -5,6 +5,7 @@ description = "Busy realtor and single mom Angela meets bakery owner William aft
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/scouting-for-christmas/"

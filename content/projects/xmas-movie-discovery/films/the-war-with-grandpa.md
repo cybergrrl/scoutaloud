@@ -5,6 +5,7 @@ description = "Peter is thrilled that his Grandpa is coming to live with his fam
 
 [taxonomies]
 xmas_genres = ["Comedy", "Family"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-war-with-grandpa/"

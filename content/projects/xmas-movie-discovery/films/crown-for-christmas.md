@@ -5,6 +5,7 @@ description = "Allie Foster, a struggling New York artist, reluctantly accepts t
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark", "Royal Christmas"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/crown-for-christmas/"

@@ -5,6 +5,7 @@ description = "A former All-American football star, now working as a steel mill 
 
 [taxonomies]
 xmas_genres = ["Drama", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/kept-husbands/"

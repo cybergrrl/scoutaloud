@@ -5,6 +5,7 @@ description = "A janitor gets trapped in a women's restroom and encounters an al
 
 [taxonomies]
 xmas_genres = ["Comedy", "Horror"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/stalled/"

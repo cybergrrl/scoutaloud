@@ -5,6 +5,7 @@ description = "It is the night before Christmas and all through the decrepit sch
 
 [taxonomies]
 xmas_genres = []
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/orstutt-jol/"

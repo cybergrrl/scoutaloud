@@ -5,6 +5,7 @@ description = "Emily goes home to organize the Christmas carnival and meets a ha
 
 [taxonomies]
 xmas_genres = ["Drama", "TV Movie", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-under-the-lights/"

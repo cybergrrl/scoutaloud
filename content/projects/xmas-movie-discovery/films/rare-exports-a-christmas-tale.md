@@ -5,6 +5,7 @@ description = "Young Pietari lives with his reindeer-herding father in arctic Fi
 
 [taxonomies]
 xmas_genres = ["Fantasy", "Horror", "Global"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/rare-exports-a-christmas-tale/"

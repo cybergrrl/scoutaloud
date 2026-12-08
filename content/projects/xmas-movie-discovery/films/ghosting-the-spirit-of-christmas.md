@@ -5,6 +5,7 @@ description = "The quirky and heart-warming story of Jess, who goes on the great
 
 [taxonomies]
 xmas_genres = ["Fantasy", "TV Movie", "Queer"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/ghosting-the-spirit-of-christmas/"

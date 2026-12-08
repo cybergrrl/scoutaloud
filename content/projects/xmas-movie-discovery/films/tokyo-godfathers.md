@@ -5,6 +5,7 @@ description = "On Christmas Eve, three homeless people living on the streets of 
 
 [taxonomies]
 xmas_genres = ["Animation", "Drama", "Comedy", "Global", "Queer"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/tokyo-godfathers/"

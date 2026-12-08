@@ -5,6 +5,7 @@ description = "Mark, a new and inexperienced rugby club member, finds himself dr
 
 [taxonomies]
 xmas_genres = ["Drama", "Romance", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/in-from-the-side/"

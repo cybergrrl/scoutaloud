@@ -5,6 +5,7 @@ description = "When Max Causey was six, he accidentally killed Santa. 12 years l
 
 [taxonomies]
 xmas_genres = ["Horror", "Comedy", "Fantasy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/santastein/"

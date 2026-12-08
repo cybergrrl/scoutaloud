@@ -5,6 +5,7 @@ description = "When a magical wish traps him in an endless Christmas Eve, a man 
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "TV Movie", "Fantasy", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-nights-before-christmas-2026/"

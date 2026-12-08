@@ -5,6 +5,7 @@ description = "Krissy Kringle receives a delivery intended for Santa Claus.  A m
 
 [taxonomies]
 xmas_genres = ["Fantasy", "Comedy", "Drama", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/naughty-or-nice/"

@@ -5,6 +5,7 @@ description = "A trio of former sideshow performers double as the \"Unholy Three
 
 [taxonomies]
 xmas_genres = ["Crime", "Drama", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-unholy-three-1930/"

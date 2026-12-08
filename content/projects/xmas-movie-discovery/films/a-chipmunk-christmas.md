@@ -5,6 +5,7 @@ description = "Alvin learns the true meaning of Christmas."
 
 [taxonomies]
 xmas_genres = ["Animation", "Family"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-chipmunk-christmas/"

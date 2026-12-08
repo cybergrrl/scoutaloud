@@ -5,6 +5,7 @@ description = "A cat burglar is forced to take a bickering, dysfunctional family
 
 [taxonomies]
 xmas_genres = ["Comedy", "Crime", "Drama"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-ref/"

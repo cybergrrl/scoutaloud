@@ -5,6 +5,7 @@ description = "When an accident puts her music dreams on hold, a gifted violinis
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-bow/"

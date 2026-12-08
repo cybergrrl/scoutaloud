@@ -5,6 +5,7 @@ description = "When clairvoyant Pernille meets Journalist Daniel, who is on a mi
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance", "Global"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/something-in-the-air-2011/"

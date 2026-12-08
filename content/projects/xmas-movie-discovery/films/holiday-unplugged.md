@@ -5,6 +5,7 @@ description = "After losing treasured videos of her late husband, a widowed moth
 
 [taxonomies]
 xmas_genres = ["Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/holiday-unplugged/"

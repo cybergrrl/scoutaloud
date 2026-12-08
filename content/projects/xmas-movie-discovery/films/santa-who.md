@@ -5,6 +5,7 @@ description = "Santa Claus develops amnesia after accidentally falling out of hi
 
 [taxonomies]
 xmas_genres = ["Comedy", "Fantasy"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/santa-who/"

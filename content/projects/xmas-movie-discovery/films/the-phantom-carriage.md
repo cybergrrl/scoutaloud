@@ -5,6 +5,7 @@ description = "An alcoholic, abusive ne'er-do-well is shown the error of his way
 
 [taxonomies]
 xmas_genres = ["Drama", "Fantasy", "Horror"]
+xmas_decades = ["Before 1930"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-phantom-carriage/"

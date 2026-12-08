@@ -5,6 +5,7 @@ description = "Experience the wonder of New York City Ballet's iconic holiday cl
 
 [taxonomies]
 xmas_genres = ["Fantasy"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/george-balanchines-the-nutcracker/"

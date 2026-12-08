@@ -5,6 +5,7 @@ description = "Fired from his job, a drunk department store Santa stalks and kil
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/giftwrapped-and-gutted/"

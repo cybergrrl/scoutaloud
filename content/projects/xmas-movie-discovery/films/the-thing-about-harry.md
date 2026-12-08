@@ -5,6 +5,7 @@ description = "Two high school enemies, uber-jock Harry and out-and-proud Sam, a
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Comedy", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-thing-about-harry/"

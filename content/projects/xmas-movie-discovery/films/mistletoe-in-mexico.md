@@ -5,6 +5,7 @@ description = "A widowed sociology professor travels to Mexico following her son
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/mistletoe-in-mexico/"

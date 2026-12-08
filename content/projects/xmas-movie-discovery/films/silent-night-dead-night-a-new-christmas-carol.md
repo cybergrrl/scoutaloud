@@ -5,6 +5,7 @@ description = "Charles Dickens' classic heart warming tale...not really. The Jew
 
 [taxonomies]
 xmas_genres = ["Comedy", "Crime"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/silent-night-dead-night-a-new-christmas-carol/"

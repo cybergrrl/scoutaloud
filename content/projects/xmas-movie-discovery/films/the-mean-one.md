@@ -5,6 +5,7 @@ description = "In a sleepy mountain town, Cindy witnesses the murder of her pare
 
 [taxonomies]
 xmas_genres = ["Horror", "Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-mean-one/"

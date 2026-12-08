@@ -5,6 +5,7 @@ description = "Leading up to Christmas, marketing executive, Lauren, is visited 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance", "TV Movie", "Drama", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/boyfriends-of-christmas-past/"

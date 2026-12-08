@@ -5,6 +5,7 @@ description = "In contemporary London, miserly British-Indian businessman Eshan 
 
 [taxonomies]
 xmas_genres = ["Fantasy", "Comedy", "Drama"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-karma/"

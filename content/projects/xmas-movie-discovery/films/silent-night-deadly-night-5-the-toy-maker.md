@@ -5,6 +5,7 @@ description = "A toy maker's creations display some very human -- and deadly -- 
 
 [taxonomies]
 xmas_genres = ["Horror", "Science Fiction"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/silent-night-deadly-night-5-the-toy-maker/"

@@ -5,6 +5,7 @@ description = "George Bailey has spent his entire life giving to the people of B
 
 [taxonomies]
 xmas_genres = ["Drama", "Family", "Fantasy", "Oldies"]
+xmas_decades = ["1940s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/its-a-wonderful-life/"

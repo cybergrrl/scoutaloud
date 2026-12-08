@@ -5,6 +5,7 @@ description = "A couple of single adults agree to pose as each others  significa
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark", "Hanukkah"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/hitched-for-the-holidays/"

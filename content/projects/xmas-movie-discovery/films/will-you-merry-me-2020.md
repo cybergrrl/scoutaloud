@@ -5,6 +5,7 @@ description = "A young woman must overcome a series of bizarre obstacles in orde
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/will-you-merry-me-2020/"

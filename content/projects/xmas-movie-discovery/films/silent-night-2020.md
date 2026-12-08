@@ -5,6 +5,7 @@ description = "Mark, a low end South London hitman recently released from prison
 
 [taxonomies]
 xmas_genres = ["Crime", "Thriller", "Drama"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/silent-night-2020/"

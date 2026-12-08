@@ -5,6 +5,7 @@ description = "Margot, a world-renowned pianist, returns to Chateau Newhaus to s
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/chateau-christmas/"

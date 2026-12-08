@@ -5,6 +5,7 @@ description = "Four days before Christmas, Elizabeth Athens receives a voicemail
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Drama", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/time-for-him-to-come-home-for-christmas/"

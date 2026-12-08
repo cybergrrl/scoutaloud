@@ -5,6 +5,7 @@ description = "A dark romantic comedy about Ari, a young woman whose poor taste 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Horror", "Romance"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/miss-december/"

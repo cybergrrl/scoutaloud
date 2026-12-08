@@ -5,6 +5,7 @@ description = "Bitter and hateful, the Grinch is irritated at the thought of a n
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "Comedy", "Musical"]
+xmas_decades = ["1960s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/how-the-grinch-stole-christmas/"

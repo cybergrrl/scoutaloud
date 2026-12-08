@@ -5,6 +5,7 @@ description = "It's the holiday season in Fraggle Rock, and Wembley can't wait t
 
 [taxonomies]
 xmas_genres = ["Comedy", "Family", "Music"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/fraggle-rock-a-holiday-gift/"

@@ -5,6 +5,7 @@ description = "An animated version, starring the Care Bears, of the fairy tale t
 
 [taxonomies]
 xmas_genres = ["Animation", "Comedy", "Family", "Fantasy"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/care-bears-nutcracker-suite/"

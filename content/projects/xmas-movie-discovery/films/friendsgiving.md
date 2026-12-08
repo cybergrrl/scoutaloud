@@ -5,6 +5,7 @@ description = "Newly-divorced actress Molly, her recently-dumped lesbian best fr
 
 [taxonomies]
 xmas_genres = ["Comedy", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/friendsgiving/"

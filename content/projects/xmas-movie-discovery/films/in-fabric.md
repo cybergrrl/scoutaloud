@@ -5,6 +5,7 @@ description = "A haunting ghost story set against the backdrop of a busy winter 
 
 [taxonomies]
 xmas_genres = ["Horror", "Fantasy", "Comedy", "Mystery"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/in-fabric/"

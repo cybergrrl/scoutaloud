@@ -5,6 +5,7 @@ description = "Liv is a photojournalist eager to make it on her own. To get a dr
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Drama", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-big-fat-family-christmas/"

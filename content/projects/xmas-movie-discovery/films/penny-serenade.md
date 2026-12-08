@@ -5,6 +5,7 @@ description = "Julie and Roger are a love-struck married couple who desperately 
 
 [taxonomies]
 xmas_genres = ["Drama", "Romance", "Oldies"]
+xmas_decades = ["1940s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/penny-serenade/"

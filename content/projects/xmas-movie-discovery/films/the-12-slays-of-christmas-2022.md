@@ -5,6 +5,7 @@ description = "When a trio of lovely young ladies get their car stuck in a snows
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-12-slays-of-christmas-2022/"

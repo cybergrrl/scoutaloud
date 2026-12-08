@@ -5,6 +5,7 @@ description = "Karen is an entitled middle-aged woman whose demanding nature has
 
 [taxonomies]
 xmas_genres = ["Comedy", "Fantasy", "A Christmas Carol"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-christmas-karen/"

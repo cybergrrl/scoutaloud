@@ -5,6 +5,7 @@ description = "A librarian and a reporter discover forgotten Christmas ornaments
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-ornament-library/"

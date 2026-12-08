@@ -5,6 +5,7 @@ description = "A celebratory parody of the traditional TV holiday romance that f
 
 [taxonomies]
 xmas_genres = ["Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-clusterfunke-christmas/"

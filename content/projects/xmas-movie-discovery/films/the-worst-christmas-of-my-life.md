@@ -5,6 +5,7 @@ description = "Paolo needs to reach the castle of Alberto Caccia, where he was i
 
 [taxonomies]
 xmas_genres = ["Comedy", "Global"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-worst-christmas-of-my-life/"

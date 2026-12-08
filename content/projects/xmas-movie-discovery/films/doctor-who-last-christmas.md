@@ -5,6 +5,7 @@ description = "The Doctor and Clara face their Last Christmas. Trapped on an Arc
 
 [taxonomies]
 xmas_genres = ["Science Fiction", "Adventure", "Drama"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/doctor-who-last-christmas/"

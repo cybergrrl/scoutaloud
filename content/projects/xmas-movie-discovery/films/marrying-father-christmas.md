@@ -5,6 +5,7 @@ description = "When Miranda Chester sets off to find information on her biologic
 
 [taxonomies]
 xmas_genres = ["Romance", "Drama", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/marrying-father-christmas/"

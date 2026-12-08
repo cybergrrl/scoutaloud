@@ -5,6 +5,7 @@ description = "Dr. Sharon Hayes searches for a beloved family heirloom in a smal
 
 [taxonomies]
 xmas_genres = ["Drama", "Family", "Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/two-turtle-doves/"

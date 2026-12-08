@@ -5,6 +5,7 @@ description = "Heartbroken that their children no longer want to spend time with
 
 [taxonomies]
 xmas_genres = ["Comedy", "Global"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-price-of-family/"

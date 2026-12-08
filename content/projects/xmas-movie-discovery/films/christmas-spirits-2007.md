@@ -5,6 +5,7 @@ description = "A post 9/11 drama set on Christmas Eve, 2001, where patrons at an
 
 [taxonomies]
 xmas_genres = ["Drama"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-spirits-2007/"

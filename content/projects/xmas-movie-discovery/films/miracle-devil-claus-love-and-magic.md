@@ -5,6 +5,7 @@ description = "The intertwined love story of four young people on Christmas nigh
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance", "Global"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/miracle-devil-claus-love-and-magic/"

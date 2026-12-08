@@ -5,6 +5,7 @@ description = "After burying their father earlier during the year, two sisters h
 
 [taxonomies]
 xmas_genres = ["Drama", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-jenkins-family-christmas/"

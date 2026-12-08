@@ -5,6 +5,7 @@ description = "Siblings Kate and Teddy try to prove Santa Claus is real, but whe
 
 [taxonomies]
 xmas_genres = ["Comedy", "Adventure", "Family", "Fantasy"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-chronicles/"

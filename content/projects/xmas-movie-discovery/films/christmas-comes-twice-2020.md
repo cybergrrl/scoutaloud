@@ -5,6 +5,7 @@ description = "When Cheryl visits the Christmas carnival in her hometown, she ge
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Comedy", "Fantasy", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-comes-twice-2020/"

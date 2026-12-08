@@ -5,6 +5,7 @@ description = "This year Christmas with the Whitfields promises to be one they w
 
 [taxonomies]
 xmas_genres = ["Comedy", "Drama", "Romance"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/this-christmas/"

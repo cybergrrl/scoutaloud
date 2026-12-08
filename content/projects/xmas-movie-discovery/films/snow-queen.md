@@ -5,6 +5,7 @@ description = "Since a bitter winter storm stole the life of Gerda's mother, she
 
 [taxonomies]
 xmas_genres = ["Adventure", "Family", "Fantasy", "Science Fiction", "TV Movie", "Hallmark"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/snow-queen/"

@@ -5,6 +5,7 @@ description = "Jane is a single mother dead set on protecting her teenage daught
 
 [taxonomies]
 xmas_genres = ["Romance", "Drama", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/home-for-christmas-day/"

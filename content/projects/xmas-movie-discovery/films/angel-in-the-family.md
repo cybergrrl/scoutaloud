@@ -5,6 +5,7 @@ description = "Sisters separated by a lifetime of misunderstanding and their fam
 
 [taxonomies]
 xmas_genres = ["Drama", "TV Movie", "Hallmark"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/angel-in-the-family/"

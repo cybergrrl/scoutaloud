@@ -5,6 +5,7 @@ description = "Instead of flying to Florida with his folks, Kevin ends up alone 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Family", "Adventure"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/home-alone-2-lost-in-new-york/"

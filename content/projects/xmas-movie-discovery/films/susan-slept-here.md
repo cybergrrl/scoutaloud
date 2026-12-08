@@ -5,6 +5,7 @@ description = "On Christmas Eve, suffering from a case of writer's block, screen
 
 [taxonomies]
 xmas_genres = ["Comedy", "Drama"]
+xmas_decades = ["1950s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/susan-slept-here/"

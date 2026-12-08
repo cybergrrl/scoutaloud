@@ -5,6 +5,7 @@ description = "Set in a close-knit American town, The Starlight is a beloved loc
 
 [taxonomies]
 xmas_genres = ["Comedy", "Drama", "Family"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/three-generations-one-christmas/"

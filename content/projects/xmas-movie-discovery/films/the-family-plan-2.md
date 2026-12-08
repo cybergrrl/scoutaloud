@@ -5,6 +5,7 @@ description = "Now that Dan's assassin days are behind him, all he wants for Chr
 
 [taxonomies]
 xmas_genres = ["Action", "Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-family-plan-2/"

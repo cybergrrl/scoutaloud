@@ -5,6 +5,7 @@ description = "A few days before Christmas Eve the last sack of letters arrives 
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "Fantasy", "Adventure", "Global"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/santa-claus-and-the-magic-drum/"

@@ -5,6 +5,7 @@ description = "The entire story of Christmastide is here depicted. The scene ope
 
 [taxonomies]
 xmas_genres = ["Fantasy", "Global"]
+xmas_decades = ["Before 1930"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-dream/"

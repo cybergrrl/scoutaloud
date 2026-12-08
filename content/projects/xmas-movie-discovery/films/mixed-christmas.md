@@ -5,6 +5,7 @@ description = "Aurora wants to enjoy the holidays this year in some warmth and s
 
 [taxonomies]
 xmas_genres = ["Drama", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/mixed-christmas/"

@@ -5,6 +5,7 @@ description = "On a frosty winter's morning, Hemulen wakes the sleeping Moomins 
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "TV Movie"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-comes-to-moominvalley/"

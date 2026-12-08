@@ -5,6 +5,7 @@ description = "Home for the holidays, Adam longs for the magic of his childhood.
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-christmas-party/"

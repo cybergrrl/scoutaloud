@@ -5,6 +5,7 @@ description = "On Christmas Eve, three friends dressed as Santa Claus are arrest
 
 [taxonomies]
 xmas_genres = ["Comedy", "Global"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-santa-claus-gang/"

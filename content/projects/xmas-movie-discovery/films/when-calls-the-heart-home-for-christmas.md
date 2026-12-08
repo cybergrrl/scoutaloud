@@ -5,6 +5,7 @@ description = "In this Heartie Christmas classic, Lucas arranges a holiday festi
 
 [taxonomies]
 xmas_genres = ["Hallmark"]
+xmas_decades = []
 
 [extra]
 film_url = "https://letterboxd.com/film/when-calls-the-heart-home-for-christmas/"

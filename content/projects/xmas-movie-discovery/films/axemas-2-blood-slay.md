@@ -5,6 +5,7 @@ description = "One year ago, Sarah Caldwell was stalked and her friends murdered
 
 [taxonomies]
 xmas_genres = ["Action", "Drama"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/axemas-2-blood-slay/"

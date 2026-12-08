@@ -5,6 +5,7 @@ description = "In pursuit of buried treasure, a group of fortune hunters unearth
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/krampus-unleashed/"

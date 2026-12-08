@@ -5,6 +5,7 @@ description = "When college friends reunite after 15 years over the Christmas ho
 
 [taxonomies]
 xmas_genres = ["Comedy"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-best-man-holiday/"

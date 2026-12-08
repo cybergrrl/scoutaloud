@@ -5,6 +5,7 @@ description = "The Christmas Tapes (2022) is a found-footage horror anthology th
 
 [taxonomies]
 xmas_genres = ["Comedy", "Horror", "Romance"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-tapes/"

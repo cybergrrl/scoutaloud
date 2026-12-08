@@ -5,6 +5,7 @@ description = "A curse is placed on grinchy Chuy, who wakes up to find he's live
 
 [taxonomies]
 xmas_genres = ["Comedy", "Family", "Global"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-not-so-merry-christmas/"

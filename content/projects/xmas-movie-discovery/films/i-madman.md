@@ -5,6 +5,7 @@ description = "A bookshop clerk starts seeing the disfigured killer from her fav
 
 [taxonomies]
 xmas_genres = ["Horror", "Thriller"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/i-madman/"

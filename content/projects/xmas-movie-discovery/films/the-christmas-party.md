@@ -5,6 +5,7 @@ description = "When Anders Bo begins his new job as a car salesman, he is given 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Global"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-party/"

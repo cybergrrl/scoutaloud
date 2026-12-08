@@ -5,6 +5,7 @@ description = "A holiday craft fair is ground zero for a coven of Satan worshipe
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-craft-fair-massacre/"

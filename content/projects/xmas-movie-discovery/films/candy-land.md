@@ -5,6 +5,7 @@ description = "Remy, a seemingly naive and devout young woman, finds herself cas
 
 [taxonomies]
 xmas_genres = ["Horror", "Thriller"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/candy-land/"

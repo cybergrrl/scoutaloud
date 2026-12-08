@@ -5,6 +5,7 @@ description = "During a long December holiday weekend, a woman, whose mother has
 
 [taxonomies]
 xmas_genres = ["Drama", "Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/bitter-christmas/"

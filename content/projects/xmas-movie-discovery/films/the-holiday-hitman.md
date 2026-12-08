@@ -5,6 +5,7 @@ description = "Hitman Hank Carter is trying to save his marriage with the perfec
 
 [taxonomies]
 xmas_genres = ["Action", "Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-holiday-hitman/"

@@ -5,6 +5,7 @@ description = "A crazed killer stalks college students who gave up their vacatio
 
 [taxonomies]
 xmas_genres = ["Horror", "Mystery", "Thriller"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-dorm-that-dripped-blood/"

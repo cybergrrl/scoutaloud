@@ -5,6 +5,7 @@ description = "A newly engaged couple tries to impress their soon-to-be in-laws 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Thriller"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/twas-the-night-2021/"

@@ -5,6 +5,7 @@ description = "Advent – a time of joyful anticipation. You will surely remembe
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/deathcember/"

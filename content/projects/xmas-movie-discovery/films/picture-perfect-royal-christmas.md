@@ -5,6 +5,7 @@ description = "Amanda is the assistant to a famous photographer. Her boss receiv
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "Drama", "TV Movie", "Royal Christmas"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/picture-perfect-royal-christmas/"

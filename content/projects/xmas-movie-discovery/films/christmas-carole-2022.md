@@ -5,6 +5,7 @@ description = "Carole Mackay is an unashamedly outspoken and wealthy entrepreneu
 
 [taxonomies]
 xmas_genres = ["Comedy", "Drama", "Fantasy", "TV Movie"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-carole-2022/"

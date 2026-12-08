@@ -5,6 +5,7 @@ description = "In Fujisawa, Sakuta Azusagawa is in his second year of high schoo
 
 [taxonomies]
 xmas_genres = ["Animation", "Romance", "Drama", "Fantasy", "Global"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/rascal-does-not-dream-of-a-dreaming-girl/"

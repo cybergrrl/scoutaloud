@@ -5,6 +5,7 @@ description = "Christmas Blood is a thriller-slasher about a feared serial kille
 
 [taxonomies]
 xmas_genres = ["Thriller", "Horror", "Global"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-blood/"

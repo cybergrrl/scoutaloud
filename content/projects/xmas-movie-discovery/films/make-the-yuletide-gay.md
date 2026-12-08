@@ -5,6 +5,7 @@ description = "The holidays get overly festive as Olaf \"Gunn\" Gunnunderson, an
 
 [taxonomies]
 xmas_genres = ["Drama", "Comedy", "Romance", "Queer"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/make-the-yuletide-gay/"

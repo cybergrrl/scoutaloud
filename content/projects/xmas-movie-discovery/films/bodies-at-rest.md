@@ -5,6 +5,7 @@ description = "Working in the morgue, a hardworking forensics expert and his ass
 
 [taxonomies]
 xmas_genres = ["Action", "Crime", "Mystery", "Thriller"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/bodies-at-rest/"

@@ -5,6 +5,7 @@ description = "Luke and Roger are just another couple of college guys trying to 
 
 [taxonomies]
 xmas_genres = ["Horror", "Science Fiction", "Thriller"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/decoys/"

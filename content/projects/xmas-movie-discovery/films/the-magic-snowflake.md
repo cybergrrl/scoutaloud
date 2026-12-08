@@ -5,6 +5,7 @@ description = "A young boy named Nicholas is about to become the next Santa Clau
 
 [taxonomies]
 xmas_genres = ["Family", "Animation", "Global"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-magic-snowflake/"

@@ -5,6 +5,7 @@ description = "A holiday first date ends in a frosty misunderstanding, leaving P
 
 [taxonomies]
 xmas_genres = ["Romance"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/snowbody-like-you/"

@@ -5,6 +5,7 @@ description = "A high-powered CEO puts her career and family on the line when sh
 
 [taxonomies]
 xmas_genres = ["Romance", "Thriller"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/babygirl-2024/"

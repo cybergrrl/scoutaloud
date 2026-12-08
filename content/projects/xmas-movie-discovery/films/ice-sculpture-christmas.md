@@ -5,6 +5,7 @@ description = "After starting her first job at a country club restaurant, Callie
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/ice-sculpture-christmas/"

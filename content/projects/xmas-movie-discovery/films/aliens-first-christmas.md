@@ -5,6 +5,7 @@ description = "Christmas comes to the Cosmos when Roger and Fran Peoples and the
 
 [taxonomies]
 xmas_genres = ["Family", "Animation"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/aliens-first-christmas/"

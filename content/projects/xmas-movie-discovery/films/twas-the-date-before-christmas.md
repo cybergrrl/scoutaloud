@@ -5,6 +5,7 @@ description = "To prevent her family from canceling the \"Chamberlain Family Chr
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance", "Drama", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/twas-the-date-before-christmas/"

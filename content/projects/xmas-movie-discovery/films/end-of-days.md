@@ -5,6 +5,7 @@ description = "Cynical bodyguard Jericho is hired by a man possessed by Satan, w
 
 [taxonomies]
 xmas_genres = ["Action", "Horror", "Fantasy"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/end-of-days/"

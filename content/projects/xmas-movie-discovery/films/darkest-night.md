@@ -5,6 +5,7 @@ description = "A family gathers for a happy reunion and marriage announcement on
 
 [taxonomies]
 xmas_genres = ["Horror", "Drama"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/darkest-night/"

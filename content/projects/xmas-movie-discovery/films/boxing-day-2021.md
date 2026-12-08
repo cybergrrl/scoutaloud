@@ -5,6 +5,7 @@ description = "Melvin, a British author living in America, returns home to Londo
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/boxing-day-2021/"

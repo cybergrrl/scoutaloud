@@ -5,6 +5,7 @@ description = "A big-city veterinarian falls for a small-town doctor when he set
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-furry-little-christmas/"

@@ -5,6 +5,7 @@ description = "Former couple and pop music duo Averie and Jesse unexpectedly reu
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-christmas-duet/"

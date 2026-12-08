@@ -5,6 +5,7 @@ description = "A recent widow travels with her son to her Virginia hometown for 
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/time-for-you-to-come-home-for-christmas/"

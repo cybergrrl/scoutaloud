@@ -5,6 +5,7 @@ description = "An epic fantasy adventure based on the timeless Arthurian legend,
 
 [taxonomies]
 xmas_genres = ["Adventure", "Drama", "Fantasy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-green-knight/"

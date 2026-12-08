@@ -5,6 +5,7 @@ description = "Regulars gather at The Blue Jay, a gay bar in Manhattan's Greenwi
 
 [taxonomies]
 xmas_genres = ["Drama", "Queer"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/some-of-my-best-friends-are/"

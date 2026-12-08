@@ -5,6 +5,7 @@ description = "Follows a novelist who visits her family for Christmas and finds 
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/nutcracker-massacre/"

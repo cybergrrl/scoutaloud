@@ -5,6 +5,7 @@ description = "On Christmas Eve, Johnny Modine's father is murdered by a psycho 
 
 [taxonomies]
 xmas_genres = ["Action", "Drama", "Thriller"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/cold-steel/"

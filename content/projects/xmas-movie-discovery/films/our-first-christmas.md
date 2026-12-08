@@ -5,6 +5,7 @@ description = "Cindy and Tom Baer-Neil have been married for nearly a year, each
 
 [taxonomies]
 xmas_genres = ["Family", "Comedy", "TV Movie", "Hallmark"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/our-first-christmas/"

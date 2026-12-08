@@ -5,6 +5,7 @@ description = "Anna and James Campbell have been divorced for five years, their 
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-second-chance-christmas/"

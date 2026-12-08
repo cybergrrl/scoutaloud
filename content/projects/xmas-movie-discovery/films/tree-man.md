@@ -5,6 +5,7 @@ description = "Francois the Tree Man is far from his wife and three small childr
 
 [taxonomies]
 xmas_genres = ["Family", "Documentary", "Drama"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/tree-man/"

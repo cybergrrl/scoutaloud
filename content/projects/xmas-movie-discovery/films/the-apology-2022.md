@@ -5,6 +5,7 @@ description = "Twenty years after the disappearance of her daughter, a recoverin
 
 [taxonomies]
 xmas_genres = ["Thriller", "Horror"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-apology-2022/"

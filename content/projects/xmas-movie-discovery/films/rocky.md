@@ -5,6 +5,7 @@ description = "Rocky Balboa is a Philadelphia club fighter who seems to be going
 
 [taxonomies]
 xmas_genres = ["Drama"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/rocky/"

@@ -5,6 +5,7 @@ description = "A romantic comedy that brings together three interrelated tales o
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance", "Drama", "Queer"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/shared-rooms/"

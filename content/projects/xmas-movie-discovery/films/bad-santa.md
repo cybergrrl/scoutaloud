@@ -5,6 +5,7 @@ description = "You'd better watch out - Willie T. Soke is coming to town, and he
 
 [taxonomies]
 xmas_genres = ["Drama", "Comedy", "Crime"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/bad-santa/"

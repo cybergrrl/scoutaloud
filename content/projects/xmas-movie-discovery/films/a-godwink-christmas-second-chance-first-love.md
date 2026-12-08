@@ -5,6 +5,7 @@ description = "After 15 years, Pat moves home from Hawaii with his two sons and 
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Drama", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-godwink-christmas-second-chance-first-love/"

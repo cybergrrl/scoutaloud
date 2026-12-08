@@ -5,6 +5,7 @@ description = "Boyd Mitchler and his family must spend Christmas with his estran
 
 [taxonomies]
 xmas_genres = ["Comedy"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-merry-friggin-christmas/"

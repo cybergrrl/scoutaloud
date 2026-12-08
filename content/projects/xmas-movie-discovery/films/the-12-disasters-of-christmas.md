@@ -5,6 +5,7 @@ description = "Just in time for the joyous holiday season, this film connects th
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Action", "Science Fiction"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-12-disasters-of-christmas/"

@@ -5,6 +5,7 @@ description = "Maggie and Julianne are ex-girlfriends who unexpectedly rekindle 
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/last-exmas/"

@@ -5,6 +5,7 @@ description = "Wounded to the brink of death and suffering from amnesia, Jason B
 
 [taxonomies]
 xmas_genres = ["Action", "Mystery", "Thriller"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-bourne-identity-2002/"

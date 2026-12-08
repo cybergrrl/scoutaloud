@@ -5,6 +5,7 @@ description = "Christmas angels used to working alone to bring “destined soulm
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "TV Movie", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-christmas-angel-match/"

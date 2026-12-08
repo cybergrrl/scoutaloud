@@ -5,6 +5,7 @@ description = "With the stress of the holidays fast approaching, the Heffley fam
 
 [taxonomies]
 xmas_genres = ["Animation", "Comedy", "Family"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/diary-of-a-wimpy-kid-christmas-the-getaway/"

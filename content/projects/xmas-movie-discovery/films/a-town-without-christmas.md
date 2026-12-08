@@ -5,6 +5,7 @@ description = "In the small town of Seacliff, Wash., a child's letter to Santa C
 
 [taxonomies]
 xmas_genres = ["Family", "Drama", "Hallmark"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-town-without-christmas/"

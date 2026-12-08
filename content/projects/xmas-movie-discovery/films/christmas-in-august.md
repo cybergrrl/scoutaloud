@@ -5,6 +5,7 @@ description = "It's a sweltering summer, but Jung-won, a terminally ill, thirty-
 
 [taxonomies]
 xmas_genres = ["Drama", "Romance", "Global"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-in-august/"

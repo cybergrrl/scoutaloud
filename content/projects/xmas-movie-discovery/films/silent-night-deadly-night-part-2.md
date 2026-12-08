@@ -5,6 +5,7 @@ description = "Ricky is released from a mental hospital, taking with him the mem
 
 [taxonomies]
 xmas_genres = ["Comedy", "Horror"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/silent-night-deadly-night-part-2/"

@@ -5,6 +5,7 @@ description = "A young man finds his divorced mother having sex with a man in a 
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/santa-claws/"

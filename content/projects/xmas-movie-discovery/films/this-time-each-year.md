@@ -5,6 +5,7 @@ description = "Despite a trial separation, Lauren pretends to still be with her 
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/this-time-each-year/"

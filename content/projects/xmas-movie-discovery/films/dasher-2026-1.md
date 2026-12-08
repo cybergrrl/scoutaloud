@@ -5,6 +5,7 @@ description = "Dasher is a 2026 Disney Jr. holiday special that tells the origin
 
 [taxonomies]
 xmas_genres = ["Animation", "Adventure", "Comedy", "Family", "Fantasy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/dasher-2026-1/"

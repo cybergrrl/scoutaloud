@@ -5,6 +5,7 @@ description = "The story of six Polish emigrants living in New York City, who tr
 
 [taxonomies]
 xmas_genres = ["Comedy", "Drama", "Global"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/happy-new-york/"

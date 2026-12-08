@@ -5,6 +5,7 @@ description = "A hardware store employee's first night on the job is disrupted b
 
 [taxonomies]
 xmas_genres = ["Comedy", "Horror"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/massacre-on-aisle-12/"

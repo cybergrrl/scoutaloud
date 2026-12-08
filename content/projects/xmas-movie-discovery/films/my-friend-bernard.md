@@ -5,6 +5,7 @@ description = "Sam is a shy boy who is afraid of almost everything until he meet
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "Comedy", "Adventure", "Global"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/my-friend-bernard/"

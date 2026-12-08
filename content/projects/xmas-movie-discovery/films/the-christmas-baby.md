@@ -5,6 +5,7 @@ description = "When a baby boy shows up on their doorstep days before Christmas 
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-baby/"

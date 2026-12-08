@@ -5,6 +5,7 @@ description = "It's a blizzard of fun when Pikachu and the Poké-pals are on the
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "Adventure"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/pokemon-pikachus-winter-vacation/"

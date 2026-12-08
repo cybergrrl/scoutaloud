@@ -5,6 +5,7 @@ description = "After moving back to her hometown, Lisa (Lenz) plots with her sib
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/five-star-christmas/"

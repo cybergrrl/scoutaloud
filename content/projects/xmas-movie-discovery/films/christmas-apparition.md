@@ -5,6 +5,7 @@ description = "As Emma works to create a beautiful Christmas for the children sh
 
 [taxonomies]
 xmas_genres = ["Horror", "Thriller"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-apparition/"

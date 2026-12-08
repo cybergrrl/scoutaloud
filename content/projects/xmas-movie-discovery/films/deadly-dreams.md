@@ -5,6 +5,7 @@ description = "Alex is caught in a web of distrust between his brother, his best
 
 [taxonomies]
 xmas_genres = ["Horror", "Thriller"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/deadly-dreams/"

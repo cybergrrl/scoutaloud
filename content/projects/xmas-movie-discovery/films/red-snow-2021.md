@@ -5,6 +5,7 @@ description = "A struggling vampire romance novelist must defend herself against
 
 [taxonomies]
 xmas_genres = ["Horror", "Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/red-snow-2021/"

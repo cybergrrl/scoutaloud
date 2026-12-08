@@ -5,6 +5,7 @@ description = "Dylan Sprouse, Jim Belushi and Kris Kristofferson lend their voic
 
 [taxonomies]
 xmas_genres = ["Family", "Adventure"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/snow-buddies/"

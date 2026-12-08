@@ -5,6 +5,7 @@ description = "Successful architect Taylor Scott is poised for a promotion and a
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-gingerbread-romance/"

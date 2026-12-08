@@ -5,6 +5,7 @@ description = "Sid's daughter may be pregnant, but he is more interested in catc
 
 [taxonomies]
 xmas_genres = ["Comedy", "TV Movie"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/all-this-and-christmas-too/"

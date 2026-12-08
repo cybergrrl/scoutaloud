@@ -5,6 +5,7 @@ description = "When seven-year-old William receives a new favorite toy for Chris
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "Fantasy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-velveteen-rabbit-2023/"

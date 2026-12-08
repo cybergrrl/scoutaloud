@@ -5,6 +5,7 @@ description = "Lisa's trip home to Evergreen for the holidays finds her shepherd
 
 [taxonomies]
 xmas_genres = ["Family", "Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-in-evergreen-letters-to-santa/"

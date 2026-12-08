@@ -5,6 +5,7 @@ description = "Santa Claus finds his sleigh stuck in the sand on a Florida beach
 
 [taxonomies]
 xmas_genres = ["Fantasy", "Family"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/santa-and-the-ice-cream-bunny/"

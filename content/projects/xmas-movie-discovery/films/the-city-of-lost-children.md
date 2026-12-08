@@ -5,6 +5,7 @@ description = "A scientist in a surrealist society kidnaps children to steal the
 
 [taxonomies]
 xmas_genres = ["Fantasy", "Science Fiction", "Adventure"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-city-of-lost-children/"

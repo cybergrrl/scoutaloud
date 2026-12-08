@@ -5,6 +5,7 @@ description = "Mickey, Minnie, and their famous friends Goofy, Donald, Daisy and
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "Comedy"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/mickeys-once-upon-a-christmas/"

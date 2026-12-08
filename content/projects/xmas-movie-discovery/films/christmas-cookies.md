@@ -5,6 +5,7 @@ description = "Aunt Sally's Christmas Cookie Company is sold to a large conglome
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Drama", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-cookies/"

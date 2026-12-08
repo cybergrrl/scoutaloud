@@ -5,6 +5,7 @@ description = "A group of thirty-something friends from high school create their
 
 [taxonomies]
 xmas_genres = ["Horror", "Thriller", "TV Movie"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/pooka-lives/"

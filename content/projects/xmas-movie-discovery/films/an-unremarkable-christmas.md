@@ -5,6 +5,7 @@ description = ""
 
 [taxonomies]
 xmas_genres = ["Comedy", "TV Movie", "Global"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/an-unremarkable-christmas/"

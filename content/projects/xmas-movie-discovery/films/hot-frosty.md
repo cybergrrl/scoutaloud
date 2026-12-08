@@ -5,6 +5,7 @@ description = "When a young widow's magic scarf brings a dashing snowman to life
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/hot-frosty/"

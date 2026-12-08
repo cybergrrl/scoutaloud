@@ -5,6 +5,7 @@ description = "Two friends take their buddy to a secluded cabin to take his mind
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/yule-log/"

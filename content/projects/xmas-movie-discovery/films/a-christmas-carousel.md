@@ -5,6 +5,7 @@ description = "When Lila is hired by the Royal Family of Ancadia to repair a car
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-christmas-carousel/"

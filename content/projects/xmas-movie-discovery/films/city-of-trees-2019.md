@@ -5,6 +5,7 @@ description = "A 20-something woman goes back to her hometown for the holidays f
 
 [taxonomies]
 xmas_genres = ["Romance", "Drama", "Queer"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/city-of-trees-2019/"

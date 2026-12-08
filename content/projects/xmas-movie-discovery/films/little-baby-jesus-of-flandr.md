@@ -5,6 +5,7 @@ description = "When the three beggars Suskewiet, Pitje Vogel and Schrobberbeeck 
 
 [taxonomies]
 xmas_genres = ["Drama", "Global"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/little-baby-jesus-of-flandr/"

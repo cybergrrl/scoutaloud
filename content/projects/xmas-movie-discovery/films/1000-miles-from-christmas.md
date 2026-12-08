@@ -5,6 +5,7 @@ description = "An auditor who completely despises Christmas is sent to a small t
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance", "Family", "Global"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/1000-miles-from-christmas/"

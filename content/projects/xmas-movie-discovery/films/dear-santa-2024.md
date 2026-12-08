@@ -5,6 +5,7 @@ description = "Likeable 6th grader Liam writes to Santa asking him to prove that
 
 [taxonomies]
 xmas_genres = ["Comedy", "Fantasy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/dear-santa-2024/"

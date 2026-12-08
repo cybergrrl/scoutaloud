@@ -5,6 +5,7 @@ description = "Unbeknownst to the trio, their corporate obligation will soon bec
 
 [taxonomies]
 xmas_genres = ["Horror", "Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/new-fears-eve/"

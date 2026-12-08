@@ -5,6 +5,7 @@ description = "On a snowy and cold Christmas Eve, Santa Claus accidentally steal
 
 [taxonomies]
 xmas_genres = ["Family"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/santa-stole-our-dog-a-merry-doggone-christmas/"

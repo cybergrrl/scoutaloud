@@ -5,6 +5,7 @@ description = "In New York City for their annual tradition of Christmas Eve deba
 
 [taxonomies]
 xmas_genres = ["Comedy", "Adventure", "Fantasy", "Hanukkah"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-night-before-2015/"

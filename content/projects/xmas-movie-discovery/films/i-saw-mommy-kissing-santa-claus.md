@@ -5,6 +5,7 @@ description = "A boy witnesses his mother kissing what he believes to be is the 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Family"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/i-saw-mommy-kissing-santa-claus/"

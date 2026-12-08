@@ -5,6 +5,7 @@ description = "Wedding planner Jessica Perez travels to a remote town in Alaska 
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/jingle-bell-bride/"

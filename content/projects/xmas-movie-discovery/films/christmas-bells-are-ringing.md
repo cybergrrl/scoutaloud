@@ -5,6 +5,7 @@ description = "Samantha, a freelance photographer, is returning to Cape Cod for 
 
 [taxonomies]
 xmas_genres = ["Family", "TV Movie", "Comedy", "Romance", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-bells-are-ringing/"

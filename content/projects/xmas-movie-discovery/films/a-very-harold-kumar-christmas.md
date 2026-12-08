@@ -5,6 +5,7 @@ description = "Six years have elapsed since Guantanamo Bay, leaving Harold and K
 
 [taxonomies]
 xmas_genres = ["Comedy"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-very-harold-kumar-christmas/"

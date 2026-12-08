@@ -5,6 +5,7 @@ description = "Donald Ingals and his wife Eunice are conventional and loving par
 
 [taxonomies]
 xmas_genres = ["Comedy", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/this-reckless-age/"

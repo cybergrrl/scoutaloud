@@ -5,6 +5,7 @@ description = "When Bobber undergoes experimental surgery to help him walk again
 
 [taxonomies]
 xmas_genres = ["Drama", "Family", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-comes-home-to-canaan/"

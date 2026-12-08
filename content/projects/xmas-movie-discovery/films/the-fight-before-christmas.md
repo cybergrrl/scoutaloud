@@ -5,6 +5,7 @@ description = "A white-trash woman, married to a very wealthy, very posh British
 
 [taxonomies]
 xmas_genres = ["Action", "Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-fight-before-christmas/"

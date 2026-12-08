@@ -5,6 +5,7 @@ description = "A young boy makes a snowman one Christmas Eve, which comes to lif
 
 [taxonomies]
 xmas_genres = ["Adventure", "Animation", "Family", "Fantasy"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-snowman/"

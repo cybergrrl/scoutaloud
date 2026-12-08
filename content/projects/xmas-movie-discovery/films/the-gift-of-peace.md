@@ -5,6 +5,7 @@ description = "Artist Traci is a once-devout Christian who has stopped believing
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Drama", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-gift-of-peace/"

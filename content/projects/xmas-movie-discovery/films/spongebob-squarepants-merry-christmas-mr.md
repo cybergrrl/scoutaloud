@@ -5,6 +5,7 @@ description = "When Plankton takes over the North Pole, SpongeBob, Mr. Krabs, an
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/spongebob-squarepants-merry-christmas-mr/"

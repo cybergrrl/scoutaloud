@@ -5,6 +5,7 @@ description = "When a celebrity baker is found unconscious during Winter Haven's
 
 [taxonomies]
 xmas_genres = ["Mystery", "TV Movie"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-christmas-cookie-caper-a-puzzle-time-mystery/"

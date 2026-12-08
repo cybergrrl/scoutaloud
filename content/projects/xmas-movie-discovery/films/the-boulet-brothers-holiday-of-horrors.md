@@ -5,6 +5,7 @@ description = "The Boulet Brothers and David Dastmalchian present a chilling hol
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-boulet-brothers-holiday-of-horrors/"

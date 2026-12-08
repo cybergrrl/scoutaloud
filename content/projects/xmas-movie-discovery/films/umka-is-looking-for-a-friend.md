@@ -5,6 +5,7 @@ description = "It is a continuation of adventures of the bear cub who searches f
 
 [taxonomies]
 xmas_genres = ["Animation"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/umka-is-looking-for-a-friend/"

@@ -5,6 +5,7 @@ description = "Rising music star Layne heads home to Nashville for New Year's Ev
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/i-hate-new-years/"

@@ -5,6 +5,7 @@ description = "Two longtime rivals and elementary school teachers duke it out du
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-cookie-cutter-christmas/"

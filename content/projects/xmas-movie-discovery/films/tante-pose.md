@@ -5,6 +5,7 @@ description = "The story of the sour old virgin who celebrates Christmas with th
 
 [taxonomies]
 xmas_genres = ["Comedy", "Drama", "Global"]
+xmas_decades = ["1940s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/tante-pose/"

@@ -5,6 +5,7 @@ description = "Emmy's book about living on an Australian farm is about to be a p
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance", "Drama", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-on-the-farm/"

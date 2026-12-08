@@ -5,6 +5,7 @@ description = "Longtime friends become feuding mothers-in-law when their childre
 
 [taxonomies]
 xmas_genres = ["Drama", "Comedy", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/prosperity/"

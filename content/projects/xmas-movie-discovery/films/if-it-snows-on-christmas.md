@@ -5,6 +5,7 @@ description = ""
 
 [taxonomies]
 xmas_genres = ["Romance", "Global"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/if-it-snows-on-christmas/"

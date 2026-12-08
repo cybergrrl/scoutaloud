@@ -5,6 +5,7 @@ description = "A dense fog falls over Southern California, sending a group of di
 
 [taxonomies]
 xmas_genres = ["Family", "Fantasy"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/santas-summer-house/"

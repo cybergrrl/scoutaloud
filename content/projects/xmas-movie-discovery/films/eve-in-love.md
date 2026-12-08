@@ -5,6 +5,7 @@ description = "Set within the Tokyo DisneySea theme park, the love lives of vari
 
 [taxonomies]
 xmas_genres = ["Comedy", "Drama", "Romance", "TV Movie", "Global"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/eve-in-love/"

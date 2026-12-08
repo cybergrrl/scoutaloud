@@ -5,6 +5,7 @@ description = "A wax sculptor opens a new museum years after he is severely inju
 
 [taxonomies]
 xmas_genres = ["Horror", "Mystery", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/mystery-of-the-wax-museum/"

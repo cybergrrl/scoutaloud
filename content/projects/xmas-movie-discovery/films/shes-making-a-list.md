@@ -5,6 +5,7 @@ description = "Naughty or Nice inspector Isabel Haynes doesn’t anticipate anyt
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "TV Movie", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/shes-making-a-list/"

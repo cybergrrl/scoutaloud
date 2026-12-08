@@ -5,6 +5,7 @@ description = "A Christmas obsessed Jewish boy on his way to sunny Florida figur
 
 [taxonomies]
 xmas_genres = ["Comedy", "Family", "Hanukkah"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/switchmas/"

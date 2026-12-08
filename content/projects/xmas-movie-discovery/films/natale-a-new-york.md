@@ -5,6 +5,7 @@ description = "Lillo (Christian De Sica) married Milena, one of the richest wome
 
 [taxonomies]
 xmas_genres = ["Comedy", "Global"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/natale-a-new-york/"

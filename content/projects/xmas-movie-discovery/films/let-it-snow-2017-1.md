@@ -5,6 +5,7 @@ description = "Jean-Gabriel intends to spend Christmas in the mountains quietly 
 
 [taxonomies]
 xmas_genres = ["Comedy"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/let-it-snow-2017-1/"

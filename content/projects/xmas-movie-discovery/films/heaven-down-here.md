@@ -5,6 +5,7 @@ description = "Inspired by Mickey Guyton’s song of the same name, “Heaven Do
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Drama", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/heaven-down-here/"

@@ -5,6 +5,7 @@ description = "John Denver's Christmas in Aspen starring among others The Nitty 
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Music"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/john-denvers-christmas-in-aspen/"

@@ -5,6 +5,7 @@ description = "An Alaskan town is in danger of destruction by a mystical snow gl
 
 [taxonomies]
 xmas_genres = ["Adventure", "Science Fiction", "TV Movie"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/snowmageddon/"

@@ -5,6 +5,7 @@ description = "Andy is a passionate artist whose family has been building Rose P
 
 [taxonomies]
 xmas_genres = ["Drama", "TV Movie", "Romance", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-rose-for-christmas/"

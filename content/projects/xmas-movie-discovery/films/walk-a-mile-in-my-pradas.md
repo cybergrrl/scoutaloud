@@ -5,6 +5,7 @@ description = "A little Christmas magic causes two coworkers with contrasting li
 
 [taxonomies]
 xmas_genres = ["Comedy", "Fantasy", "Romance", "Queer"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/walk-a-mile-in-my-pradas/"

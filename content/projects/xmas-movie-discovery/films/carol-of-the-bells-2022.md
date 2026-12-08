@@ -5,6 +5,7 @@ description = "Immortalised as one of the most scintillating and uplifting Chris
 
 [taxonomies]
 xmas_genres = ["Drama", "History", "Global"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/carol-of-the-bells-2022/"

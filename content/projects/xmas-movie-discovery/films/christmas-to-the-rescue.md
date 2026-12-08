@@ -5,6 +5,7 @@ description = "Four foster kids on the run find shelter in a mansion after rescu
 
 [taxonomies]
 xmas_genres = ["Family"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-to-the-rescue/"

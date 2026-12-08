@@ -5,6 +5,7 @@ description = "A New York chef returns to Boston to prepare her family's traditi
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "TV Movie", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-eve-feast/"

@@ -5,6 +5,7 @@ description = "In 1843, despite the fact that Dickens is a successful writer, th
 
 [taxonomies]
 xmas_genres = ["Drama", "History", "Comedy", "Family"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-man-who-invented-christmas/"

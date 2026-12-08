@@ -5,6 +5,7 @@ description = "On the night of Christ's birth, Mary and Joseph are visited by th
 
 [taxonomies]
 xmas_genres = ["Horror", "Comedy"]
+xmas_decades = []
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-miracle-1/"

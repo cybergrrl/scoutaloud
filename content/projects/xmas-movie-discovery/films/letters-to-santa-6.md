@@ -5,6 +5,7 @@ description = "As Christmas approaches, ambitious Mel struggles to host a grand 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance", "Global"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/letters-to-santa-6/"

@@ -5,6 +5,7 @@ description = "The story of driven, heartless, publishing executive, Carol Huffm
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Family", "Fantasy", "A Christmas Carol", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/its-christmas-carol/"

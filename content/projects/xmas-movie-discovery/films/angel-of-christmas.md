@@ -5,6 +5,7 @@ description = "Susan is a newspaper staffer who decides to generate some Christm
 
 [taxonomies]
 xmas_genres = ["Family", "TV Movie", "Romance", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/angel-of-christmas/"

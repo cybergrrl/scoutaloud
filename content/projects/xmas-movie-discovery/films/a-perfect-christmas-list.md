@@ -5,6 +5,7 @@ description = "As a last wish, a recently hospitalized grandmother, Evie, tasks 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Drama", "Family", "TV Movie"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-perfect-christmas-list/"

@@ -5,6 +5,7 @@ description = "On a Christmas Eve, a lifeless body of teenage boy is found. The 
 
 [taxonomies]
 xmas_genres = ["Action", "Thriller", "Global"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-carol/"

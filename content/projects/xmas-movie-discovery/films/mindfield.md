@@ -5,6 +5,7 @@ description = "In the long shadow of an experimental CIA mind control program, S
 
 [taxonomies]
 xmas_genres = ["Thriller"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/mindfield/"

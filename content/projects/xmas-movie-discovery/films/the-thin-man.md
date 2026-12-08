@@ -5,6 +5,7 @@ description = "Former detective Nick Charles has retired from police work, prefe
 
 [taxonomies]
 xmas_genres = ["Comedy", "Mystery", "Crime", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-thin-man/"

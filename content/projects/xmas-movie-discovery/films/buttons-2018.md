@@ -5,6 +5,7 @@ description = "During a time of robber barons, child labor, and rising industry,
 
 [taxonomies]
 xmas_genres = ["Drama"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/buttons-2018/"

@@ -5,6 +5,7 @@ description = "Tanya is a police detective who is reluctantly partnered with fel
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance", "Crime", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-santa-stakeout/"

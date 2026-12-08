@@ -5,6 +5,7 @@ description = "Molly is determined to prove to her family that her new networkin
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/mingle-all-the-way/"

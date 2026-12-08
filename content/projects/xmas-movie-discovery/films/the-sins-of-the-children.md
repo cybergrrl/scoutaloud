@@ -5,6 +5,7 @@ description = "A barber turns down a promising business venture in order to take
 
 [taxonomies]
 xmas_genres = ["Drama", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-sins-of-the-children/"

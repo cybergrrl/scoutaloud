@@ -5,6 +5,7 @@ description = "A former actress trying to break into directing tests her skills 
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Drama", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/twas-the-night-before-christmas-2022/"

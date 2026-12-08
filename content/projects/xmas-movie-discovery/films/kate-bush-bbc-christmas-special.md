@@ -5,6 +5,7 @@ description = "Kate Bush presents her Christmas Special in which she performs so
 
 [taxonomies]
 xmas_genres = ["Music"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/kate-bush-bbc-christmas-special/"

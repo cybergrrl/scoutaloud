@@ -5,6 +5,7 @@ description = "Based on the work of Nikolay Gogol. Handsome blacksmith Vakula wh
 
 [taxonomies]
 xmas_genres = ["Animation", "Fantasy", "Adventure", "Global"]
+xmas_decades = ["1950s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-night-before-christmas-1951/"

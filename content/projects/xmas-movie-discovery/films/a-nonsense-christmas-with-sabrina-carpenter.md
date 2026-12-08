@@ -5,6 +5,7 @@ description = "Pop icon Sabrina Carpenter jingles all the bells in her first-eve
 
 [taxonomies]
 xmas_genres = ["Music", "Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-nonsense-christmas-with-sabrina-carpenter/"

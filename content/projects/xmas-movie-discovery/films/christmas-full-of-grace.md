@@ -5,6 +5,7 @@ description = "After discovering a betrayal, Carlinhos takes a fun stranger to a
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "Global"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-full-of-grace/"

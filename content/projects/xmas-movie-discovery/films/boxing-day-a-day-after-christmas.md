@@ -5,6 +5,7 @@ description = "Money is not necessarily the key to happiness. It can easily be c
 
 [taxonomies]
 xmas_genres = ["Drama", "Family"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/boxing-day-a-day-after-christmas/"

@@ -5,6 +5,7 @@ description = "Marie helps her family's Copenhagen inn at Christmas when Ryan ar
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-danish-christmas/"

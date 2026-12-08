@@ -5,6 +5,7 @@ description = "To save her parents' small-town nightclub, a Broadway dancer stag
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-merry-gentlemen/"

@@ -5,6 +5,7 @@ description = "Forty years on from the release of the hit single by charity supe
 
 [taxonomies]
 xmas_genres = ["Documentary", "Music"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-making-of-do-they-know-its-christmas/"

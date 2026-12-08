@@ -5,6 +5,7 @@ description = "When Danielle’s husband goes missing in action during his deplo
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Drama", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-bedtime-stories/"

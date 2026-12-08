@@ -5,6 +5,7 @@ description = "A Father Christmas ornament climbs down from a decorated tree, an
 
 [taxonomies]
 xmas_genres = ["Animation", "Fantasy", "Global"]
+xmas_decades = ["Before 1930"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-insects-christmas/"

@@ -5,6 +5,7 @@ description = "Pitch, the mean-spirited devil, is trying to ruin Christmas. Sant
 
 [taxonomies]
 xmas_genres = ["Family", "Fantasy", "Comedy", "Global"]
+xmas_decades = ["1950s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/santa-claus-1959/"

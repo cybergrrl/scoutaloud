@@ -5,6 +5,7 @@ description = "Karate champion Matt Logan is enlisted by the police to train off
 
 [taxonomies]
 xmas_genres = ["Action", "Adventure", "Crime", "Drama", "Thriller"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-force-of-one/"

@@ -5,6 +5,7 @@ description = "Interim school superintendent Eve Morgan finds herself in a tough
 
 [taxonomies]
 xmas_genres = ["Romance", "Drama", "TV Movie", "Music", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/its-christmas-eve/"

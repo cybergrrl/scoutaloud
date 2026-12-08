@@ -5,6 +5,7 @@ description = "Annie, a lawyer, must help her loved ones this holiday season. He
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-by-starlight/"

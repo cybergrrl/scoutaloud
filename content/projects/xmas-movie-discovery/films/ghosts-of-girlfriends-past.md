@@ -5,6 +5,7 @@ description = "Celebrity photographer Connor Mead lives life in the fast lane, c
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "Fantasy", "A Christmas Carol"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/ghosts-of-girlfriends-past/"

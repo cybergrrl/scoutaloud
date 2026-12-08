@@ -5,6 +5,7 @@ description = "The storm-swept and depopulated town of Leffert’s Corners has b
 
 [taxonomies]
 xmas_genres = ["Horror", "Crime"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/lurking-fear/"

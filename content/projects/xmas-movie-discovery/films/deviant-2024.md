@@ -5,6 +5,7 @@ description = "Javier skips Christmas eve family dinner for a date made on a kin
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/deviant-2024/"

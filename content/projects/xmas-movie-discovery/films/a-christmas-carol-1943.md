@@ -5,6 +5,7 @@ description = "An early experimental television broadcast of Dickens's famous no
 
 [taxonomies]
 xmas_genres = ["Drama", "Fantasy", "TV Movie", "A Christmas Carol"]
+xmas_decades = ["1940s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-christmas-carol-1943/"

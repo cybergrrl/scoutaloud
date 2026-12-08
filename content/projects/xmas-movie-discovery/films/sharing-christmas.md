@@ -5,6 +5,7 @@ description = "A real estate developer is given the opportunity of his career to
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/sharing-christmas/"

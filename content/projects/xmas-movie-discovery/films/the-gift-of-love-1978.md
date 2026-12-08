@@ -5,6 +5,7 @@ description = "Inspired by O. Henry's short story about a young bride and groom,
 
 [taxonomies]
 xmas_genres = ["Romance", "Drama", "TV Movie"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-gift-of-love-1978/"

@@ -5,6 +5,7 @@ description = "Using a special camera that can see spirits, a family must protec
 
 [taxonomies]
 xmas_genres = ["Horror", "Thriller"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/paranormal-activity-the-ghost-dimension/"

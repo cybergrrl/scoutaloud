@@ -5,6 +5,7 @@ description = "Eighteen months after the events at the UNEEDA Warehouse in Louis
 
 [taxonomies]
 xmas_genres = ["Horror", "Comedy"]
+xmas_decades = []
 
 [extra]
 film_url = "https://letterboxd.com/film/return-of-the-living-dead/"

@@ -5,6 +5,7 @@ description = "During a freak blizzard, a remote British lodge is shut down with
 
 [taxonomies]
 xmas_genres = ["Family", "Royal Christmas"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-snowed-in-with-a-prince/"

@@ -5,6 +5,7 @@ description = "The story of a young man who goes hysterically mute when choosing
 
 [taxonomies]
 xmas_genres = ["Queer"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/charlie-2015-3/"

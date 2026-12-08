@@ -5,6 +5,7 @@ description = "A youth choir director needs to write a big song for the Christma
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-christmas-love-story/"

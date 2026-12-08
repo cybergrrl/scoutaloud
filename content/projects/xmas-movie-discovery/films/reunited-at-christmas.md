@@ -5,6 +5,7 @@ description = "Frazzled and struggling with writer’s block, novelist Samantha,
 
 [taxonomies]
 xmas_genres = ["Family", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/reunited-at-christmas/"

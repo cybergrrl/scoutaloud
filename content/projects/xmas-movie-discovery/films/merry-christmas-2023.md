@@ -5,6 +5,7 @@ description = "Tomorrow is Christmas at Vincent and Beatrice Barand's house. Vin
 
 [taxonomies]
 xmas_genres = ["Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/merry-christmas-2023/"

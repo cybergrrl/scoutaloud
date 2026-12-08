@@ -5,6 +5,7 @@ description = "Wayne gets a new rookie partner, Lanny, after his previous partne
 
 [taxonomies]
 xmas_genres = ["Animation", "Fantasy", "Family"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/prep-landing/"

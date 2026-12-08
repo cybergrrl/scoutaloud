@@ -5,6 +5,7 @@ description = "A gothic tale of obsession between a haunted young woman and the 
 
 [taxonomies]
 xmas_genres = ["Horror", "Fantasy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/nosferatu-2024/"

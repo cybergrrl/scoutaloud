@@ -5,6 +5,7 @@ description = "On Anna's birthday, Elsa and Kristoff are determined to give her 
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "Comedy", "Fantasy"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/frozen-fever/"

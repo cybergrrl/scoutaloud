@@ -5,6 +5,7 @@ description = "An offbeat, irreverent musical documentary that tells the story o
 
 [taxonomies]
 xmas_genres = ["Documentary", "Music"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/dreaming-of-a-jewish-christmas/"

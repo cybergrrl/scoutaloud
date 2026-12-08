@@ -5,6 +5,7 @@ description = "After a savage gang of Vikings invade a Saxon Castle, murdering a
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/pagan-warrior/"

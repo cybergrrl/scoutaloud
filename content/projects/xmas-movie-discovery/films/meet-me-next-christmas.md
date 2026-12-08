@@ -5,6 +5,7 @@ description = "On a quest to reconnect with the man of her dreams, Layla races a
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "Musical"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/meet-me-next-christmas/"

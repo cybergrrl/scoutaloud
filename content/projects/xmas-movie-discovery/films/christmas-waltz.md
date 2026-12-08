@@ -5,6 +5,7 @@ description = "After Avery’s storybook Christmas wedding is canceled unexpecte
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Drama", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-waltz/"

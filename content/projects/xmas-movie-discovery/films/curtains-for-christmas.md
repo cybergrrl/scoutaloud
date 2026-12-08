@@ -5,6 +5,7 @@ description = "Holly absolutely loves Christmas movies!  After meeting a man wit
 
 [taxonomies]
 xmas_genres = ["Horror", "Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/curtains-for-christmas/"

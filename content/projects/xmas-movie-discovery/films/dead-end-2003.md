@@ -5,6 +5,7 @@ description = "On Christmas Eve, while driving to see his in-laws with his famil
 
 [taxonomies]
 xmas_genres = ["Mystery", "Horror", "Thriller"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/dead-end-2003/"

@@ -5,6 +5,7 @@ description = "While en route to a holiday gathering, young Ron teases his wife 
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/psycho-santa/"

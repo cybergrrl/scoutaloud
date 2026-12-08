@@ -5,6 +5,7 @@ description = "Franz Kafka is working on his Metamorphosis, but he's suffering f
 
 [taxonomies]
 xmas_genres = ["Comedy", "Fantasy", "Global"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/franz-kafkas-its-a-wonderful-life/"

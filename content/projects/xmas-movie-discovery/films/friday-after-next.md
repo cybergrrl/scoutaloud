@@ -5,6 +5,7 @@ description = "Craig and his cousin Day-Day have finally moved out of their pare
 
 [taxonomies]
 xmas_genres = ["Comedy", "Drama"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/friday-after-next/"

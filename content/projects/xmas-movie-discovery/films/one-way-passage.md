@@ -5,6 +5,7 @@ description = "A terminally ill woman and a debonair murderer facing execution m
 
 [taxonomies]
 xmas_genres = ["Romance", "Drama", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/one-way-passage/"

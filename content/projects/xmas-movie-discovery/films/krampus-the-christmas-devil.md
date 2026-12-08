@@ -5,6 +5,7 @@ description = "Jeremy, a local police officer leads a life of a confusing past, 
 
 [taxonomies]
 xmas_genres = ["Horror", "Action", "Thriller"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/krampus-the-christmas-devil/"

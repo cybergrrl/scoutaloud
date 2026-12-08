@@ -5,6 +5,7 @@ description = "Cristina and her mother live in an inner world of fear and pain, 
 
 [taxonomies]
 xmas_genres = ["Horror", "Global"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/merry-little-christmas/"

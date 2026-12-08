@@ -5,6 +5,7 @@ description = "The Mischief Theatre Company return as the Cornley Polytechnic Dr
 
 [taxonomies]
 xmas_genres = ["Comedy", "TV Movie"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-christmas-carol-goes-wrong/"

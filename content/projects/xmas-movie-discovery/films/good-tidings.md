@@ -5,6 +5,7 @@ description = "A homeless war-veteran with a chequered past must rely on a side 
 
 [taxonomies]
 xmas_genres = ["Thriller", "Horror"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/good-tidings/"

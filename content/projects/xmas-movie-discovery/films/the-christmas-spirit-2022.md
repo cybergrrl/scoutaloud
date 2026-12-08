@@ -5,6 +5,7 @@ description = "A wrestling fan is instructed to kidnap a teenage girl who bears 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Thriller"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-spirit-2022/"

@@ -5,6 +5,7 @@ description = "When Belinda heads back to her hometown for the holidays, things 
 
 [taxonomies]
 xmas_genres = ["Romance", "Drama", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-scavenger-hunt/"

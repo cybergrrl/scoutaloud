@@ -5,6 +5,7 @@ description = "A house flipper heads to Ireland to renovate and sell a cottage, 
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/tis-the-season-to-be-irish/"

@@ -5,6 +5,7 @@ description = "Bill Murray worries no one will show up to his TV show due to a m
 
 [taxonomies]
 xmas_genres = ["Comedy", "Music", "TV Movie", "Musical"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-very-murray-christmas/"

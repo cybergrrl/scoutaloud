@@ -5,6 +5,7 @@ description = "A scorned woman dreams of revenge on the man who betrayed her."
 
 [taxonomies]
 xmas_genres = ["Drama", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/you-cant-buy-everything/"

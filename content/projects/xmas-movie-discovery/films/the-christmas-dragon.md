@@ -5,6 +5,7 @@ description = "After receiving a magic crystal from a dying elf and a message to
 
 [taxonomies]
 xmas_genres = ["Family", "Fantasy", "Adventure"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-dragon/"

@@ -5,6 +5,7 @@ description = "You better watch out, literally, because Santa and his bi-polar e
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/slaughter-claus/"

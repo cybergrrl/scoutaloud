@@ -5,6 +5,7 @@ description = "In 1958, Maggie is an heiress from Philadelphia who puts her high
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Comedy", "Fantasy", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-holiday-spectacular/"

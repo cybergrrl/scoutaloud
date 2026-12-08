@@ -5,6 +5,7 @@ description = "Sam makes the most of his time with the Whistling Winter Owl, whi
 
 [taxonomies]
 xmas_genres = ["Adventure"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-christmas-story-the-raspberry-jam-shant-shatter-on-christmas-eve/"

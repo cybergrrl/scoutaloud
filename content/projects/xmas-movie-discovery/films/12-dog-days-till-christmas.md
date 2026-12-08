@@ -5,6 +5,7 @@ description = "After being assigned to an animal rescue shelter as part of his c
 
 [taxonomies]
 xmas_genres = ["Family", "TV Movie"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/12-dog-days-till-christmas/"

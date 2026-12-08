@@ -5,6 +5,7 @@ description = "A salvage crew finds a relic box on an abandoned ship. Opening it
 
 [taxonomies]
 xmas_genres = ["Horror", "Science Fiction"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/krampus-in-space/"

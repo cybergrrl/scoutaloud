@@ -5,6 +5,7 @@ description = "When Charlie Brown complains about the overwhelming materialism t
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "Comedy", "TV Movie"]
+xmas_decades = ["1960s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-charlie-brown-christmas/"

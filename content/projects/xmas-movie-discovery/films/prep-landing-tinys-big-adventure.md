@@ -5,6 +5,7 @@ description = "Tiny's Big Adventure is a two-minute computer animated short that
 
 [taxonomies]
 xmas_genres = ["Animation", "Family"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/prep-landing-tinys-big-adventure/"

@@ -5,6 +5,7 @@ description = "A young elf mistakes a tiny alien for a Christmas gift, not knowi
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "Fantasy", "Comedy", "Science Fiction"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/alien-xmas/"

@@ -5,6 +5,7 @@ description = "This Christmas, Damian Wayne wants to be a superhero like his dad
 
 [taxonomies]
 xmas_genres = ["Animation", "Action", "Family", "Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/merry-little-batman/"

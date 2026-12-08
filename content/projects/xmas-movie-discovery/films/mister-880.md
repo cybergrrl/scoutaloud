@@ -5,6 +5,7 @@ description = "The Skipper is a charming old man loved by all his neighbors. Wha
 
 [taxonomies]
 xmas_genres = ["Comedy", "Crime", "Romance"]
+xmas_decades = ["1950s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/mister-880/"

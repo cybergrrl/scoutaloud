@@ -5,6 +5,7 @@ description = "With Christmas Eve just around the corner in bustling New York, f
 
 [taxonomies]
 xmas_genres = ["Drama"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/noel/"

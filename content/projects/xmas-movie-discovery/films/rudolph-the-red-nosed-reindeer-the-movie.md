@@ -5,6 +5,7 @@ description = "Young Rudolph suffers a childhood accident that sees his nose tur
 
 [taxonomies]
 xmas_genres = ["Animation", "Family"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/rudolph-the-red-nosed-reindeer-the-movie/"

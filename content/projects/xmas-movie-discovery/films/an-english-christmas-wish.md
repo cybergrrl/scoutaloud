@@ -5,6 +5,7 @@ description = "London fashion photographer Elise St. Lawrence reluctantly return
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/an-english-christmas-wish/"

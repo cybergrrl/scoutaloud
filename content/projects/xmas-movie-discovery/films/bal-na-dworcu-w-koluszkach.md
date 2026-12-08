@@ -5,6 +5,7 @@ description = "During the \"winter of the century,\" impatient passengers wait f
 
 [taxonomies]
 xmas_genres = ["Drama", "Global"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/bal-na-dworcu-w-koluszkach/"

@@ -5,6 +5,7 @@ description = "Clinging to her belief in Santa Claus, an eight-year-old girl nam
 
 [taxonomies]
 xmas_genres = ["Family", "Drama", "Fantasy"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/prancer/"

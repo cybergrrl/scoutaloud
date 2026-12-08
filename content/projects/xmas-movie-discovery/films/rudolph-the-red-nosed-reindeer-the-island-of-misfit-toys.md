@@ -5,6 +5,7 @@ description = "When the mysterious Toy Taker grabs all of Santa's toys, it looks
 
 [taxonomies]
 xmas_genres = ["Animation", "Family"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/rudolph-the-red-nosed-reindeer-the-island-of-misfit-toys/"

@@ -5,6 +5,7 @@ description = "Lizzie Richfield is at a crossroads when she lands a job as house
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Comedy", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/coming-home-for-christmas-2017/"

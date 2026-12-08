@@ -5,6 +5,7 @@ description = "In late nineteenth-century Russia, Martin Avdeitch is a humble sh
 
 [taxonomies]
 xmas_genres = ["Drama", "Family", "Fantasy"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/winter-thaw/"

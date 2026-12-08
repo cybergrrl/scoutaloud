@@ -5,6 +5,7 @@ description = "A Christmas story. The goat is the solution to the problems of a 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Fantasy", "Family", "Drama"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-goat/"

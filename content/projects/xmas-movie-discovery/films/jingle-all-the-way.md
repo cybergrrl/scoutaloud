@@ -5,6 +5,7 @@ description = "Howard Langston, a salesman for a mattress company, is constantly
 
 [taxonomies]
 xmas_genres = ["Family", "Adventure", "Comedy"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/jingle-all-the-way/"

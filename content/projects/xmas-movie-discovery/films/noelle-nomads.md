@@ -5,6 +5,7 @@ description = "Before they can embark on their luxurious Hawaiian holiday, uptig
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/noelle-nomads/"

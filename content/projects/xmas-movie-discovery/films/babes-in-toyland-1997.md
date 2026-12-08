@@ -5,6 +5,7 @@ description = "With just days to go before presents are scheduled for Christmas 
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "Fantasy", "Musical"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/babes-in-toyland-1997/"

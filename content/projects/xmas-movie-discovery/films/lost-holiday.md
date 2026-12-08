@@ -5,6 +5,7 @@ description = "Margaret Rockland is as depressed as the ubiquitous Christmas car
 
 [taxonomies]
 xmas_genres = ["Mystery", "Comedy"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/lost-holiday/"

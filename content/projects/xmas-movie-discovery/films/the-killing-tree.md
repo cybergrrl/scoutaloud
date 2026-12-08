@@ -5,6 +5,7 @@ description = "On Christmas Eve, a scorned widow casts an ancient spell to resur
 
 [taxonomies]
 xmas_genres = ["Horror", "Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-killing-tree/"

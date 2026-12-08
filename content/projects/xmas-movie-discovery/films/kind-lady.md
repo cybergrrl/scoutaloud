@@ -5,6 +5,7 @@ description = "Mary, a woman with good intentions, takes pity on Henry, an artis
 
 [taxonomies]
 xmas_genres = ["Crime", "Drama", "Thriller", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/kind-lady/"

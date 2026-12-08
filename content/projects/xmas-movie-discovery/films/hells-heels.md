@@ -5,6 +5,7 @@ description = "The sheriff runs Oswald the Rabbit out of town; but then Oswald f
 
 [taxonomies]
 xmas_genres = ["Animation", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/hells-heels/"

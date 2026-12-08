@@ -5,6 +5,7 @@ description = "An overly win-driven sportscaster goes too far and must perform c
 
 [taxonomies]
 xmas_genres = ["Family", "TV Movie"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/silver-bells-2015/"

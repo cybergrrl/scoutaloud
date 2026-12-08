@@ -1,0 +1,39 @@
+{% extends "xmas_genres/list.html" %}
+
+{% block title %}Browse by Decade - Christmas Movie Discovery{% endblock title %}
+
+{% block content %}
+<div class="content-standard">
+  <div class="hero-section">
+    <h1 class="main-title">Browse by Decade</h1>
+    <p class="subtitle">Pick an era to explore festive films</p>
+  </div>
+
+  <p class="breadcrumb"><a href="/projects/xmas-movie-discovery/">← Back to all movies</a></p>
+
+  <div class="genre-grid">
+    {% for term in terms %}{% if term.name == "Before 1930" %}
+    <a href="{{ term.permalink }}" class="genre-card">
+      <h3 class="genre-name">{{ term.name }}</h3>
+      <p class="genre-count">{{ term.pages | length }} movies</p>
+    </a>
+    {% endif %}{% endfor %}
+    {% for term in terms | sort(attribute="name") %}{% if term.name != "Before 1930" %}
+    <a href="{{ term.permalink }}" class="genre-card">
+      <h3 class="genre-name">{{ term.name }}</h3>
+      <p class="genre-count">{{ term.pages | length }} movies</p>
+    </a>
+    {% endif %}{% endfor %}
+  </div>
+</div>
+{% endblock content %}
+
+{% block og_url %}{{ config.base_url }}/xmas-decades/{% endblock og_url %}
+{% block og_title %}Browse Christmas Movies by Decade{% endblock og_title %}
+{% block og_description %}Explore Christmas movies by decade, from silent-era shorts to this year's releases.{% endblock og_description %}
+
+{% block twitter_url %}{{ config.base_url }}/xmas-decades/{% endblock twitter_url %}
+{% block twitter_title %}Browse Christmas Movies by Decade{% endblock twitter_title %}
+{% block twitter_description %}Explore Christmas movies by decade, from silent-era shorts to this year's releases.{% endblock twitter_description %}
+
+{% block meta_description %}Explore Christmas movies by decade, from silent-era shorts to this year's releases.{% endblock meta_description %}

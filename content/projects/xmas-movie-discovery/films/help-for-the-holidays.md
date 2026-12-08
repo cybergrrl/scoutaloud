@@ -5,6 +5,7 @@ description = "Although she loves Christmas, Santa’s elf Christine (Summer Gla
 
 [taxonomies]
 xmas_genres = ["Family", "Fantasy", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/help-for-the-holidays/"

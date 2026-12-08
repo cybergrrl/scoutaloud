@@ -5,6 +5,7 @@ description = "Melanie Beck is the only surviving victim of a killer-rapist who 
 
 [taxonomies]
 xmas_genres = ["Horror", "Thriller"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/night-killer/"

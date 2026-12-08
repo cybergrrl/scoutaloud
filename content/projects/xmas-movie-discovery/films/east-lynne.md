@@ -5,6 +5,7 @@ description = "The refined Lady Isabel Carlisle, after leaving her family and en
 
 [taxonomies]
 xmas_genres = ["Drama", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/east-lynne/"

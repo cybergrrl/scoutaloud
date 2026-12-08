@@ -5,6 +5,7 @@ description = "It’s Christmastime and the far-flung members of the Rodriguez f
 
 [taxonomies]
 xmas_genres = ["Comedy", "Drama", "Romance"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/nothing-like-the-holidays/"

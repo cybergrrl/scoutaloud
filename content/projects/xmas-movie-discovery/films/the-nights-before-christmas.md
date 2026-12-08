@@ -5,6 +5,7 @@ description = "When a series of murders in the run up to Christmas are found to 
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-nights-before-christmas/"

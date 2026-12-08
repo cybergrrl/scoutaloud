@@ -5,6 +5,7 @@ description = "Completely on her own, Sarah spends her time at home, waiting for
 
 [taxonomies]
 xmas_genres = ["Horror", "Thriller"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/inside-2016/"

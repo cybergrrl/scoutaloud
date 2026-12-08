@@ -5,6 +5,7 @@ description = "Lauren Gabriel leaves everything behind in Boston to embark on a 
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-town-1/"

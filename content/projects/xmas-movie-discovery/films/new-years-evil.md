@@ -5,6 +5,7 @@ description = "During a live punk-rock New Year's Eve TV programme, the presente
 
 [taxonomies]
 xmas_genres = ["Horror", "Thriller"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/new-years-evil/"

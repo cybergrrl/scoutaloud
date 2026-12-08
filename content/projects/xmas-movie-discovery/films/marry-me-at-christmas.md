@@ -5,6 +5,7 @@ description = "Organizing a Christmas wedding is a true treat for bridal boutiqu
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/marry-me-at-christmas/"

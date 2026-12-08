@@ -5,6 +5,7 @@ description = "Christmas in the Smokies is a modern day Christmas classic set in
 
 [taxonomies]
 xmas_genres = ["Family", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-in-the-smokies/"

@@ -5,6 +5,7 @@ description = "An ordinary young boy called Nikolas sets out on an extraordinary
 
 [taxonomies]
 xmas_genres = ["Family", "Adventure", "Fantasy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-boy-called-christmas/"

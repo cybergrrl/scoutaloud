@@ -5,6 +5,7 @@ description = "When Grace's former classmate (and crush) Ryan arrives home for C
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "TV Movie", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/operation-mistletoe/"

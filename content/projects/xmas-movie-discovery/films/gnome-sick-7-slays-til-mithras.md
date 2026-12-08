@@ -5,6 +5,7 @@ description = "Killer gnomes terrorize Christmas, CA. The Santa-slasher’s lega
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/gnome-sick-7-slays-til-mithras/"

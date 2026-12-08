@@ -5,6 +5,7 @@ description = "The original traditional one-hundred-percent red-blooded two-fist
 
 [taxonomies]
 xmas_genres = ["Comedy"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-christmas-story-2/"

@@ -5,6 +5,7 @@ description = "A bumbling Christmas elf whose Santa's helper job is jeopardized 
 
 [taxonomies]
 xmas_genres = ["Family", "Comedy", "Fantasy", "Adventure", "Global"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/elf-me/"

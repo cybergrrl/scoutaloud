@@ -5,6 +5,7 @@ description = "Black Santas are local heroes, spreading joy and love to children
 
 [taxonomies]
 xmas_genres = ["Documentary"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/american-santa/"

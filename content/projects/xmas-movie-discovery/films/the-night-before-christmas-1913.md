@@ -5,6 +5,7 @@ description = "It is Christmas Eve, and the town witches’ son, a blacksmith, s
 
 [taxonomies]
 xmas_genres = ["Comedy", "Fantasy", "Global"]
+xmas_decades = ["Before 1930"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-night-before-christmas-1913/"

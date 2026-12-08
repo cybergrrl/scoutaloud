@@ -5,6 +5,7 @@ description = "In the year 3978 global warming has made a desert of the North Po
 
 [taxonomies]
 xmas_genres = []
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-with-cookie/"

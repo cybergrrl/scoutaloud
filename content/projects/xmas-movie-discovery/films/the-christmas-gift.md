@@ -5,6 +5,7 @@ description = "A widowed New York City architect and his young daughter take a C
 
 [taxonomies]
 xmas_genres = ["Drama", "Family", "TV Movie"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-gift/"

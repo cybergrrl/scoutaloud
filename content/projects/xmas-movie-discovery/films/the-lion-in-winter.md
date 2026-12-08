@@ -5,6 +5,7 @@ description = "Christmas 1183, Angevin Empire: King Henry II plans to announce h
 
 [taxonomies]
 xmas_genres = ["Drama", "History"]
+xmas_decades = ["1960s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-lion-in-winter/"

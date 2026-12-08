@@ -5,6 +5,7 @@ description = "A separated couple feign marital bliss on national television to 
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Comedy", "Drama", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/cranberry-christmas/"

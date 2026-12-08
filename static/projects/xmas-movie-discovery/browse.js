@@ -5,14 +5,19 @@ const POSTER_BASE_URL = "https://image.tmdb.org/t/p/w342";
 const filmsUrl = document.currentScript.dataset.filmsUrl;
 const grid = document.querySelector(".movie-grid");
 const controls = document.querySelector(".list-controls");
+const genreSelect = document.querySelector("#genre-select");
+const decadeSelect = document.querySelector("#decade-select");
 const searchForm = document.querySelector("form[role='search']");
 const searchInput = document.querySelector("#title-search");
 const sortSelect = document.querySelector("#sort-select");
 const cardTemplate = document.querySelector("#movie-card-template");
 const statusRegion = document.querySelector("#browse-status");
 const baseUrl = grid.dataset.baseUrl;
-const genre = grid.dataset.genre;
+const homeUrl = controls.dataset.homeUrl;
+const pageGenre = genreSelect.value;
+const pageDecade = decadeSelect.value;
 
+const zolaOptions = new Map([genreSelect, decadeSelect].map((select) => [select, [...select.options]]));
 const zolaCards = [...grid.children];
 const zolaPagePath = location.pathname;
 const zolaPagination = document.querySelector(".pagination");
@@ -64,21 +69,74 @@ function loadFilms() {
   return filmsRequest;
 }
 
-function readUrlState() {
-  const params = new URLSearchParams(location.search);
-  const sort = params.get("sort") in sorts ? params.get("sort") : "";
-  const query = params.get("q") ?? "";
-  const page = Math.max(1, parseInt(params.get("page"), 10) || 1);
-  return { query, sort, page };
+function isOption(select, value) {
+  return [...select.options].some((option) => option.value === value);
 }
 
-function urlFor({ query, sort, page }) {
+function optionPath(select, value) {
+  return [...select.options].find((option) => option.value === value).dataset.path;
+}
+
+function readUrlState() {
+  const params = new URLSearchParams(location.search);
+  const decadeParam = params.get("decade") ?? "";
+  return {
+    genre: pageGenre,
+    decade: pageDecade || (isOption(decadeSelect, decadeParam) ? decadeParam : ""),
+    query: params.get("q") ?? "",
+    sort: params.get("sort") in sorts ? params.get("sort") : "",
+    page: Math.max(1, parseInt(params.get("page"), 10) || 1),
+  };
+}
+
+function pathFor({ genre, decade }) {
+  if (genre) return optionPath(genreSelect, genre);
+  if (decade) return optionPath(decadeSelect, decade);
+  return homeUrl;
+}
+
+function urlFor(state) {
   const params = new URLSearchParams();
-  if (query) params.set("q", query);
-  if (sort) params.set("sort", sort);
-  if (page > 1) params.set("page", page);
+  if (state.genre && state.decade) params.set("decade", state.decade);
+  if (state.query) params.set("q", state.query);
+  if (state.sort) params.set("sort", state.sort);
+  if (state.page > 1) params.set("page", state.page);
   const search = params.toString();
-  return search ? `${baseUrl}?${search}` : baseUrl;
+  return search ? `${pathFor(state)}?${search}` : pathFor(state);
+}
+
+function restoreOptions(select) {
+  select.replaceChildren(...zolaOptions.get(select));
+}
+
+function narrowOptions(select, selectedValue, filmKey, otherKey, otherValue, films) {
+  const counts = new Map();
+  for (const film of films) {
+    if (!film[otherKey].includes(otherValue)) continue;
+    for (const value of film[filmKey]) counts.set(value, (counts.get(value) ?? 0) + 1);
+  }
+  const narrowed = zolaOptions
+    .get(select)
+    .filter((option) => !option.value || counts.has(option.value) || option.value === selectedValue)
+    .map((option) => {
+      const copy = option.cloneNode(true);
+      if (option.value) copy.textContent = option.textContent.replace(/\(\d+\)$/, `(${counts.get(option.value) ?? 0})`);
+      return copy;
+    });
+  select.replaceChildren(...narrowed);
+}
+
+function updateOptions(state, films) {
+  restoreOptions(genreSelect);
+  restoreOptions(decadeSelect);
+  if (films && state.decade && !pageDecade) narrowOptions(genreSelect, state.genre, "genres", "decades", state.decade, films);
+  if (films && state.genre && !pageGenre) narrowOptions(decadeSelect, state.decade, "decades", "genres", state.genre, films);
+  genreSelect.value = state.genre;
+  decadeSelect.value = state.decade;
+}
+
+function needsScript({ genre, decade, query, sort }) {
+  return Boolean(query || sort || (genre && decade));
 }
 
 function element(tag, className, text) {
@@ -165,18 +223,21 @@ function showPagination(pagination) {
   shownPagination = pagination;
 }
 
-function describe({ query, sort }, matchCount, page, pageCount) {
-  const position = `sorted by ${sorts[sort].label}, page ${page} of ${pageCount}`;
-  if (!query) return position.charAt(0).toUpperCase() + position.slice(1);
-  if (matchCount === 0) return `No movies match "${query}"`;
-  return `${matchCount} movies match "${query}", ${position}`;
+function describe(state, matchCount, page, pageCount) {
+  const filters = [state.genre, state.decade].filter(Boolean).join(", ");
+  const movies = `movies${filters ? ` (${filters})` : ""}${state.query ? ` matching "${state.query}"` : ""}`;
+  if (matchCount === 0) return `No ${movies}`;
+  return `${matchCount} ${movies}, sorted by ${sorts[state.sort].label}, page ${page} of ${pageCount}`;
 }
 
 async function render(state, moveFocus) {
-  if (sortSelect.value !== state.sort) sortSelect.value = state.sort;
+  genreSelect.value = state.genre;
+  decadeSelect.value = state.decade;
+  sortSelect.value = state.sort;
   if (document.activeElement !== searchInput && searchInput.value !== state.query) searchInput.value = state.query;
 
-  if (!state.query && !state.sort) {
+  if (!needsScript(state)) {
+    updateOptions(state, null);
     grid.replaceChildren(...zolaCards);
     showPagination(zolaPagination);
     statusRegion.textContent = "";
@@ -188,13 +249,17 @@ async function render(state, moveFocus) {
     films = await loadFilms();
   } catch {
     filmsRequest = undefined;
-    statusRegion.textContent = "Sorry, searching and sorting are unavailable right now.";
+    statusRegion.textContent = "Sorry, filtering and sorting are unavailable right now.";
     return;
   }
+  updateOptions(state, films);
 
   const searchTerm = normaliseForSearch(state.query);
   const matching = films.filter(
-    (film) => (!genre || film.genres.includes(genre)) && (!searchTerm || film.searchTitle.includes(searchTerm)),
+    (film) =>
+      (!state.genre || film.genres.includes(state.genre)) &&
+      (!state.decade || film.decades.includes(state.decade)) &&
+      (!searchTerm || film.searchTitle.includes(searchTerm)),
   );
   const sorted = matching.sort(sorts[state.sort].compare);
   const pageCount = Math.max(1, Math.ceil(sorted.length / FILMS_PER_PAGE));
@@ -205,7 +270,8 @@ async function render(state, moveFocus) {
     grid.replaceChildren(...shown.map(createCard));
     showPagination(buildPagination({ ...state, page }, pageCount, shown.length));
   } else {
-    grid.replaceChildren(element("p", "browse-empty", `No movies match "${state.query}".`));
+    const message = state.query ? `No movies match "${state.query}".` : "No movies match these filters.";
+    grid.replaceChildren(element("p", "browse-empty", message));
     showPagination(noPagination);
   }
   statusRegion.textContent = describe(state, matching.length, page, pageCount);
@@ -216,21 +282,33 @@ async function render(state, moveFocus) {
   }
 }
 
+function go(state, { replace = false, moveFocus = false } = {}) {
+  const leavesThisPage = pathFor(state) !== baseUrl;
+  const returnsToFirstZolaPage = !needsScript(state) && zolaPagePath !== baseUrl;
+  if (leavesThisPage || returnsToFirstZolaPage) {
+    location.assign(urlFor(state));
+    return;
+  }
+  history[replace ? "replaceState" : "pushState"](null, "", urlFor(state));
+  render(state, moveFocus);
+}
+
 function currentControlsState() {
-  return { query: searchInput.value.trim(), sort: sortSelect.value, page: 1 };
+  return {
+    genre: genreSelect.value,
+    decade: decadeSelect.value,
+    query: searchInput.value.trim(),
+    sort: sortSelect.value,
+    page: 1,
+  };
 }
 
 function applySearch() {
   clearTimeout(searchTimer);
   const state = currentControlsState();
-  if (state.query === readUrlState().query) return;
-  if (!state.query && !state.sort && zolaPagePath !== baseUrl) {
-    location.assign(baseUrl);
-    return;
-  }
-  const startingSearch = !readUrlState().query;
-  history[startingSearch ? "pushState" : "replaceState"](null, "", urlFor(state));
-  render(state, false);
+  const urlQuery = readUrlState().query;
+  if (state.query === urlQuery) return;
+  go(state, { replace: Boolean(urlQuery) });
 }
 
 searchInput.addEventListener("input", () => {
@@ -243,15 +321,9 @@ searchForm.addEventListener("submit", (event) => {
   applySearch();
 });
 
-sortSelect.addEventListener("change", () => {
-  const state = currentControlsState();
-  if (!state.query && !state.sort) {
-    location.assign(baseUrl);
-    return;
-  }
-  history.pushState(null, "", urlFor(state));
-  render(state, true);
-});
+for (const select of [genreSelect, decadeSelect, sortSelect]) {
+  select.addEventListener("change", () => go(currentControlsState(), { moveFocus: true }));
+}
 
 document.addEventListener("click", (event) => {
   const link = event.target.closest("[data-browse-pagination] a[data-page]");
@@ -263,7 +335,7 @@ document.addEventListener("click", (event) => {
 
 window.addEventListener("popstate", () => render(readUrlState(), false));
 
-document.querySelectorAll("[data-browse-control]").forEach((el) => (el.hidden = false));
+controls.hidden = false;
 
 const initialState = readUrlState();
-if (initialState.query || initialState.sort) render(initialState, false);
+if (needsScript(initialState)) render(initialState, false);

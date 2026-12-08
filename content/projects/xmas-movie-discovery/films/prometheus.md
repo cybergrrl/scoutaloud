@@ -5,6 +5,7 @@ description = "A team of explorers discover a clue to the origins of mankind on 
 
 [taxonomies]
 xmas_genres = ["Science Fiction", "Mystery", "Horror"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/prometheus/"

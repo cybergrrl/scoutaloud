@@ -5,6 +5,7 @@ description = "A young reindeer named Niko dreams about flying like his father, 
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "Adventure", "Drama", "Fantasy", "Global"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/niko-and-the-way-to-the-stars/"

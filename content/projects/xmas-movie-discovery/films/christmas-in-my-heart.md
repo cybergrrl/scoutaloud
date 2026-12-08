@@ -5,6 +5,7 @@ description = "With Christmas fast approaching, concert violinist Beth returns t
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Drama", "Romance", "Music", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-in-my-heart/"

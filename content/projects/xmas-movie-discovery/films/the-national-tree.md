@@ -5,6 +5,7 @@ description = "A teenager has his Sitka Spruce tree chosen to be planted outside
 
 [taxonomies]
 xmas_genres = ["Family", "Drama", "TV Movie", "Hallmark"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-national-tree/"

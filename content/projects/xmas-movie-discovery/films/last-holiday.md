@@ -5,6 +5,7 @@ description = "The discovery that she has a terminal illness prompts introverted
 
 [taxonomies]
 xmas_genres = ["Adventure", "Comedy", "Drama"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/last-holiday/"

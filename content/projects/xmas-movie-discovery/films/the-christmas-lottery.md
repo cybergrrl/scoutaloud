@@ -5,6 +5,7 @@ description = "The Davenport sisters have drifted apart over the years but when 
 
 [taxonomies]
 xmas_genres = ["Comedy", "TV Movie", "Drama", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-lottery/"

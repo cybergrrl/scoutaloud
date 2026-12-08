@@ -5,6 +5,7 @@ description = "When moving to a new town, Heidi and her kids discover a Christma
 
 [taxonomies]
 xmas_genres = ["Mystery", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/mystery-on-mistletoe-lane/"

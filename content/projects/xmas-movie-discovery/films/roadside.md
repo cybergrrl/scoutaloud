@@ -5,6 +5,7 @@ description = "Dan Summers and his pregnant wife, Mindy, fight for their lives w
 
 [taxonomies]
 xmas_genres = ["Horror", "Drama"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/roadside/"

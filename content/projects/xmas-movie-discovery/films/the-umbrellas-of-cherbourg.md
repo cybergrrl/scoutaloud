@@ -5,6 +5,7 @@ description = "This simple romantic tragedy begins in 1957. Guy Foucher, a 20-ye
 
 [taxonomies]
 xmas_genres = ["Drama", "Romance", "Musical"]
+xmas_decades = ["1960s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-umbrellas-of-cherbourg/"

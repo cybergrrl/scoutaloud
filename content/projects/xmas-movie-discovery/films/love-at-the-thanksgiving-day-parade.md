@@ -5,6 +5,7 @@ description = "As Chicago gears up for its annual Thanksgiving Day parade, Emily
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/love-at-the-thanksgiving-day-parade/"

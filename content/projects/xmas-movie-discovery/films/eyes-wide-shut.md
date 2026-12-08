@@ -5,6 +5,7 @@ description = "After Dr. Bill Harford's wife, Alice, admits to having sexual fan
 
 [taxonomies]
 xmas_genres = ["Drama", "Thriller", "Mystery"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/eyes-wide-shut/"

@@ -5,6 +5,7 @@ description = "When Liz returns home to take care of her estranged father, she i
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance", "TV Movie", "Drama", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-sail/"

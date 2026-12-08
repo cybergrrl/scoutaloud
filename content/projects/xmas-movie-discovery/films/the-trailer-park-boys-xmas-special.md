@@ -5,6 +5,7 @@ description = "In this holiday prequel, it’s 1997 and Sunnyvale Trailer Park i
 
 [taxonomies]
 xmas_genres = ["Comedy", "TV Movie"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-trailer-park-boys-xmas-special/"

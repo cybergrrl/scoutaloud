@@ -5,6 +5,7 @@ description = "Angel City trooper Jack Deth is sent back in time from 2247 to 19
 
 [taxonomies]
 xmas_genres = ["Science Fiction", "Crime", "Action"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/trancers/"

@@ -5,6 +5,7 @@ description = "Christmas elves, cursed by a witch, go on a killing spree in a ne
 
 [taxonomies]
 xmas_genres = ["Comedy", "Horror"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/killer-christmas-elves-the-movie/"

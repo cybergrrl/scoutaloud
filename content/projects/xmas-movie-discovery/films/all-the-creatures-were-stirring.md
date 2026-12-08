@@ -5,6 +5,7 @@ description = "When an awkward date on Christmas Eve leads a couple into a stran
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/all-the-creatures-were-stirring/"

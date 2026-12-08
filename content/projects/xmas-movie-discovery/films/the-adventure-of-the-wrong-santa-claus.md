@@ -5,6 +5,7 @@ description = "When a burglar dressed as Santa Claus steals a family's Christmas
 
 [taxonomies]
 xmas_genres = ["Drama", "Comedy", "Family"]
+xmas_decades = ["Before 1930"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-adventure-of-the-wrong-santa-claus/"

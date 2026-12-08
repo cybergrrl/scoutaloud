@@ -5,6 +5,7 @@ description = "Two sisters come together to spend Christmas with their families 
 
 [taxonomies]
 xmas_genres = ["Comedy"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/surviving-christmas-with-the-relatives/"

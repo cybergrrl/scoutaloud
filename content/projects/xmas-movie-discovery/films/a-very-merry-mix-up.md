@@ -5,6 +5,7 @@ description = "Shop owner Alice Chapman is nervous to meet her future in-laws at
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Comedy", "Drama", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-very-merry-mix-up/"

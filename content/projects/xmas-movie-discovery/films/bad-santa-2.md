@@ -5,6 +5,7 @@ description = "Fueled by cheap whiskey, greed and hatred, Willie Soke teams up w
 
 [taxonomies]
 xmas_genres = ["Comedy", "Crime", "Mystery"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/bad-santa-2/"

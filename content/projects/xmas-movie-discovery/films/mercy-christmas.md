@@ -5,6 +5,7 @@ description = "When Michael Briskett meets the perfect woman, his ideal Christma
 
 [taxonomies]
 xmas_genres = ["Action", "Horror", "Comedy"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/mercy-christmas/"

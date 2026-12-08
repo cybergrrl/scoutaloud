@@ -5,6 +5,7 @@ description = "Ordered by his father to sell an old mule called Small One, a Heb
 
 [taxonomies]
 xmas_genres = ["Animation", "Family"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-small-one/"

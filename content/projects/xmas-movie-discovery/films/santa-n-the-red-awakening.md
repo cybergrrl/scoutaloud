@@ -5,6 +5,7 @@ description = "A remote town is plagued by a dark and twisted figure cloaked in 
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/santa-n-the-red-awakening/"

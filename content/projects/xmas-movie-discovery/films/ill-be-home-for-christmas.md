@@ -5,6 +5,7 @@ description = "Estranged from his father, college student Jake is lured home to 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Family"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/ill-be-home-for-christmas/"

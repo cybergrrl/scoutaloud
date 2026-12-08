@@ -5,6 +5,7 @@ description = "Adam unexpectedly visits his family house at Christmas after a fe
 
 [taxonomies]
 xmas_genres = ["Drama", "Comedy", "Global"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/silent-night-2017/"

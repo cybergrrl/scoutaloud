@@ -5,6 +5,7 @@ description = "Chloe Hollis, an ambitious New York professional whose habit of p
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance", "TV Movie"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-yes-list/"

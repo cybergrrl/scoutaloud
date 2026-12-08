@@ -5,6 +5,7 @@ description = "Sam hates the holidays. Bailey loves the holidays. On a lonely Va
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "Drama", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-holiday-club/"

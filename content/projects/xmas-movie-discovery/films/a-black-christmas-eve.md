@@ -5,6 +5,7 @@ description = ""
 
 [taxonomies]
 xmas_genres = ["Global"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-black-christmas-eve/"

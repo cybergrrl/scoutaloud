@@ -5,6 +5,7 @@ description = "Geraldine and her two daughters, Livvie and Angeline, are living 
 
 [taxonomies]
 xmas_genres = ["Drama", "Family", "TV Movie"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-greatest-store-in-the-world/"

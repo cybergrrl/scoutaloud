@@ -5,6 +5,7 @@ description = "To escape a scandal, a bestselling author journeys to Scotland, w
 
 [taxonomies]
 xmas_genres = ["Comedy", "Adventure", "Royal Christmas"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-castle-for-christmas/"

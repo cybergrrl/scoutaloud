@@ -5,6 +5,7 @@ description = "A scheming musician seduces a wealthy woman for love and money."
 
 [taxonomies]
 xmas_genres = ["Drama", "Romance", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-notorious-affair/"

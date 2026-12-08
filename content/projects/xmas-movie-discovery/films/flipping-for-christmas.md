@@ -5,6 +5,7 @@ description = "Right before Christmas, realtor Abigail agrees to help her sister
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/flipping-for-christmas/"

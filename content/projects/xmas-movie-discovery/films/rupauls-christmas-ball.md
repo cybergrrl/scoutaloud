@@ -5,6 +5,7 @@ description = "Variety special featuring guests from the downtown New York club 
 
 [taxonomies]
 xmas_genres = ["Comedy", "TV Movie", "Music"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/rupauls-christmas-ball/"

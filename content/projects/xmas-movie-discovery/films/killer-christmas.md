@@ -5,6 +5,7 @@ description = "A slow-burn suspense Christmas horror where six friends explore a
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/killer-christmas/"

@@ -5,6 +5,7 @@ description = "\"One Hell of a Christmas\" is a dark and action packed comedy th
 
 [taxonomies]
 xmas_genres = ["Horror", "Crime", "Action", "Comedy", "Global"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/one-hell-of-a-christmas/"

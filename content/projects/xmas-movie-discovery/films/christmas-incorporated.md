@@ -5,6 +5,7 @@ description = "Sometimes, life just seems to hand you exactly what you need – 
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Drama", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-incorporated/"

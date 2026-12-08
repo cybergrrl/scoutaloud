@@ -5,6 +5,7 @@ description = "A petty thief posing as an actor is brought to Los Angeles for an
 
 [taxonomies]
 xmas_genres = ["Comedy", "Crime", "Mystery", "Thriller"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/kiss-kiss-bang-bang-2005/"

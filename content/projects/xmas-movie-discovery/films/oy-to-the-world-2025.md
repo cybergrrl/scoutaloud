@@ -5,6 +5,7 @@ description = "After a water line break at Temple Beth Am, the members search fo
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "TV Movie", "Hallmark", "Hanukkah"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/oy-to-the-world-2025/"

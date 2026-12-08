@@ -5,6 +5,7 @@ description = "This Mahogany film follows a woman who returns home for her famil
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Drama", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-with-a-kiss/"

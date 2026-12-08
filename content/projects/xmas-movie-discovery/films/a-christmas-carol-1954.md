@@ -5,6 +5,7 @@ description = "Miser Ebenezer Scrooge is awakened on Christmas Eve by spirits wh
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Family", "Music", "A Christmas Carol", "Musical"]
+xmas_decades = ["1950s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-christmas-carol-1954/"

@@ -5,6 +5,7 @@ description = "The passing of a beloved old neighbor reunites six friends for a 
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-christmas-to-treasure/"

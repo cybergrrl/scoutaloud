@@ -5,6 +5,7 @@ description = "Claire is an MI5 agent who goes undercover as the royal nanny. Sh
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Drama", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-royal-nanny/"

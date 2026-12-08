@@ -5,6 +5,7 @@ description = "Eva and her younger brother Johnny own two sentient octopuses mad
 
 [taxonomies]
 xmas_genres = ["Comedy", "Family", "Science Fiction", "Global"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/merry-christmas-octopus/"

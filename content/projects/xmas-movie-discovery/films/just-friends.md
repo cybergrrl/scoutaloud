@@ -5,6 +5,7 @@ description = "While visiting his hometown during Christmas, a man comes face-to
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/just-friends/"

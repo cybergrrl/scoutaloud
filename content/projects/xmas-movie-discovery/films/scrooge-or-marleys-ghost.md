@@ -5,6 +5,7 @@ description = "Filmed in 35mm and in black and white, this short silent film was
 
 [taxonomies]
 xmas_genres = ["Drama", "Fantasy", "A Christmas Carol"]
+xmas_decades = ["Before 1930"]
 
 [extra]
 film_url = "https://letterboxd.com/film/scrooge-or-marleys-ghost/"

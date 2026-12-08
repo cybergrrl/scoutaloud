@@ -5,6 +5,7 @@ description = "The gingerdead man travels back in time to 1976 and carries out a
 
 [taxonomies]
 xmas_genres = ["Horror", "Comedy"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/gingerdead-man-3-saturday-night-cleaver/"

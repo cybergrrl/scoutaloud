@@ -5,6 +5,7 @@ description = "From the French nation of Caminelle to a winery in Maine, a defia
 
 [taxonomies]
 xmas_genres = ["Romance", "Drama", "Royal Christmas"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/royal-runaways/"

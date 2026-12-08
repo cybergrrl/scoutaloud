@@ -5,6 +5,7 @@ description = "A group of historians and archaeologists prepare a Tudor feast as
 
 [taxonomies]
 xmas_genres = ["Documentary", "History"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-tudor-feast-at-christmas/"

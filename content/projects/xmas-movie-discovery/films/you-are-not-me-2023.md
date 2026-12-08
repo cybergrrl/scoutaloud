@@ -5,6 +5,7 @@ description = "After an absence of three years, Aitana makes a surprise return h
 
 [taxonomies]
 xmas_genres = ["Drama", "Horror", "Thriller", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/you-are-not-me-2023/"

@@ -5,6 +5,7 @@ description = "Although already in relationships, two strangers realize they hav
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/serendipity/"

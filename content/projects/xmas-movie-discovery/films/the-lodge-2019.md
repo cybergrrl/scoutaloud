@@ -5,6 +5,7 @@ description = "When a father is forced to abruptly depart for work, he leaves hi
 
 [taxonomies]
 xmas_genres = ["Horror", "Mystery"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-lodge-2019/"

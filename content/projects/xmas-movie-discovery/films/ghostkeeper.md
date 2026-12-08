@@ -5,6 +5,7 @@ description = "A group of three friends on a snowmobiling trip find themselves s
 
 [taxonomies]
 xmas_genres = ["Horror", "Thriller"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/ghostkeeper/"

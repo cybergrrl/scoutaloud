@@ -5,6 +5,7 @@ description = "This is a story based on fact that follows a husband and wife who
 
 [taxonomies]
 xmas_genres = ["Drama", "Romance", "Family"]
+xmas_decades = ["1950s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/all-mine-to-give/"

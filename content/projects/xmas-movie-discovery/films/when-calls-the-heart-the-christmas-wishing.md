@@ -5,6 +5,7 @@ description = "Hope Valley is buzzing from the introduction of the Wishing Tree,
 
 [taxonomies]
 xmas_genres = ["Drama", "History", "Romance", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/when-calls-the-heart-the-christmas-wishing/"

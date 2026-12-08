@@ -5,6 +5,7 @@ description = "Having just moved back to her hometown without her serviceman hus
 
 [taxonomies]
 xmas_genres = ["Family", "Mystery", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-note/"

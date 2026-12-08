@@ -5,6 +5,7 @@ description = "After Clara, a small town dance teacher, is gifted a 'magical' Nu
 
 [taxonomies]
 xmas_genres = ["Romance"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-nutcracker-wish/"

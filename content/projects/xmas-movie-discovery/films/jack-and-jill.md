@@ -5,6 +5,7 @@ description = "Jack Sadelstein, a successful advertising executive in Los Angele
 
 [taxonomies]
 xmas_genres = ["Comedy", "Family", "Hanukkah"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/jack-and-jill/"

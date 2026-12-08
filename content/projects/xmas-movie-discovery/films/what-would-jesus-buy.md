@@ -5,6 +5,7 @@ description = "A serious docu-comedy about the commercialization of Christmas. W
 
 [taxonomies]
 xmas_genres = ["Documentary"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/what-would-jesus-buy/"

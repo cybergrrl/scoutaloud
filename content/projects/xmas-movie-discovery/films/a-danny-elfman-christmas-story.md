@@ -5,6 +5,7 @@ description = "Danny Elfman narrates a darkly whimsical Christmas tale."
 
 [taxonomies]
 xmas_genres = ["Animation"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-danny-elfman-christmas-story/"

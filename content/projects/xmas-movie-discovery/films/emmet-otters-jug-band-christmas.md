@@ -5,6 +5,7 @@ description = "A poor otter family risks everything for the chance to win the ca
 
 [taxonomies]
 xmas_genres = ["Family", "Comedy", "Music", "TV Movie", "Drama", "Musical"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/emmet-otters-jug-band-christmas/"

@@ -5,6 +5,7 @@ description = "After a genial spirit shows the benevolent Ebenezer Blackadder vi
 
 [taxonomies]
 xmas_genres = ["Comedy", "TV Movie", "A Christmas Carol"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/blackadders-christmas-carol/"

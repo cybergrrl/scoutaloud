@@ -5,6 +5,7 @@ description = "A martian comes to a small town in Quebec and becomes friends wit
 
 [taxonomies]
 xmas_genres = ["Family", "Comedy", "Science Fiction", "Global"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-martian/"

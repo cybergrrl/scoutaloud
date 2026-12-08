@@ -5,6 +5,7 @@ description = "An heiress abandons an out-of-work husband, two sons and a lovesi
 
 [taxonomies]
 xmas_genres = ["Drama", "Comedy", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-merry-frinks/"

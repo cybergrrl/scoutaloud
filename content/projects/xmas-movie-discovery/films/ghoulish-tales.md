@@ -5,6 +5,7 @@ description = "On a cold December night Logan's babysitter tells him three tales
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/ghoulish-tales/"

@@ -5,6 +5,7 @@ description = "An animated adaptation of A Christmas Carol from Arthur Rankin Jr
 
 [taxonomies]
 xmas_genres = ["Animation", "TV Movie", "Fantasy", "Family", "A Christmas Carol", "Musical"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-stingiest-man-in-town/"

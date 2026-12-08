@@ -5,6 +5,7 @@ description = "Joy Holbrook, is a corporate market researcher, gunning for a pro
 
 [taxonomies]
 xmas_genres = ["Family", "TV Movie", "Romance", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-joy/"

@@ -5,6 +5,7 @@ description = "A ne’er-do-well thirty-something attempts to appease her family
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance", "Family", "TV Movie"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/holiday-in-handcuffs/"

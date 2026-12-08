@@ -5,6 +5,7 @@ description = "After their mother's death just days before Christmas, two estran
 
 [taxonomies]
 xmas_genres = ["Drama"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/holiday-house-divided/"

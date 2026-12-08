@@ -5,6 +5,7 @@ description = "A priceless relic is stolen from identical royals Queen Margaret 
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "Royal Christmas"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-princess-switch-3-romancing-the-star/"

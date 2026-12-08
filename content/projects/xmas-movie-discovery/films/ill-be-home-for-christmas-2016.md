@@ -5,6 +5,7 @@ description = "Jackie Foster, a dynamic Assistant District Attorney and single m
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Family", "Drama", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/ill-be-home-for-christmas-2016/"

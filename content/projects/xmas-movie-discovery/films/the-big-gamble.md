@@ -5,6 +5,7 @@ description = "A gambler, hopelessly in debt, agrees to pay off his debt by allo
 
 [taxonomies]
 xmas_genres = ["Thriller", "Crime", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-big-gamble/"

@@ -5,6 +5,7 @@ description = "A father and son must team up to save Christmas when they discove
 
 [taxonomies]
 xmas_genres = ["Comedy", "Family"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/get-santa/"

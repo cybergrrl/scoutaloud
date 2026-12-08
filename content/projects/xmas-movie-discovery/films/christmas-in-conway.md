@@ -5,6 +5,7 @@ description = "Duncan Mayor decides the perfect Christmas present for his termin
 
 [taxonomies]
 xmas_genres = ["Drama", "Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-in-conway/"

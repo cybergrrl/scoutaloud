@@ -5,6 +5,7 @@ description = "When Reynard the fox creeps silently from his den to the farm sea
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "Global"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/tomte-tummetott-und-der-fuchs/"

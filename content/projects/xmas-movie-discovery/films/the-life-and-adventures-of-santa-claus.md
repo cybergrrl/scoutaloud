@@ -5,6 +5,7 @@ description = "The Great Ak calls a council of the Immortals to ask that Santa C
 
 [taxonomies]
 xmas_genres = ["Animation", "Family"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-life-and-adventures-of-santa-claus/"

@@ -5,6 +5,7 @@ description = "A heartless millionaire believes he is Santa Claus after an accid
 
 [taxonomies]
 xmas_genres = ["Action", "Family", "Comedy"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/santa-with-muscles/"

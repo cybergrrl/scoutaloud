@@ -5,6 +5,7 @@ description = "When young Buddy falls into Santa's gift sack on Christmas Eve, h
 
 [taxonomies]
 xmas_genres = ["Comedy", "Family", "Fantasy"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/elf/"

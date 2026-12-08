@@ -5,6 +5,7 @@ description = "Susie has checked out on dating while Alec is a hopeless romantic
 
 [taxonomies]
 xmas_genres = ["Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/save-the-date-for-christmas/"

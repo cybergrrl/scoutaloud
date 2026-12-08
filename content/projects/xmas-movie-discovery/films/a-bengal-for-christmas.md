@@ -5,6 +5,7 @@ description = "Rachel wants a new best friend for Christmas, and she might just 
 
 [taxonomies]
 xmas_genres = ["Family"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-bengal-for-christmas/"

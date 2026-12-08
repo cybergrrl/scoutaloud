@@ -5,6 +5,7 @@ description = "A police commissioner investigates the murder of a nightclub owne
 
 [taxonomies]
 xmas_genres = ["Mystery", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-night-club-lady/"

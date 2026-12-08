@@ -5,6 +5,7 @@ description = "In a small Spanish town, during the Christmas holidays, a group o
 
 [taxonomies]
 xmas_genres = ["Comedy", "Global"]
+xmas_decades = ["1960s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/placido/"

@@ -5,6 +5,7 @@ description = "When Tangie, a teddy bear goes into the Smile-erator on his head,
 
 [taxonomies]
 xmas_genres = ["Animation", "Family"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-tangerine-bear-home-in-time-for-christmas/"

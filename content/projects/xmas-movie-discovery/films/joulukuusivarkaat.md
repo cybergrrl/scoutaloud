@@ -5,6 +5,7 @@ description = "The story of Veikko, whose values are thrown into crisis in a pro
 
 [taxonomies]
 xmas_genres = ["Drama", "Global"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/joulukuusivarkaat/"

@@ -5,6 +5,7 @@ description = "A reluctant bride-to-be is stalked by a serial killer who only ki
 
 [taxonomies]
 xmas_genres = ["Horror", "Thriller"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/he-knows-youre-alone/"

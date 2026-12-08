@@ -5,6 +5,7 @@ description = "A stuffy family man cheats on his wife but she refuses him a divo
 
 [taxonomies]
 xmas_genres = ["Drama", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/husbands-holiday/"

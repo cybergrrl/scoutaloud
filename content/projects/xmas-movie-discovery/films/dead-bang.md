@@ -5,6 +5,7 @@ description = "Los Angeles homicide detective Jerry Beck searches for the murder
 
 [taxonomies]
 xmas_genres = ["Action", "Thriller", "Crime"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/dead-bang/"

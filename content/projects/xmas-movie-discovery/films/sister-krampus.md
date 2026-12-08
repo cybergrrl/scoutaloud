@@ -5,6 +5,7 @@ description = "Near the end of World War II, American soldiers perpetuate an uns
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/sister-krampus/"

@@ -5,6 +5,7 @@ description = "A bank robbery goes completely to pot, a pair of shoplifters get 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Crime", "Action", "Global"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/hold-up-down/"

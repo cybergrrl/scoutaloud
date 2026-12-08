@@ -5,6 +5,7 @@ description = "A medieval English knight is magically transported to present day
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance", "Royal Christmas"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-knight-before-christmas/"

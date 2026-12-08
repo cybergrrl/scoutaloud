@@ -5,6 +5,7 @@ description = "A charitable and spirited Newport socialite in 1905 finds out her
 
 [taxonomies]
 xmas_genres = ["Romance", "Fantasy", "TV Movie", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-newport-christmas/"

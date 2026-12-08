@@ -5,6 +5,7 @@ description = "When a workaholic CEO tries to skip Christmas by flying to Austra
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "TV Movie", "Fantasy", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-above-the-clouds/"

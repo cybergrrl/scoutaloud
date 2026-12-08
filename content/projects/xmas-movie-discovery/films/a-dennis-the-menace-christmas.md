@@ -5,6 +5,7 @@ description = "A Dennis The Menace version of A Christmas Carol where Mr. Wilson
 
 [taxonomies]
 xmas_genres = ["Comedy", "Family", "Fantasy"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-dennis-the-menace-christmas/"

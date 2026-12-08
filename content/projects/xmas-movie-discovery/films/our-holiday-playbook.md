@@ -5,6 +5,7 @@ description = "Returning home for Christmas, Lexi recruits a former football sta
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Comedy", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/our-holiday-playbook/"

@@ -5,6 +5,7 @@ description = "A woman and her seven children live on a farm in Southern France.
 
 [taxonomies]
 xmas_genres = ["Drama", "Global"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/will-it-snow-for-christmas/"

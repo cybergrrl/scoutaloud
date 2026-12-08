@@ -5,6 +5,7 @@ description = "Sensing their relationship is crumbling, Christian avoids celebra
 
 [taxonomies]
 xmas_genres = ["Drama", "Romance", "Global"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/silent-night-1995/"

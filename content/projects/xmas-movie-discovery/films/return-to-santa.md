@@ -5,6 +5,7 @@ description = "When Santa discovers Jake's long-lost childhood letter and begins
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "TV Movie", "Fantasy", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/return-to-santa/"

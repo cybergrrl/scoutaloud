@@ -5,6 +5,7 @@ description = "Maggie, a single mom has to balance between her career and her so
 
 [taxonomies]
 xmas_genres = ["Romance", "Drama", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/karen-kingsburys-maggies-christmas-miracle/"

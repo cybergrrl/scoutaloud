@@ -5,6 +5,7 @@ description = "Months after a tragic accident, Sarah, a young pregnant woman, mu
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/inside-2007/"

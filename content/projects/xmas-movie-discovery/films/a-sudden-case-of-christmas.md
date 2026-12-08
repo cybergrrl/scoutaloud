@@ -5,6 +5,7 @@ description = "An American couple bring their 10 year old daughter, Claire, to h
 
 [taxonomies]
 xmas_genres = ["Family", "Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-sudden-case-of-christmas/"

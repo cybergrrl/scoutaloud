@@ -5,6 +5,7 @@ description = "When Anne helps her father close the family's toy store, what she
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/nostalgic-christmas/"

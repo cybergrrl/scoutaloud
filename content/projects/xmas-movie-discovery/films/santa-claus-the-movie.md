@@ -5,6 +5,7 @@ description = "In ancient times, a man named Claus, who delivers toys in his sma
 
 [taxonomies]
 xmas_genres = ["Family", "Fantasy", "Adventure"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/santa-claus-the-movie/"

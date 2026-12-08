@@ -5,6 +5,7 @@ description = "When Eun-soo gets lost in a country road, he meets a mysterious g
 
 [taxonomies]
 xmas_genres = ["Fantasy", "Drama", "Horror"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/hansel-gretel-2007/"

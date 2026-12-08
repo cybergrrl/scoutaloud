@@ -5,6 +5,7 @@ description = "A young mouse named Fievel and his family decide to migrate to Am
 
 [taxonomies]
 xmas_genres = ["Adventure", "Animation", "Comedy", "Drama", "Family", "Hanukkah"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/an-american-tail/"

@@ -5,6 +5,7 @@ description = "A week before Christmas a viral outbreak turns the citizens of Lo
 
 [taxonomies]
 xmas_genres = ["Horror", "Action", "Comedy", "Romance"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/silent-night-zombie-night/"

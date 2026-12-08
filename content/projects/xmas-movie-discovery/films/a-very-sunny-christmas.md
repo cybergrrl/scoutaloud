@@ -5,6 +5,7 @@ description = "Dennis and Dee decide to teach Frank a lesson \"A Christmas Carol
 
 [taxonomies]
 xmas_genres = ["Comedy", "TV Movie"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-very-sunny-christmas/"

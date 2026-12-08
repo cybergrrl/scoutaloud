@@ -5,6 +5,7 @@ description = "A traveller comes across a signalman stationed by the exit of a r
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Horror"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-signalman/"

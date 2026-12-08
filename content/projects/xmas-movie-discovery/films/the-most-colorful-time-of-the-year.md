@@ -5,6 +5,7 @@ description = "Ryan is an elementary school teacher, who learns that he is color
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Drama", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-most-colorful-time-of-the-year/"

@@ -5,6 +5,7 @@ description = "A paranormal investigator, trapped in a haunted skyscraper on Chr
 
 [taxonomies]
 xmas_genres = ["Horror", "Comedy"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/american-exorcist/"

@@ -5,6 +5,7 @@ description = "After relocating to a new town, Julie uses pieces inherited from 
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "TV Movie", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/whos-coming-for-christmas/"

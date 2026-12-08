@@ -5,6 +5,7 @@ description = "It s almost Christmas Even for Eloise, the Plaza s most famous si
 
 [taxonomies]
 xmas_genres = ["Animation", "Comedy", "Family"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/little-miss-christmas/"

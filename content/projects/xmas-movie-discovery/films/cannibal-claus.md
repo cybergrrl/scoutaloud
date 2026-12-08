@@ -5,6 +5,7 @@ description = "It's Christmas Eve and Santa is out and about spreading joy...wit
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/cannibal-claus/"

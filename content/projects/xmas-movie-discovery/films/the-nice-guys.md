@@ -5,6 +5,7 @@ description = "A private eye investigates the apparent suicide of a fading porn 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Crime", "Action"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-nice-guys/"

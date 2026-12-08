@@ -5,6 +5,7 @@ description = "When a Las Vegas bodyguard with lethal skills and a gambling prob
 
 [taxonomies]
 xmas_genres = ["Thriller", "Crime", "Action"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/wild-card-2015/"

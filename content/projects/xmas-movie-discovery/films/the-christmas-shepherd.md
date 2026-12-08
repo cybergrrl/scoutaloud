@@ -5,6 +5,7 @@ description = "Sally Brown, a successful children's book author and Army widow l
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Drama", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-shepherd/"

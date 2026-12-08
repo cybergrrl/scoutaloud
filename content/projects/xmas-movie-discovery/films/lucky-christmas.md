@@ -5,6 +5,7 @@ description = "Lucky Christmas is the story of Holly Ceroni, a single mom trying
 
 [taxonomies]
 xmas_genres = ["Family", "Drama", "Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/lucky-christmas/"

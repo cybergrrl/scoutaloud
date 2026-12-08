@@ -5,6 +5,7 @@ description = "Teenagers Zach and Josh have been best friends their whole lives,
 
 [taxonomies]
 xmas_genres = ["Drama", "Thriller"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/super-dark-times/"

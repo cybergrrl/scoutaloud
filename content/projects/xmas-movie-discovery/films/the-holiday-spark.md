@@ -5,6 +5,7 @@ description = "Firefight Dean enlists illustrator Laura to help plan a holiday p
 
 [taxonomies]
 xmas_genres = ["Romance"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-holiday-spark/"

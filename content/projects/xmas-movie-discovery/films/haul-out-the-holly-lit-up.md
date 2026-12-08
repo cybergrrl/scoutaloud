@@ -5,6 +5,7 @@ description = "As the holidays approach, Emily and Jared are looking forward to 
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/haul-out-the-holly-lit-up/"

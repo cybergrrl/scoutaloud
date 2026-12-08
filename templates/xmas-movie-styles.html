@@ -259,7 +259,8 @@ header nav {
   border-bottom: 1px solid rgba(212, 197, 176, 0.2) !important;
   margin-bottom: 0 !important;
   display: flex;
-  justify-content: space-between;
+  justify-content: flex-end;
+  gap: 2rem;
   align-items: center;
 }
 
@@ -273,22 +274,7 @@ header nav a {
   border-bottom: 2px solid transparent;
 }
 
-header nav a:first-child {
-  margin-right: auto;
-  font-size: 0.9rem;
-  opacity: 0.6;
-  font-weight: 400;
-}
-
-header nav a:first-child:hover {
-  opacity: 0.85;
-}
-
-header nav a:not(:first-child) {
-  margin-left: 2rem;
-}
-
-header nav a:not(:first-child):hover {
+header nav a:hover {
   color: var(--cream-tan) !important;
   border-bottom-color: var(--cream-tan);
 }

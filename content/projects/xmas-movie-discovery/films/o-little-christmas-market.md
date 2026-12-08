@@ -5,6 +5,7 @@ description = "An artist's fights to saves her town's beloved Christmas market f
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/o-little-christmas-market/"

@@ -5,6 +5,7 @@ description = "Warm up next to your TV this Christmas with a HD fireplace."
 
 [taxonomies]
 xmas_genres = []
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-log-fire/"

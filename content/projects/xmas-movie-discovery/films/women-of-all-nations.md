@@ -5,6 +5,7 @@ description = "Marines Flagg and Quirt fought together in WWI and Panama. After 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Drama", "War", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/women-of-all-nations/"

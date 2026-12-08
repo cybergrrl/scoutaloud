@@ -5,6 +5,7 @@ description = "Deck the halls with Donkey’s laughter in this all-new holiday c
 
 [taxonomies]
 xmas_genres = ["Fantasy", "Animation", "Comedy", "Family"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/donkeys-christmas-shrektacular/"

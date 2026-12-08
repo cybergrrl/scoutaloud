@@ -5,6 +5,7 @@ description = "As Christina prepares her restaurant for its busiest time of year
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Drama", "Hallmark", "Hanukkah"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/love-lights-hanukkah/"

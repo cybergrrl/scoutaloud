@@ -5,6 +5,7 @@ description = "In 1960, Eli and Penny take in Eli’s curmudgeonly father, Walte
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/happy-holidays-from-cherry-lane/"

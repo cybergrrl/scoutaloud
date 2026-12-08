@@ -5,6 +5,7 @@ description = "While delivering toys, Santa's son (Nick Stabile) is arrested for
 
 [taxonomies]
 xmas_genres = ["Fantasy", "Comedy", "Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/santa-jr/"

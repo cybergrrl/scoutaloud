@@ -5,6 +5,7 @@ description = "A Christmas goose is brought back to life by an electric shock ma
 
 [taxonomies]
 xmas_genres = ["Comedy"]
+xmas_decades = ["Before 1930"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-electric-goose/"

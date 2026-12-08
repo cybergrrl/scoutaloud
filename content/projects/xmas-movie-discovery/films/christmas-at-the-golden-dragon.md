@@ -5,6 +5,7 @@ description = "When Romy and Rick’s parents surprise them with the news that t
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Drama", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-at-the-golden-dragon/"

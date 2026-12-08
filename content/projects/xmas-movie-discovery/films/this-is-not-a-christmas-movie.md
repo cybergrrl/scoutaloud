@@ -5,6 +5,7 @@ description = "In the run-up to Christmas, a family completely misses the point 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/this-is-not-a-christmas-movie/"

@@ -5,6 +5,7 @@ description = "Rogers plays a small town banker in the 1890s whose chief rival i
 
 [taxonomies]
 xmas_genres = ["Comedy", "Drama", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/david-harum-1934/"

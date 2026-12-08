@@ -5,6 +5,7 @@ description = "While urban exploring in an abandoned amusement park, three cospl
 
 [taxonomies]
 xmas_genres = ["Horror", "Adventure"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/slay-belles/"

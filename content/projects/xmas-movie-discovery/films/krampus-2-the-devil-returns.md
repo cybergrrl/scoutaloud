@@ -5,6 +5,7 @@ description = "Five years after the murder of his wife and disappearance of his 
 
 [taxonomies]
 xmas_genres = ["Thriller", "Action", "Horror"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/krampus-2-the-devil-returns/"

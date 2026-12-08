@@ -5,6 +5,7 @@ description = "When firefighter Dani Reed rescues a family just before Christmas
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-firefighters-christmas-calendar/"

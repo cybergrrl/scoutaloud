@@ -5,6 +5,7 @@ description = "Two down-on-their-luck hourly workers team up to rob a posh Londo
 
 [taxonomies]
 xmas_genres = ["Romance", "Crime", "Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/jingle-bell-heist/"

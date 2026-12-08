@@ -5,6 +5,7 @@ description = "An architect has an affair with a woman who inspires him. Her bro
 
 [taxonomies]
 xmas_genres = ["Drama", "Romance", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/street-of-women/"

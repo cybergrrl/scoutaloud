@@ -5,6 +5,7 @@ description = "Seven strangers attend an exclusive holiday party at a historic i
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance", "Drama"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-at-the-interlaken/"

@@ -5,6 +5,7 @@ description = "In 1966, single guy David’s plans for a simple Christmas are da
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/deck-the-halls-on-cherry-lane/"

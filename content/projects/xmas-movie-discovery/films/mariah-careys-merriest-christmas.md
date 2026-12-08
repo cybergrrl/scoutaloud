@@ -5,6 +5,7 @@ description = "The one-hour musical special features outstanding performances of
 
 [taxonomies]
 xmas_genres = ["Music"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/mariah-careys-merriest-christmas/"

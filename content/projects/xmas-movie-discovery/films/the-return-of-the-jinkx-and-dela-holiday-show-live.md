@@ -5,6 +5,7 @@ description = "You better watch out… You better not cry… BenDeLaCreme and Ji
 
 [taxonomies]
 xmas_genres = ["Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-return-of-the-jinkx-and-dela-holiday-show-live/"

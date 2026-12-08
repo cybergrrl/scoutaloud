@@ -5,6 +5,7 @@ description = "Interior designer Reilly finds herself this Christmas in the town
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-on-mistletoe-lake/"

@@ -5,6 +5,7 @@ description = "The dogs of Doverville are in trouble again... but Emma O'Conner 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Family"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/12-dogs-of-christmas-great-puppy-rescue/"

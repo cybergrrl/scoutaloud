@@ -5,6 +5,7 @@ description = "On a dark Christmas Eve in a small town, the lone Sheriffs on the
 
 [taxonomies]
 xmas_genres = ["Horror", "Thriller"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-traveler-2010/"

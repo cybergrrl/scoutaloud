@@ -5,6 +5,7 @@ description = "The true story of Henry Hill, a half-Irish, half-Sicilian Brookly
 
 [taxonomies]
 xmas_genres = ["Drama", "Crime"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/goodfellas/"

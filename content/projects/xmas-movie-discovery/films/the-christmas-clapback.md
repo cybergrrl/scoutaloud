@@ -5,6 +5,7 @@ description = "​Every year the three Miles sisters, Jasmine, Kira, and Tisha, 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance", "Drama", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-clapback/"

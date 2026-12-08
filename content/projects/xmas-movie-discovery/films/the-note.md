@@ -5,6 +5,7 @@ description = "Following a tragic plane crash, newspaper columnist Peyton MacGru
 
 [taxonomies]
 xmas_genres = ["Drama", "Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-note/"

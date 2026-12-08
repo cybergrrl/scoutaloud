@@ -5,6 +5,7 @@ description = "Thoroughly disgruntled, Santa opts to take a year off from delive
 
 [taxonomies]
 xmas_genres = ["Comedy", "Family", "TV Movie"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-year-without-a-santa-claus-2006/"

@@ -5,6 +5,7 @@ description = "Thirty-something Hillary Burns has spent her life trying to get t
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/holiday-engagement/"

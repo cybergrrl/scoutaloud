@@ -5,6 +5,7 @@ description = "At a prestigious equestrian training center, Ella forms a connect
 
 [taxonomies]
 xmas_genres = ["Romance"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-royal-stables-christmas/"

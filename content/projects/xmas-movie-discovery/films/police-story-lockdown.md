@@ -5,6 +5,7 @@ description = "A man looking for the release of a long-time prisoner takes a pol
 
 [taxonomies]
 xmas_genres = ["Action", "Crime", "Drama"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/police-story-lockdown/"

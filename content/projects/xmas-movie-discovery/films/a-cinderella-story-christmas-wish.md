@@ -5,6 +5,7 @@ description = "Kat is an aspiring singer-songwriter who dreams of making it big.
 
 [taxonomies]
 xmas_genres = ["Romance", "Music", "Comedy", "Fantasy", "Musical"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-cinderella-story-christmas-wish/"

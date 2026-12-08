@@ -5,6 +5,7 @@ description = "When a group of young friends take a trip to a remote mountain to
 
 [taxonomies]
 xmas_genres = ["Horror", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/cold-wind-blowing/"

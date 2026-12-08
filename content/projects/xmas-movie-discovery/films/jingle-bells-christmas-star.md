@@ -5,6 +5,7 @@ description = "Jingle the Husky Pup and his buddy Andrew meet some new friends. 
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "Drama", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/jingle-bells-christmas-star/"

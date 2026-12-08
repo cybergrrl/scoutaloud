@@ -5,6 +5,7 @@ description = "It's Christmastime, and the Griswolds are preparing for a family 
 
 [taxonomies]
 xmas_genres = ["Comedy"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/national-lampoons-christmas-vacation/"

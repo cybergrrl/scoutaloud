@@ -5,6 +5,7 @@ description = "Drake Hunter, the president of Hunter Marketing, has the perfect 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Family", "Fantasy", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-santa-suit/"

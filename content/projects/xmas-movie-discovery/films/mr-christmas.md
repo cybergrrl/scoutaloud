@@ -5,6 +5,7 @@ description = "A young father struggling to make ends meet on a Depression-era s
 
 [taxonomies]
 xmas_genres = ["Drama"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/mr-christmas/"

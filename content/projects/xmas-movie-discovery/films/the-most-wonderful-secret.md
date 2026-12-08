@@ -5,6 +5,7 @@ description = "A burned-out art teacher visiting family for Christmas is chosen 
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Comedy", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-most-wonderful-secret/"

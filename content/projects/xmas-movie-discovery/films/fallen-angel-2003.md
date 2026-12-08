@@ -5,6 +5,7 @@ description = "When his father dies, Terry (Gary Sinese) returns to the house wh
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Drama", "Hallmark"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/fallen-angel-2003/"

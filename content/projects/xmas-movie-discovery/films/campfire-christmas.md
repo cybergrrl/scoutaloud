@@ -5,6 +5,7 @@ description = "Romance rekindles for Peyton and her closest friends when her par
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance", "Hallmark", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/campfire-christmas/"

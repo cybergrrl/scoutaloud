@@ -5,6 +5,7 @@ description = "A relaxing Christmas vacation turns into a terrifying fight for s
 
 [taxonomies]
 xmas_genres = ["Horror", "Mystery", "Thriller"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-children-2008/"

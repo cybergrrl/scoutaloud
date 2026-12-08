@@ -5,6 +5,7 @@ description = "Five friends get together for a holiday dinner two years after th
 
 [taxonomies]
 xmas_genres = ["Drama", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-christmas-sunset/"

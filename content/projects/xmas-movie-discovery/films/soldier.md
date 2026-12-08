@@ -5,6 +5,7 @@ description = "Sergeant Todd is a veteran soldier for an elite group of the arme
 
 [taxonomies]
 xmas_genres = ["Science Fiction", "Action", "Drama"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/soldier/"

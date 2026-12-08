@@ -5,6 +5,7 @@ description = "A loathsome man ends up dead, but it's not clear who's to blame. 
 
 [taxonomies]
 xmas_genres = ["Mystery", "Thriller"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/mortal-thoughts/"

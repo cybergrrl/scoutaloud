@@ -5,6 +5,7 @@ description = "It might drop down your chimney, it might mysteriously fill your 
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/deathly-presents/"

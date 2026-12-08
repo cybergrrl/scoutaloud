@@ -5,6 +5,7 @@ description = "Detective Regan Reilly and cleaning-woman-turned-private-eye Alvi
 
 [taxonomies]
 xmas_genres = ["Action", "Drama", "Mystery", "TV Movie"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/deck-the-halls-2011/"

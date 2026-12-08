@@ -5,6 +5,7 @@ description = "It's Christmas Eve in Tinseltown and Sin-Dee is back on the block
 
 [taxonomies]
 xmas_genres = ["Comedy", "Drama", "Queer"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/tangerine/"

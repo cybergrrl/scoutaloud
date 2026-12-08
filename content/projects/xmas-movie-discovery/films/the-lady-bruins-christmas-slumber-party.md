@@ -5,6 +5,7 @@ description = "Every year for Christmas, a group of young ladies get together fo
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-lady-bruins-christmas-slumber-party/"

@@ -5,6 +5,7 @@ description = "A Czechoslovak battalion, led by Captain Hloušek, conquers a Slo
 
 [taxonomies]
 xmas_genres = ["Drama", "War", "Global"]
+xmas_decades = ["1950s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/tenkrat-o-vanocich/"

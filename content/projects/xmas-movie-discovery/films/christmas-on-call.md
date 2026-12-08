@@ -5,6 +5,7 @@ description = "The lives of first responders in Philadelphia intersect over the 
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Drama", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-on-call/"

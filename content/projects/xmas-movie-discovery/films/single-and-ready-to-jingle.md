@@ -5,6 +5,7 @@ description = "Emma Warner feels like she lives Christmas year-round. As SVP at 
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/single-and-ready-to-jingle/"

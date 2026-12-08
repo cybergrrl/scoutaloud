@@ -5,6 +5,7 @@ description = "After Santa Claus (codename: Red One) is kidnapped, the North Pol
 
 [taxonomies]
 xmas_genres = ["Action", "Adventure", "Comedy", "Fantasy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/red-one/"

@@ -5,6 +5,7 @@ description = "Lisette is a popular R&B singer who’s getting ready to travel h
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Drama", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/all-saints-christmas/"

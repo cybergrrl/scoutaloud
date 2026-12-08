@@ -5,6 +5,7 @@ description = "After being left at home by himself for the holidays, 10-year-old
 
 [taxonomies]
 xmas_genres = ["Family", "Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/home-sweet-home-alone/"

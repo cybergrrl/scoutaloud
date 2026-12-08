@@ -5,6 +5,7 @@ description = "Nick's plan to let fate bring his wife to him must be altered bec
 
 [taxonomies]
 xmas_genres = ["Comedy", "Fantasy", "Family", "TV Movie", "Hallmark"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/single-santa-seeks-mrs-claus/"

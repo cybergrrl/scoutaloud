@@ -5,6 +5,7 @@ description = "In 2019, the morbid, mangled bodies of filmmaker Emma Thomas (Liz
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/santaphobia/"

@@ -5,6 +5,7 @@ description = "While the rest of the world is getting ready for Christmas, all t
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "TV Movie"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-bear-who-slept-through-christmas/"

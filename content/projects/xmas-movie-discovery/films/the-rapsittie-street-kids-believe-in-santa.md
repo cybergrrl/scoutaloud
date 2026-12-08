@@ -5,6 +5,7 @@ description = "Ricky wants to give his crush Nicole a Christmas gift, but when h
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "TV Movie", "Music"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-rapsittie-street-kids-believe-in-santa/"

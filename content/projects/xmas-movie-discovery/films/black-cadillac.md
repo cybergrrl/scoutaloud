@@ -5,6 +5,7 @@ description = "What starts as a night of celebration for three friends quickly b
 
 [taxonomies]
 xmas_genres = ["Drama", "Thriller", "Horror"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/black-cadillac/"

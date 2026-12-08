@@ -5,6 +5,7 @@ description = "While gathering evidence to support closing a tropical U.S. Air F
 
 [taxonomies]
 xmas_genres = ["Comedy", "Family", "Romance", "TV Movie"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/operation-christmas-drop/"

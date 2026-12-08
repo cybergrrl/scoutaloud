@@ -5,6 +5,7 @@ description = "A Japanese remake of the South Korean film of the same name."
 
 [taxonomies]
 xmas_genres = ["Global"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-in-august-2005/"

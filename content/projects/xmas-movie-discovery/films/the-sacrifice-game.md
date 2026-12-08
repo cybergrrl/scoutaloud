@@ -5,6 +5,7 @@ description = "Christmas break, 1971. Samantha and Clara, two students who are s
 
 [taxonomies]
 xmas_genres = ["Horror", "Thriller"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-sacrifice-game/"

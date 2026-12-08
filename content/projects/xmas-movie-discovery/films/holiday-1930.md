@@ -5,6 +5,7 @@ description = "A young man is torn between his free-thinking lifestyle and the t
 
 [taxonomies]
 xmas_genres = ["Romance", "Drama", "Comedy", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/holiday-1930/"

@@ -5,6 +5,7 @@ description = "Andrea Beaumont leaves her father to return to Gotham, rekindling
 
 [taxonomies]
 xmas_genres = ["Animation", "Crime", "Mystery"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/batman-mask-of-the-phantasm/"

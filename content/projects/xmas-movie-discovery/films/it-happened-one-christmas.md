@@ -5,6 +5,7 @@ description = "It's Christmas Eve 1944 in the small town of Bedford Falls, New Y
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/it-happened-one-christmas/"

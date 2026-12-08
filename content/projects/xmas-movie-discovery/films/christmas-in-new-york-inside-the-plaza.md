@@ -5,6 +5,7 @@ description = "An access-all-areas look at how Christmas comes to life at one of
 
 [taxonomies]
 xmas_genres = ["Documentary"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-in-new-york-inside-the-plaza/"

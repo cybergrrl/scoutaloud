@@ -5,6 +5,7 @@ description = "New York comedian Alvy Singer falls in love with the ditsy Annie 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Drama", "Romance"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/annie-hall/"

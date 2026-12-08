@@ -5,6 +5,7 @@ description = "Avery writes an article profiling a woman attending her 500th Bea
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "TV Movie", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/holiday-touchdown-a-bears-love-story/"

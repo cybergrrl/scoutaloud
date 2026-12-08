@@ -5,6 +5,7 @@ description = "To be the first girl accepted into Santa school, twelve-year-old 
 
 [taxonomies]
 xmas_genres = ["Family", "Adventure", "Global"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/all-i-want-for-christmas-2018/"

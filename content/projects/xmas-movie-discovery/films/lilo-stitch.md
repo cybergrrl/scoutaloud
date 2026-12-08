@@ -5,6 +5,7 @@ description = "As Stitch, a runaway genetic experiment from a faraway planet, wr
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "Comedy", "Science Fiction"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/lilo-stitch/"

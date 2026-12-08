@@ -5,6 +5,7 @@ description = "Julia Crawley and Ryan Mason must unite their families during Cre
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/check-inn-to-christmas/"

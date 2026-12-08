@@ -5,6 +5,7 @@ description = "In an attempt to recover his marriage, Raul will go with Ana and 
 
 [taxonomies]
 xmas_genres = ["Drama", "Thriller", "Horror"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-path/"

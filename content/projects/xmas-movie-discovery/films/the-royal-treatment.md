@@ -5,6 +5,7 @@ description = "Isabella runs her own salon and isn’t afraid to speak her mind,
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "Royal Christmas"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-royal-treatment/"

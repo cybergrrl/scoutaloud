@@ -5,6 +5,7 @@ description = "Separated after 15 years of marriage, Vicki and Jason are set up 
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Family", "Romance"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/an-accidental-christmas/"

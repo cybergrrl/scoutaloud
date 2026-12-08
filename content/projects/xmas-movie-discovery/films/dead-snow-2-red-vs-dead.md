@@ -5,6 +5,7 @@ description = "The gruesome Nazi Zombies are back to finish their mission, but o
 
 [taxonomies]
 xmas_genres = ["Horror", "Action", "Comedy"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/dead-snow-2-red-vs-dead/"

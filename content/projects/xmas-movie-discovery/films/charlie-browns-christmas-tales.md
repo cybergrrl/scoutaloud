@@ -5,6 +5,7 @@ description = "Tis the season for the cheer and charm of the Peanuts kids - and 
 
 [taxonomies]
 xmas_genres = ["Animation", "Comedy", "Family", "TV Movie"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/charlie-browns-christmas-tales/"

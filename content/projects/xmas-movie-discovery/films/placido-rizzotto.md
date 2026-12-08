@@ -5,6 +5,7 @@ description = "As a child, Sicilian Placido Rizzotto saw his father imprisoned f
 
 [taxonomies]
 xmas_genres = ["Drama", "History", "Global"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/placido-rizzotto/"

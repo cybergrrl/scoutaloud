@@ -5,6 +5,7 @@ description = "Princess Bluerose is a small gnome living deep in the Norwegian m
 
 [taxonomies]
 xmas_genres = ["Fantasy", "Global"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/magic-silver/"

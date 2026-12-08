@@ -5,6 +5,7 @@ description = "Centered around a group of individuals, who come to experience ma
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance", "Global"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/letters-to-santa-3/"

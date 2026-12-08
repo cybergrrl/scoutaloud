@@ -5,6 +5,7 @@ description = "At an exclusive, secluded North American ski resort up on Mount R
 
 [taxonomies]
 xmas_genres = ["Comedy", "Horror"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/shredder/"

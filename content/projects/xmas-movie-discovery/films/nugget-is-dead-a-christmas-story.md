@@ -5,6 +5,7 @@ description = "When her beloved family dog Nugget falls sick over Christmas, a c
 
 [taxonomies]
 xmas_genres = ["Comedy", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/nugget-is-dead-a-christmas-story/"

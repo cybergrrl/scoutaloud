@@ -5,6 +5,7 @@ description = "After a breakup with her boyfriend, a young woman moves in with h
 
 [taxonomies]
 xmas_genres = ["Comedy", "Drama"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/happy-christmas/"

@@ -5,6 +5,7 @@ description = "At Christmastime, a close-knit group of childhood friends returns
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-for-keeps/"

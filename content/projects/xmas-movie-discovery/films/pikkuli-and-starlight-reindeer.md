@@ -5,6 +5,7 @@ description = "When the adults of Sunny Moor Forest begin arguing, the magical s
 
 [taxonomies]
 xmas_genres = ["Animation", "Family"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/pikkuli-and-starlight-reindeer/"

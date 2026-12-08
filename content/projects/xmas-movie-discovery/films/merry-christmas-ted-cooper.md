@@ -5,6 +5,7 @@ description = "A Christmas-loving weatherman has had a tough year; upon returnin
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "TV Movie", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/merry-christmas-ted-cooper/"

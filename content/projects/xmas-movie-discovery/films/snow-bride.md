@@ -5,6 +5,7 @@ description = "When a reporter encounters the eldest son of a famous political f
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "Family", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/snow-bride/"

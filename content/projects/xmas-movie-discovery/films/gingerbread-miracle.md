@@ -5,6 +5,7 @@ description = "Maya and Alex, old friends from high school, work together over C
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Drama", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/gingerbread-miracle/"

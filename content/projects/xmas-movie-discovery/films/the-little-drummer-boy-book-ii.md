@@ -5,6 +5,7 @@ description = "Aaron, the drummer boy, struggles to protect a bellmaker's great 
 
 [taxonomies]
 xmas_genres = ["Animation", "Family"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-little-drummer-boy-book-ii/"

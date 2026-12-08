@@ -5,6 +5,7 @@ description = "A young woman's plans to propose to her girlfriend while at her f
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/happiest-season/"

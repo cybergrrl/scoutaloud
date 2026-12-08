@@ -5,6 +5,7 @@ description = "After a comet wipes out most of life on Earth, two Valley Girls f
 
 [taxonomies]
 xmas_genres = ["Comedy", "Horror", "Science Fiction"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/night-of-the-comet/"

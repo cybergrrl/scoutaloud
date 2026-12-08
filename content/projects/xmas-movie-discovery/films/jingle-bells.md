@@ -5,6 +5,7 @@ description = "A family with very little money worries about not being able to b
 
 [taxonomies]
 xmas_genres = ["Family", "Animation"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/jingle-bells/"

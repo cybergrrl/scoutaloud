@@ -5,6 +5,7 @@ description = "When Mrs. Claus travels to Pineville, the merriest place on the p
 
 [taxonomies]
 xmas_genres = ["Family", "Fantasy", "Adventure"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/santa-paws-2-the-santa-pups/"

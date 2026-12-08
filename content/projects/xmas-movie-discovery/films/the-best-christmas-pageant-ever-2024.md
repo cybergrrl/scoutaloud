@@ -5,6 +5,7 @@ description = "The Herdman kids are undeniably the worst kids in the history of 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Drama", "Family"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-best-christmas-pageant-ever-2024/"

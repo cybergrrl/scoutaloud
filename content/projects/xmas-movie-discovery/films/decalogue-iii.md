@@ -5,6 +5,7 @@ description = "It’s Christmas Eve, and Ewa has plotted to pass the hours until
 
 [taxonomies]
 xmas_genres = ["Drama", "TV Movie", "Romance"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/decalogue-iii/"

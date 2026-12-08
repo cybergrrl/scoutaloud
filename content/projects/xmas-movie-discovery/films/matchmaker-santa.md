@@ -5,6 +5,7 @@ description = "As a little girl, Melanie Hogan wished to find her own prince cha
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Drama", "Romance", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/matchmaker-santa/"

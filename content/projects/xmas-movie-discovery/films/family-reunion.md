@@ -5,6 +5,7 @@ description = "Tom Andrews, his wife Kathy, their two children & Tom's Father He
 
 [taxonomies]
 xmas_genres = ["Fantasy", "Horror", "Thriller"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/family-reunion/"

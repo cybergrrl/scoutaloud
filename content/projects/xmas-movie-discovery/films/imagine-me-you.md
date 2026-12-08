@@ -5,6 +5,7 @@ description = "During her wedding ceremony, Rachel notices Luce in the audience 
 
 [taxonomies]
 xmas_genres = ["Drama", "Comedy", "Romance", "Queer"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/imagine-me-you/"

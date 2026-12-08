@@ -5,6 +5,7 @@ description = "This Christmas, a super frozen object is going to slam into the E
 
 [taxonomies]
 xmas_genres = ["Drama", "Science Fiction", "TV Movie"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-icetastrophe/"

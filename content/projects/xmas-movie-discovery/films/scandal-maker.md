@@ -5,6 +5,7 @@ description = "Scandal Maker is a 2016 Chinese comedy-drama film directed by Ahn
 
 [taxonomies]
 xmas_genres = ["Comedy", "Family", "Drama", "Global"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/scandal-maker/"

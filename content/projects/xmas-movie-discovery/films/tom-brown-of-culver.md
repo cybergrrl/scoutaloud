@@ -5,6 +5,7 @@ description = "Boy who thought his father a war hero finds he was really a deser
 
 [taxonomies]
 xmas_genres = ["Drama", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/tom-brown-of-culver/"

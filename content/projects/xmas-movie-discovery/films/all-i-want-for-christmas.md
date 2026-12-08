@@ -5,6 +5,7 @@ description = "Siblings Ethan and Hallie O'Fallon plot to get their divorced par
 
 [taxonomies]
 xmas_genres = ["Family", "Drama", "Comedy"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/all-i-want-for-christmas/"

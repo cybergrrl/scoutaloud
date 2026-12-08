@@ -5,6 +5,7 @@ description = "A briefcase with undisclosed contents – sought by Irish terrori
 
 [taxonomies]
 xmas_genres = ["Action", "Thriller", "Crime"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/ronin/"

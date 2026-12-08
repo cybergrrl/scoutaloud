@@ -5,6 +5,7 @@ description = "Estella Scrooge is a Wall Street tycoon with a penchant for forec
 
 [taxonomies]
 xmas_genres = ["Family", "Music", "A Christmas Carol", "Musical"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/estella-scrooge/"

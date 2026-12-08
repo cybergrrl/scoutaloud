@@ -5,6 +5,7 @@ description = "When a photojournalist photographs a mysterious stranger performi
 
 [taxonomies]
 xmas_genres = ["Family", "TV Movie", "Hallmark"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/finding-john-christmas/"

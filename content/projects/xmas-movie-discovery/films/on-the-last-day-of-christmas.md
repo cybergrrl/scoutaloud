@@ -5,6 +5,7 @@ description = "Christmas Eve becomes a night of terror when demonic beings invad
 
 [taxonomies]
 xmas_genres = ["Horror", "Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/on-the-last-day-of-christmas/"

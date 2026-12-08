@@ -5,6 +5,7 @@ description = "The Quinns and DeLucas have lived next door to each other for dec
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "Family", "TV Movie", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/holiday-touchdown-a-bills-love-story/"

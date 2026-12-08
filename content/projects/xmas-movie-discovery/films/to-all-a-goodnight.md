@@ -5,6 +5,7 @@ description = "During Christmas break at the Calvin Finishing School for Girls, 
 
 [taxonomies]
 xmas_genres = ["Horror", "Mystery", "Thriller"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/to-all-a-goodnight/"

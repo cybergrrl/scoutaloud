@@ -5,6 +5,7 @@ description = "Treevenge details the experiences and horrifying reality of the l
 
 [taxonomies]
 xmas_genres = ["Horror", "Comedy"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/treevenge/"

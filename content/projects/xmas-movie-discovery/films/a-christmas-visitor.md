@@ -5,6 +5,7 @@ description = "The Boyajian family learned of 18-year-old John's death in the Pe
 
 [taxonomies]
 xmas_genres = ["Drama", "TV Movie", "Hallmark"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-christmas-visitor/"

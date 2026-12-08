@@ -5,6 +5,7 @@ description = "A closeted young woman brings her girlfriend home for Thanksgivin
 
 [taxonomies]
 xmas_genres = ["Comedy", "Queer"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/lez-bomb/"

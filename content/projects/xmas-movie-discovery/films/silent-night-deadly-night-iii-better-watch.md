@@ -5,6 +5,7 @@ description = "Ricky Caldwell, the notorious 'Killer Santa Claus', awakens from 
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/silent-night-deadly-night-iii-better-watch/"

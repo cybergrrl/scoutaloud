@@ -5,6 +5,7 @@ description = "A content creator returns to Jamaica to save her family's failing
 
 [taxonomies]
 xmas_genres = []
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-in-the-tropics/"

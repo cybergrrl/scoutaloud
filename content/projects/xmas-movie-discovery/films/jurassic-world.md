@@ -5,6 +5,7 @@ description = "Twenty-two years after the events of Jurassic Park, Isla Nublar n
 
 [taxonomies]
 xmas_genres = ["Adventure", "Science Fiction", "Thriller", "Action"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/jurassic-world/"

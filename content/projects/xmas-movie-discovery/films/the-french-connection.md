@@ -5,6 +5,7 @@ description = "Tough narcotics detective 'Popeye' Doyle is in hot pursuit of a s
 
 [taxonomies]
 xmas_genres = ["Action", "Crime", "Thriller"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-french-connection/"

@@ -5,6 +5,7 @@ description = "Pooch and his partner are having a Christmas love-in reading The 
 
 [taxonomies]
 xmas_genres = ["Animation", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/merry-dog/"

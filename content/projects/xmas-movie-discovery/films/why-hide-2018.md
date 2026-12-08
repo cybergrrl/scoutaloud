@@ -5,6 +5,7 @@ description = "A diverse group of friends gather for the festive season in a rem
 
 [taxonomies]
 xmas_genres = ["Comedy", "Horror"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/why-hide-2018/"

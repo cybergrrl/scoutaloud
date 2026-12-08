@@ -5,6 +5,7 @@ description = "Mary Marshall, serving six years for accidental manslaughter, is 
 
 [taxonomies]
 xmas_genres = ["Romance", "Drama", "Oldies"]
+xmas_decades = ["1940s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/ill-be-seeing-you/"

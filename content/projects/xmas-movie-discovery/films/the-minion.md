@@ -5,6 +5,7 @@ description = "New York, Christmas Eve, 1999 - at the dawn of the new millennium
 
 [taxonomies]
 xmas_genres = ["Horror", "Action", "Fantasy"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-minion/"

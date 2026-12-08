@@ -5,6 +5,7 @@ description = "A man descends into paranoia after trapping what he believes to b
 
 [taxonomies]
 xmas_genres = ["Horror", "Mystery", "Drama"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/i-trapped-the-devil/"

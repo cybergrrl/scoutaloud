@@ -5,6 +5,7 @@ description = "The star Svituška, paired with the admired Sirius, is one day ca
 
 [taxonomies]
 xmas_genres = ["Family", "Fantasy", "Global"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-star-2020/"

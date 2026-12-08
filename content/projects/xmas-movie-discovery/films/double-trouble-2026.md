@@ -5,6 +5,7 @@ description = "Two witty sisters in Vegas get tangled in a holiday heist and joi
 
 [taxonomies]
 xmas_genres = ["Action", "Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/double-trouble-2026/"

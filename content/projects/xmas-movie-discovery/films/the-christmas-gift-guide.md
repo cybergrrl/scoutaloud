@@ -5,6 +5,7 @@ description = "When a marketing exec who can suddenly hear Christmas wishes is p
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-gift-guide/"

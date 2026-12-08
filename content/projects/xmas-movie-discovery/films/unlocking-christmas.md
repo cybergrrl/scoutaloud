@@ -5,6 +5,7 @@ description = "When a mysterious key and a holiday riddle arrive on their doorst
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/unlocking-christmas/"

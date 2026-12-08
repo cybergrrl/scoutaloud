@@ -5,6 +5,7 @@ description = "A devout priest welcomes a struggling couple into his house at Ch
 
 [taxonomies]
 xmas_genres = ["Comedy", "Horror"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-leech/"

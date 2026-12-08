@@ -5,6 +5,7 @@ description = "A lowly stable elf finds that he is the only one who can stop an 
 
 [taxonomies]
 xmas_genres = ["Animation", "Comedy", "Family"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/saving-santa/"

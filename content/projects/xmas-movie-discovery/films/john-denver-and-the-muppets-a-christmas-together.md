@@ -5,6 +5,7 @@ description = "In this beloved holiday classic, Kermit the Frog, Miss Piggy and 
 
 [taxonomies]
 xmas_genres = ["Family", "Music", "Comedy", "TV Movie"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/john-denver-and-the-muppets-a-christmas-together/"

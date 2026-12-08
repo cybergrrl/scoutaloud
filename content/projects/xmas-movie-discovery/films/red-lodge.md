@@ -5,6 +5,7 @@ description = "A man proposes to his boyfriend. The offer of marriage is accepte
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "Drama", "Queer"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/red-lodge/"

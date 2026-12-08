@@ -5,6 +5,7 @@ description = "Newly widowed Kathy plans to skip out on decking the halls and tr
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-ornament/"

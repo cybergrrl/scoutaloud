@@ -5,6 +5,7 @@ description = "After an injury, Staff Sergeant Kelly Brandt returns home for the
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-cup/"

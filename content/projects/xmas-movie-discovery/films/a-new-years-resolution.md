@@ -5,6 +5,7 @@ description = "When a morning show producer makes a New Year's resolution to say
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-new-years-resolution/"

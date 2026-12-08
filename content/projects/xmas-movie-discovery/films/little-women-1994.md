@@ -5,6 +5,7 @@ description = "Four sisters come of age in America in the aftermath of the Civil
 
 [taxonomies]
 xmas_genres = ["Drama", "Romance"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/little-women-1994/"

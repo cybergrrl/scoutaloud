@@ -5,6 +5,7 @@ description = "Pardon-me Pete, the official groundhog of Groundhog Day, tells th
 
 [taxonomies]
 xmas_genres = ["Family", "Animation", "Fantasy", "TV Movie"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/jack-frost-1979/"

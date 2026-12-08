@@ -5,6 +5,7 @@ description = "Gentry Woods, who gave up music after her father's death decades 
 
 [taxonomies]
 xmas_genres = ["Drama", "Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-grand-ole-opry-christmas/"

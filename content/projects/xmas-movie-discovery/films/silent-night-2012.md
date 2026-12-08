@@ -5,6 +5,7 @@ description = "As their small Midwestern town prepares for its annual Christmas 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Horror", "Thriller", "Mystery"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/silent-night-2012/"

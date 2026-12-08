@@ -5,6 +5,7 @@ description = "An events coordinator reunites a veteran with his estranged son, 
 
 [taxonomies]
 xmas_genres = []
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/mending-hearts-for-christmas/"

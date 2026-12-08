@@ -5,6 +5,7 @@ description = "A beauty shop owner attends a Christmas murder mystery party that
 
 [taxonomies]
 xmas_genres = ["Mystery", "TV Movie"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/very-merry-mystery/"

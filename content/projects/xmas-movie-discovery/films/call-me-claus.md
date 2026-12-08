@@ -5,6 +5,7 @@ description = "When Lucy Cullins, a successful but cranky producer at a home sho
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Family"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/call-me-claus/"

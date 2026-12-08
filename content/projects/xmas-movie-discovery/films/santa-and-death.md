@@ -5,6 +5,7 @@ description = "Every New Year's Eve we all hope to get something special. Even t
 
 [taxonomies]
 xmas_genres = ["Animation", "Comedy"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/santa-and-death/"

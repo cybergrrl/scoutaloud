@@ -5,6 +5,7 @@ description = "A troubled young man returns home for Christmas in an attempt to 
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/marcus/"

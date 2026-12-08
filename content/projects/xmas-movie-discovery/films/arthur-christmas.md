@@ -5,6 +5,7 @@ description = "For hundreds of years, the Claus family has delegated the title \
 
 [taxonomies]
 xmas_genres = ["Drama", "Animation", "Family", "Comedy"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/arthur-christmas/"

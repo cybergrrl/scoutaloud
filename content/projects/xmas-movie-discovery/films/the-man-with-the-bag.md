@@ -5,6 +5,7 @@ description = "When Santa's iconic red bag is stolen by a rogue elf with a grudg
 
 [taxonomies]
 xmas_genres = ["Family", "Comedy", "Action", "Fantasy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-man-with-the-bag/"

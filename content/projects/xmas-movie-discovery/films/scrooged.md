@@ -5,6 +5,7 @@ description = "Frank Cross is a wildly successful television executive whose col
 
 [taxonomies]
 xmas_genres = ["Fantasy", "Comedy", "Drama", "A Christmas Carol"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/scrooged/"

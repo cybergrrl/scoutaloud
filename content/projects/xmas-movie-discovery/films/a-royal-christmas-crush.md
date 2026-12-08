@@ -5,6 +5,7 @@ description = "Ava accepts the opportunity of a lifetime to work at the Royal Ic
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance", "Hallmark", "Royal Christmas"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-royal-christmas-crush/"

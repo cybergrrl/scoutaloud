@@ -5,6 +5,7 @@ description = "A boy is given the ability to become an adult superhero in times 
 
 [taxonomies]
 xmas_genres = ["Action", "Comedy", "Fantasy"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/shazam/"

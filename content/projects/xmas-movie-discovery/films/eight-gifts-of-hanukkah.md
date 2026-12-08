@@ -5,6 +5,7 @@ description = "An anonymous suitor sends optometrist Sara a gift for each night 
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance", "Hallmark", "Hanukkah"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/eight-gifts-of-hanukkah/"

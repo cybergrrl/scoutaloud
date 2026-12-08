@@ -5,6 +5,7 @@ description = "Holly, blessed with an amazing singing voice, is all set to audit
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance", "Musical"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-mistle-tones/"

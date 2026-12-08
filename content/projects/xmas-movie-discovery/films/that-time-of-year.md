@@ -5,6 +5,7 @@ description = "From Danish director and actor Paprika Steen comes a caustic come
 
 [taxonomies]
 xmas_genres = ["Drama", "Comedy", "Global"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/that-time-of-year/"

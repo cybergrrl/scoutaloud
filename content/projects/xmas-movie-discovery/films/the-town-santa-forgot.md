@@ -5,6 +5,7 @@ description = "A spoiled brat sends a very long list to Santa Claus who misdeliv
 
 [taxonomies]
 xmas_genres = ["Animation"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-town-santa-forgot/"

@@ -5,6 +5,7 @@ description = "Copy editor Lea and pragmatic reporter Mark head to France to lea
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance", "Drama", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/joyeux-noel-2023/"

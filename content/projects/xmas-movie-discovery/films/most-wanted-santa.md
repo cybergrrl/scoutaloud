@@ -5,6 +5,7 @@ description = "An FBI agent and a detective team up to find the criminal behind 
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Drama", "Romance"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/most-wanted-santa/"

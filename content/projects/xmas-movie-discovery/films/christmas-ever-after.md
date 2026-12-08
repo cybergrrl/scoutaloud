@@ -5,6 +5,7 @@ description = "Popular romance novelist Izzi Simmons spends every Christmas at h
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-ever-after/"

@@ -5,6 +5,7 @@ description = "Jennifer and Meg Swift are two sisters who are very close despite
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "TV Movie", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/sister-swap-a-hometown-holiday/"

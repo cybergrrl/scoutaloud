@@ -5,6 +5,7 @@ description = "A Christmas Carol"
 
 [taxonomies]
 xmas_genres = ["Drama", "Fantasy", "A Christmas Carol"]
+xmas_decades = ["1940s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-christmas-carol-1947/"

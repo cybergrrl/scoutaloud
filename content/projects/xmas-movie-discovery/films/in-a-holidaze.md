@@ -5,6 +5,7 @@ description = "Caught in a Christmas time loop, Mae must keep reliving her famil
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "Fantasy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/in-a-holidaze/"

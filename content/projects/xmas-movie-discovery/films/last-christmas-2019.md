@@ -5,6 +5,7 @@ description = "Kate is a young woman who has a habit of making bad decisions, an
 
 [taxonomies]
 xmas_genres = ["Comedy", "Drama", "Romance", "Queer"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/last-christmas-2019/"

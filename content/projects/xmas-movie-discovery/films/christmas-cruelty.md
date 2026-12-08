@@ -5,6 +5,7 @@ description = "We follow a serial killer and his victims as they all prepare for
 
 [taxonomies]
 xmas_genres = ["Comedy", "Horror", "Global"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-cruelty/"

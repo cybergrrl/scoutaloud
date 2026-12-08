@@ -5,6 +5,7 @@ description = "Reading the story of Krampus invites a reckoning"
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/krampus-is-here/"

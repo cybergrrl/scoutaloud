@@ -5,6 +5,7 @@ description = "A career woman marries her boyfriend's rich uncle when the boyfri
 
 [taxonomies]
 xmas_genres = ["Drama", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/walls-of-gold/"

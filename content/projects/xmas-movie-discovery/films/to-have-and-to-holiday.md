@@ -5,6 +5,7 @@ description = "When Celeste gets engaged to Jason after just a few months of dat
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/to-have-and-to-holiday/"

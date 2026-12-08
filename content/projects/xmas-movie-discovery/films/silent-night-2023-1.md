@@ -5,6 +5,7 @@ description = "A tormented father witnesses his young son die when caught in a g
 
 [taxonomies]
 xmas_genres = ["Action", "Thriller", "Crime", "Drama"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/silent-night-2023-1/"

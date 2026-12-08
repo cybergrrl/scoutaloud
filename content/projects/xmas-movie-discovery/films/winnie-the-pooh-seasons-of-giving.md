@@ -5,6 +5,7 @@ description = "A collection of Winnie the Pooh's memorable holiday adventures, a
 
 [taxonomies]
 xmas_genres = ["Animation", "Family"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/winnie-the-pooh-seasons-of-giving/"

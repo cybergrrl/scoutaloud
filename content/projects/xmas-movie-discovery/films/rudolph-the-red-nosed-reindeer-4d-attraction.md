@@ -5,6 +5,7 @@ description = "When young Rudolph is teased for his red nose and runs away from 
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "Fantasy"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/rudolph-the-red-nosed-reindeer-4d-attraction/"

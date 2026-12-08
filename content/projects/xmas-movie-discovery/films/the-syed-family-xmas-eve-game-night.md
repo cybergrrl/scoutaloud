@@ -5,6 +5,7 @@ description = "All cards are on the table when a queer, Muslim, South Asian Amer
 
 [taxonomies]
 xmas_genres = ["Comedy", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-syed-family-xmas-eve-game-night/"

@@ -5,6 +5,7 @@ description = "Harper is on the verge of becoming partner at her prestigious law
 
 [taxonomies]
 xmas_genres = []
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-memorable-christmas/"

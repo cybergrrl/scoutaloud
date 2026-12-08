@@ -5,6 +5,7 @@ description = "Sent in search of a Christmas tree, cabin boy Dinty Doyle lands o
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "Music", "TV Movie"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-leprechauns-christmas-gold/"

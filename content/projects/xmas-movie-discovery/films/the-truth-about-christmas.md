@@ -5,6 +5,7 @@ description = "Jillian, a successful political consultant whose next big project
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Drama", "Comedy"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-truth-about-christmas/"

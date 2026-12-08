@@ -5,6 +5,7 @@ description = "A story of Mike, just out of prison, and his buddies throwing a C
 
 [taxonomies]
 xmas_genres = ["Comedy", "Global"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/joulubileet/"

@@ -5,6 +5,7 @@ description = "A week before Hanukkah, recently unemployed lawyer Tory embarks o
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark", "Hanukkah"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/hanukkah-on-the-rocks/"

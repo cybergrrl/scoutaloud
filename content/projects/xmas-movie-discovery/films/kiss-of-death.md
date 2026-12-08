@@ -5,6 +5,7 @@ description = "An ex-con trying to go straight must face a crazed criminal out f
 
 [taxonomies]
 xmas_genres = ["Crime", "Thriller"]
+xmas_decades = ["1940s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/kiss-of-death/"

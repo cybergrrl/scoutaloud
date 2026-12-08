@@ -5,6 +5,7 @@ description = "Alison Grant begins teaching ice skating students on a friend's f
 
 [taxonomies]
 xmas_genres = ["Romance", "Family"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-coupon/"

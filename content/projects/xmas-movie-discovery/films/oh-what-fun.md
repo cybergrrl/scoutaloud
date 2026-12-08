@@ -5,6 +5,7 @@ description = "Claire Clauster is the glue that holds her chaotic, lovable famil
 
 [taxonomies]
 xmas_genres = ["Comedy", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/oh-what-fun/"

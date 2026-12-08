@@ -5,6 +5,7 @@ description = "When a sleigh bell mysteriously falls from the sky, pure-hearted 
 
 [taxonomies]
 xmas_genres = ["Animation"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/in-search-of-santa/"

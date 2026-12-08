@@ -5,6 +5,7 @@ description = "When Alice, a beloved neonatal intensive care unit supervisor, is
 
 [taxonomies]
 xmas_genres = ["Drama", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/hearts-of-christmas/"

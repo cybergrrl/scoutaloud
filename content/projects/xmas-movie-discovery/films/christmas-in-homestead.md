@@ -5,6 +5,7 @@ description = "Jessica is one of the most famous actresses in the world, leading
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-in-homestead/"

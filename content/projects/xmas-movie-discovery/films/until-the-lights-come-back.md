@@ -5,6 +5,7 @@ description = "A Christmas Eve power outage provides a collection of troubled To
 
 [taxonomies]
 xmas_genres = ["Drama", "Global"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/until-the-lights-come-back/"

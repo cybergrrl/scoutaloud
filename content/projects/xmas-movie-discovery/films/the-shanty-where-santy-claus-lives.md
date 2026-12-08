@@ -5,6 +5,7 @@ description = "Christmas Eve. A poor orphan boy trudges through the snow, pathet
 
 [taxonomies]
 xmas_genres = ["Music", "Animation", "Comedy", "Family", "Fantasy", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-shanty-where-santy-claus-lives/"

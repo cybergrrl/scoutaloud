@@ -5,6 +5,7 @@ description = "Eva, an ex-dancer, is now living in a wheelchair, unable to walk.
 
 [taxonomies]
 xmas_genres = ["Horror", "Thriller", "Drama"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-advent-calendar/"

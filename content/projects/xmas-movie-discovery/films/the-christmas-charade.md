@@ -5,6 +5,7 @@ description = "A cautious librarian raised by home security experts finds hersel
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance", "Drama", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-charade/"

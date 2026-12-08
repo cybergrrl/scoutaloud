@@ -5,6 +5,7 @@ description = "Harmony is tricked into auditioning for the Holiday Chorus — di
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance", "TV Movie", "Drama", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-in-harmony/"

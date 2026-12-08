@@ -5,6 +5,7 @@ description = "A small-town girl with a soft spot for American soldiers wakes up
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance"]
+xmas_decades = ["1940s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-miracle-of-morgans-creek/"

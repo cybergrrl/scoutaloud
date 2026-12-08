@@ -5,6 +5,7 @@ description = "It's the Christmas night in a small country in the South of Italy
 
 [taxonomies]
 xmas_genres = []
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmaz/"

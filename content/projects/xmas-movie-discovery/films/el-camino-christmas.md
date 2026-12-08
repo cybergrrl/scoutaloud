@@ -5,6 +5,7 @@ description = "A young man seeking a father he has never met, through no fault o
 
 [taxonomies]
 xmas_genres = ["Comedy", "Crime", "Drama"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/el-camino-christmas/"

@@ -5,6 +5,7 @@ description = "Christmas is fast approaching and years of long workdays employed
 
 [taxonomies]
 xmas_genres = ["Romance", "Drama", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-everlasting/"

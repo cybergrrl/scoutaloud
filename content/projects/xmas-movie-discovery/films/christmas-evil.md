@@ -5,6 +5,7 @@ description = "Garbed in his red suit, Harry, a toy factory worker, decides that
 
 [taxonomies]
 xmas_genres = ["Horror", "Thriller"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-evil/"

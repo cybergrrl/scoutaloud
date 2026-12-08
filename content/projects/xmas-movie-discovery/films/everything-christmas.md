@@ -5,6 +5,7 @@ description = "Christmas lover Lori Jo and her roommate head to Yuletide Springs
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Drama", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/everything-christmas/"

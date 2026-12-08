@@ -5,6 +5,7 @@ description = "A gold prospector in Alaska struggles to survive the elements and
 
 [taxonomies]
 xmas_genres = ["Adventure", "Comedy", "Drama"]
+xmas_decades = ["Before 1930"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-gold-rush/"

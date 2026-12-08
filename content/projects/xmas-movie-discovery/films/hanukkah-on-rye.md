@@ -5,6 +5,7 @@ description = "A matchmaker connects Molly and Jacob, but their new romance is p
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Drama", "Romance", "Hallmark", "Hanukkah"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/hanukkah-on-rye/"

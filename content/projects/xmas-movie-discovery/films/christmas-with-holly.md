@@ -5,6 +5,7 @@ description = "After being dumped at the altar on her wedding day, Maggie Conway
 
 [taxonomies]
 xmas_genres = ["Drama", "Family", "TV Movie", "Romance", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-with-holly/"

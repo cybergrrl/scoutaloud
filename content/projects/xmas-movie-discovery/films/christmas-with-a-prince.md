@@ -5,6 +5,7 @@ description = "Pediatric specialist Tasha Mason is focused on one thing; keeping
 
 [taxonomies]
 xmas_genres = ["Drama", "Romance", "TV Movie", "Comedy", "Royal Christmas"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-with-a-prince/"

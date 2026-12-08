@@ -5,6 +5,7 @@ description = "Former classmates Lina and Max are traveling home for the holiday
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/cross-country-christmas/"

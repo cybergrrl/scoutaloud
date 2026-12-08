@@ -5,6 +5,7 @@ description = "A ski-shop owner reluctantly moves himself, his wife, and his dau
 
 [taxonomies]
 xmas_genres = ["Drama", "Fantasy", "TV Movie", "Hallmark"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-box/"

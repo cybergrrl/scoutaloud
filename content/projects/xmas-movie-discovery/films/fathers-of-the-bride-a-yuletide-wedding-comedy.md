@@ -5,6 +5,7 @@ description = "Michelle plans to skip the wedding and elope, but her two dads, L
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/fathers-of-the-bride-a-yuletide-wedding-comedy/"

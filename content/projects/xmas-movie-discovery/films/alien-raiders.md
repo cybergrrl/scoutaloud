@@ -5,6 +5,7 @@ description = "It's the end of yet another night at Hastings Supermarket, a groc
 
 [taxonomies]
 xmas_genres = ["Horror", "Science Fiction", "Thriller"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/alien-raiders/"

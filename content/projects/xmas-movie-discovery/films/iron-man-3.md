@@ -5,6 +5,7 @@ description = "Plagued with worry and insomnia since saving New York from destru
 
 [taxonomies]
 xmas_genres = ["Action", "Adventure", "Science Fiction"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/iron-man-3/"

@@ -5,6 +5,7 @@ description = "At Christmas time, Mickey Mouse, Minnie and Pluto are beset by an
 
 [taxonomies]
 xmas_genres = ["Animation", "Comedy", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/mickeys-orphans/"

@@ -5,6 +5,7 @@ description = "Based on the classic Brothers Grimm fairy tale, Hansel and Gretel
 
 [taxonomies]
 xmas_genres = ["Fantasy", "Horror"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/hansel-and-gretel-2007/"

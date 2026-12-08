@@ -5,6 +5,7 @@ description = "Virginia, who studies at a boarding school for upper-class girls,
 
 [taxonomies]
 xmas_genres = ["Drama", "Romance", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/finishing-school/"

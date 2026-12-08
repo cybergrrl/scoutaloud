@@ -5,6 +5,7 @@ description = "A popular network morning host finds herself humiliated on the ai
 
 [taxonomies]
 xmas_genres = ["Drama", "Family", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-parade/"

@@ -5,6 +5,7 @@ description = "A holiday-hating detective is forced to solve a murder — and sa
 
 [taxonomies]
 xmas_genres = ["Comedy", "Crime", "TV Movie"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/who-killed-santa-a-murderville-murder-mystery/"

@@ -5,6 +5,7 @@ description = "Bing's 1973 primetime Christmas special from NBC, with his family
 
 [taxonomies]
 xmas_genres = ["Family", "Comedy", "Music", "TV Movie"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/bing-crosbys-sun-valley-christmas-show/"

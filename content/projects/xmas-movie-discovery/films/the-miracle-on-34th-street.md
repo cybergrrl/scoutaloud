@@ -5,6 +5,7 @@ description = "One Kris Kringle, a department-store Santa Claus, causes quite a 
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Family", "Drama", "Romance"]
+xmas_decades = ["1950s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-miracle-on-34th-street/"

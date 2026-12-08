@@ -7,20 +7,9 @@
     <p class="subtitle">Discover your next festive favourite</p>
   </div>
 
-  <div class="list-controls">
-    <div class="list-controls__group">
-      <label for="genre-select" class="list-controls__label">Filter by genre:</label>
-      <select id="genre-select" class="list-controls__select" onchange="if(this.value) window.location.href=this.value">
-        <option value="">All movies</option>
-        {% set genres = get_taxonomy(kind="xmas_genres") %}
-        {% for genre in genres.items %}
-          <option value="{{ genre.permalink }}">{{ genre.name | title }}</option>
-        {% endfor %}
-      </select>
-    </div>
-    {% include "xmas-movie-search-control.html" %}
-    {% include "xmas-movie-sort-control.html" %}
-  </div>
+  {% set current_genre = "" %}
+  {% set current_decade = "" %}
+  {% include "xmas-movie-list-controls.html" %}
 
 <div class="movie-grid" tabindex="-1" data-base-url="{{ section.path }}">
   {% for page in paginator.pages %}

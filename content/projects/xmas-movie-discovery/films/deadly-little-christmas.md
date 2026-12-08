@@ -5,6 +5,7 @@ description = "Fifteen years after slaughtering his entire family on Christmas D
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/deadly-little-christmas/"

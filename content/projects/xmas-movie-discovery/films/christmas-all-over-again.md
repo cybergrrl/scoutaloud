@@ -5,6 +5,7 @@ description = "A mischievous, swag-obsessed boy must overcome his inner Scrooge,
 
 [taxonomies]
 xmas_genres = ["Family", "Comedy", "TV Movie"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-all-over-again/"

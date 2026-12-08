@@ -5,6 +5,7 @@ description = "Single dad Jim and his spirited, science-minded 20-year-old daugh
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-very-arctic-christmas/"

@@ -5,6 +5,7 @@ description = "Mari is a fiercely intelligent music historian who manages to get
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/hearts-all-aglow/"

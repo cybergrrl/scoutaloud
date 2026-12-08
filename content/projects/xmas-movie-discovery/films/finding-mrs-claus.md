@@ -5,6 +5,7 @@ description = "When Mrs. Claus feels neglected by her less than attentive husban
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance", "TV Movie"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/finding-mrs-claus/"

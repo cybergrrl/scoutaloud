@@ -5,6 +5,7 @@ description = "A princess looking to decompress before the holidays heads to a M
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Comedy", "Drama", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-royal-montana-christmas/"

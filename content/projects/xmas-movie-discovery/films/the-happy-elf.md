@@ -5,6 +5,7 @@ description = "The Happy Elf is a 3D-animated family holiday special & centres o
 
 [taxonomies]
 xmas_genres = ["Animation", "Comedy", "Family"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-happy-elf/"

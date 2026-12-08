@@ -5,6 +5,7 @@ description = "A young man crashes a school play rehearsal to prevent a group of
 
 [taxonomies]
 xmas_genres = ["Comedy", "Global"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-night-at-the-kindergarten/"

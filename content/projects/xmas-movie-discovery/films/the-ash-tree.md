@@ -5,6 +5,7 @@ description = "Man of leisure Sir Richard receives notification that his Uncle h
 
 [taxonomies]
 xmas_genres = ["Mystery", "Horror", "TV Movie"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-ash-tree/"

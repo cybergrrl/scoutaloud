@@ -5,6 +5,7 @@ description = "Documentary on the cult Christmas horror classic Silent Night, De
 
 [taxonomies]
 xmas_genres = []
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/slay-bells-ring-the-story-of-silent-night-deadly-night/"

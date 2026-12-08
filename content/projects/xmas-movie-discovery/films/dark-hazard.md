@@ -5,6 +5,7 @@ description = "Jim is a compulsive gambler. He meets Marge at a boarding house a
 
 [taxonomies]
 xmas_genres = ["Drama", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/dark-hazard/"

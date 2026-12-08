@@ -5,6 +5,7 @@ description = "Erin has always supported her husband Adam, a heart surgeon, by o
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Science Fiction", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/what-if-christmas/"

@@ -5,6 +5,7 @@ description = "A tough lawyer and a childish pool-noodle salesman become mismatc
 
 [taxonomies]
 xmas_genres = ["Comedy", "Global"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/zwei-weihnachtsmanner/"

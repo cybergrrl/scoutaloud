@@ -5,6 +5,7 @@ description = "After three years, Nick's estranged daughter Holly returns home t
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Drama", "Comedy", "Romance", "Family", "Hallmark"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/moonlight-mistletoe/"

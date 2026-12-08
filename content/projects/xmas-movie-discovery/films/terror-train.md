@@ -5,6 +5,7 @@ description = "A masked killer targets six college kids responsible for a prank 
 
 [taxonomies]
 xmas_genres = ["Horror", "Thriller"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/terror-train/"

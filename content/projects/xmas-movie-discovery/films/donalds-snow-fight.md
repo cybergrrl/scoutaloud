@@ -5,6 +5,7 @@ description = "It's snowed, and Donald Duck is going sledding. Meanwhile, his ne
 
 [taxonomies]
 xmas_genres = ["Animation", "Comedy"]
+xmas_decades = ["1940s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/donalds-snow-fight/"

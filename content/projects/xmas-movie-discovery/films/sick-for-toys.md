@@ -5,6 +5,7 @@ description = "Roy is the nice guy who finishes last. Sick of his current situat
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/sick-for-toys/"

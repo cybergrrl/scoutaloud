@@ -5,6 +5,7 @@ description = "The Christmas Question documentary unravels the history of the ho
 
 [taxonomies]
 xmas_genres = ["Documentary"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-question/"

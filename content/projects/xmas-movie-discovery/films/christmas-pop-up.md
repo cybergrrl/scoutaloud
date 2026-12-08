@@ -5,6 +5,7 @@ description = "Desperate for a fresh start, an unlucky-in-love set decorator tak
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-pop-up/"

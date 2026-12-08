@@ -5,6 +5,7 @@ description = "A deranged masked Santa-Slayer comes to town for some yuletide-te
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/all-through-the-house/"

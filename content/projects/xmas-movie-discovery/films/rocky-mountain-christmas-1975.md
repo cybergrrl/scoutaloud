@@ -5,6 +5,7 @@ description = "Watched by over 65 million on its premiere, John Denver hosts a m
 
 [taxonomies]
 xmas_genres = ["Family", "TV Movie", "Music", "Documentary", "Comedy"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/rocky-mountain-christmas-1975/"

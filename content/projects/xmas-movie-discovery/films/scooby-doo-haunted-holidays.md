@@ -5,6 +5,7 @@ description = "Scooby-Doo and the gang participate in a toy store's holiday para
 
 [taxonomies]
 xmas_genres = ["Mystery", "Animation", "Adventure", "Comedy", "Family"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/scooby-doo-haunted-holidays/"

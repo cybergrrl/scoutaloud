@@ -5,6 +5,7 @@ description = "A struggling songwriter named Dave Seville finds success when he 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Family", "Fantasy", "Animation"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/alvin-and-the-chipmunks/"

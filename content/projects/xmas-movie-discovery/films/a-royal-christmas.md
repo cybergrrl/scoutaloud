@@ -5,6 +5,7 @@ description = "A young working girl with a blue-collar background is surprised w
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Family", "Hallmark", "Royal Christmas"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-royal-christmas/"

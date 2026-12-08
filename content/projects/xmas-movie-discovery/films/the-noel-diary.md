@@ -5,6 +5,7 @@ description = "Cleaning out his childhood home at Christmas, a novelist meets a 
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "Drama"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-noel-diary/"

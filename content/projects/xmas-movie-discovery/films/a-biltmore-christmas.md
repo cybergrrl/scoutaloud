@@ -5,6 +5,7 @@ description = "Contemporary screenwriter Lucy Hardgrove is hired to pen the rema
 
 [taxonomies]
 xmas_genres = ["Romance", "Fantasy", "TV Movie", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-biltmore-christmas/"

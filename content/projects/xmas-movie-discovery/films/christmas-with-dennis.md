@@ -5,6 +5,7 @@ description = "Christmas Extravaganza that features renowned(?) organist Dennis 
 
 [taxonomies]
 xmas_genres = ["Music"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-with-dennis/"

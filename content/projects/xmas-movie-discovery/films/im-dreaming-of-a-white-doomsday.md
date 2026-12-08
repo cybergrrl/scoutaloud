@@ -5,6 +5,7 @@ description = "A mother and her 8-year-old son struggle to survive in a bomb she
 
 [taxonomies]
 xmas_genres = ["Horror", "Drama"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/im-dreaming-of-a-white-doomsday/"

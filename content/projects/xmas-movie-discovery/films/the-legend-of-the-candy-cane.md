@@ -5,6 +5,7 @@ description = "The night a mysterious stranger rode into the lonely prairie town
 
 [taxonomies]
 xmas_genres = ["Animation", "TV Movie", "Comedy"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-legend-of-the-candy-cane/"

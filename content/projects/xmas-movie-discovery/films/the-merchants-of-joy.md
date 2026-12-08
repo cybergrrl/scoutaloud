@@ -5,6 +5,7 @@ description = "In the city that never sleeps, five families hustle each winter t
 
 [taxonomies]
 xmas_genres = ["Documentary"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-merchants-of-joy/"

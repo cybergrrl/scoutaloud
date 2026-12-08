@@ -5,6 +5,7 @@ description = "Blaming him for her tragic existence, a heartbroken ex-hooker kid
 
 [taxonomies]
 xmas_genres = ["Comedy", "Drama"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/its-a-wonderful-knife/"

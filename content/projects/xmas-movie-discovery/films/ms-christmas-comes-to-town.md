@@ -5,6 +5,7 @@ description = "When Ms. Christmas, a shopping channel host, receives a terminal 
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Drama", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/ms-christmas-comes-to-town/"

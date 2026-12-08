@@ -5,6 +5,7 @@ description = "Leah's 30th birthday is on Christmas Eve, the same day as her bro
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance", "Hallmark", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-very-merry-bridesmaid/"

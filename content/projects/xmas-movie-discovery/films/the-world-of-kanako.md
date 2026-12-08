@@ -5,6 +5,7 @@ description = "When Kanako, a model daughter and a brilliant student, disappears
 
 [taxonomies]
 xmas_genres = ["Mystery", "Crime", "Thriller", "Global"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-world-of-kanako/"

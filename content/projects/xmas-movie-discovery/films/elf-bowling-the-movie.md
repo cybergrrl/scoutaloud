@@ -5,6 +5,7 @@ description = "When Santa's half wit brother kidnaps the elves, Santa and super-
 
 [taxonomies]
 xmas_genres = ["Animation", "Comedy", "Fantasy"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/elf-bowling-the-movie/"

@@ -5,6 +5,7 @@ description = "A young child is told that if he doesn't go to sleep that Santa w
 
 [taxonomies]
 xmas_genres = ["Horror", "Fantasy"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-christmas-treat/"

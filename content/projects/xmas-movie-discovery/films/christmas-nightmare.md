@@ -5,6 +5,7 @@ description = "After witnessing the brutal assassination of presidential candida
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-nightmare/"

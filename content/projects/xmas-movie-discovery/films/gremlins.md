@@ -5,6 +5,7 @@ description = "After receiving an exotic small animal as a Christmas gift, a you
 
 [taxonomies]
 xmas_genres = ["Fantasy", "Horror", "Comedy"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/gremlins/"

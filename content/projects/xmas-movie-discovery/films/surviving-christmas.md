@@ -5,6 +5,7 @@ description = "Wealthy executive Drew Latham has no close relationships and beco
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/surviving-christmas/"

@@ -5,6 +5,7 @@ description = "Astonished to find the Beast has a deep-seated hatred for the Chr
 
 [taxonomies]
 xmas_genres = ["Animation", "Fantasy", "Family", "Romance", "Musical"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/beauty-and-the-beast-the-enchanted-christmas/"

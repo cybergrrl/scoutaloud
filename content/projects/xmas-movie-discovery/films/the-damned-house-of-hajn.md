@@ -5,6 +5,7 @@ description = "Sonya is the heiress to the riches of a Czech noble family—the 
 
 [taxonomies]
 xmas_genres = ["Drama", "Thriller", "Horror", "Mystery", "Global"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-damned-house-of-hajn/"

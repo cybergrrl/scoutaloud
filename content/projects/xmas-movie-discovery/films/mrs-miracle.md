@@ -5,6 +5,7 @@ description = "Overwhelmed widower Seth Webster is searching for a housekeeper t
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Family", "Fantasy", "Romance", "Hallmark"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/mrs-miracle/"

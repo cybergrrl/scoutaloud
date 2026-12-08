@@ -5,6 +5,7 @@ description = "Three siblings devise a plan to get their divorced parents to spe
 
 [taxonomies]
 xmas_genres = ["Comedy", "Family", "Global"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/10-hours-for-christmas/"

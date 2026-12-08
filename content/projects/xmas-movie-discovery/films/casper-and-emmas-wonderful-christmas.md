@@ -5,6 +5,7 @@ description = "Casper and Emma are looking forward to Christmas! Will Santa Clau
 
 [taxonomies]
 xmas_genres = ["Family", "Global"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/casper-and-emmas-wonderful-christmas/"

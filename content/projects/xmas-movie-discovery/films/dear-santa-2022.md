@@ -5,6 +5,7 @@ description = "When a woman finds a letter that she wrote to Santa asking to be 
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/dear-santa-2022/"

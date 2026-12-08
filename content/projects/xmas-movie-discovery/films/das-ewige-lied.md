@@ -5,6 +5,7 @@ description = "Assistant Pastor Josef Mohr arrived in Oberndorf in 1818. In a ti
 
 [taxonomies]
 xmas_genres = ["Drama", "TV Movie", "Global"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/das-ewige-lied/"

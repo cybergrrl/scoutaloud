@@ -5,6 +5,7 @@ description = "Respected Parisian banker Paul Lavond is framed for robbery and m
 
 [taxonomies]
 xmas_genres = ["Horror", "Science Fiction"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-devil-doll/"

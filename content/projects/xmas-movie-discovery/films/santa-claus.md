@@ -5,6 +5,7 @@ description = "Two children sneak out of their bedroom on the night of December 
 
 [taxonomies]
 xmas_genres = ["Fantasy", "Family"]
+xmas_decades = ["Before 1930"]
 
 [extra]
 film_url = "https://letterboxd.com/film/santa-claus/"

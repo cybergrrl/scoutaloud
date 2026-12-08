@@ -5,6 +5,7 @@ description = "A slice of life story that follows a large Italian family on Chri
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/feast-of-the-seven-fishes/"

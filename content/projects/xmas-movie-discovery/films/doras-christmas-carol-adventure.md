@@ -5,6 +5,7 @@ description = "Feliz Navidad! It's Christmas time, but Swiper is up to no good! 
 
 [taxonomies]
 xmas_genres = ["Family", "Animation", "A Christmas Carol"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/doras-christmas-carol-adventure/"

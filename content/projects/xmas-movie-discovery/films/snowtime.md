@@ -5,6 +5,7 @@ description = "To amuse themselves during the winter school break, the kids in a
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "Comedy"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/snowtime/"

@@ -5,6 +5,7 @@ description = "Curtis Calhoun just isn't in the mood for Christmas and wishes it
 
 [taxonomies]
 xmas_genres = ["Animation"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/up-on-the-housetop/"

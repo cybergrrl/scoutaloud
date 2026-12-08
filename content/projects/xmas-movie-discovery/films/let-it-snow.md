@@ -5,6 +5,7 @@ description = "A resort executive is sent to a newly purchased lodge in Maine wi
 
 [taxonomies]
 xmas_genres = ["Drama", "Romance", "Family", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/let-it-snow/"

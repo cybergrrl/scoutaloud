@@ -5,6 +5,7 @@ description = "Fact-based World War II story set on Christmas Eve, 1944, finds a
 
 [taxonomies]
 xmas_genres = ["Drama", "War", "Hallmark"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/silent-night/"

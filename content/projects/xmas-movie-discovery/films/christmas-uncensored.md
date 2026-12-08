@@ -5,6 +5,7 @@ description = "Nowadays Lithuania, the country with strong traditions of Catholi
 
 [taxonomies]
 xmas_genres = ["Drama", "Global"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-uncensored/"

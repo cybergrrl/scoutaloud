@@ -5,6 +5,7 @@ description = "To celebrate their engagement, Thea takes Jashan home — but his
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "Drama", "Global"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-as-usual/"

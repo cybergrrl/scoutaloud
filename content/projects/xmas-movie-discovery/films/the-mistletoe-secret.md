@@ -5,6 +5,7 @@ description = "Aria Eubank convinces a famous travel writer to do a feature stor
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-mistletoe-secret/"

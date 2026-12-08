@@ -5,6 +5,7 @@ description = "A journalist finds himself on the trail of a murderer who's been 
 
 [taxonomies]
 xmas_genres = ["Mystery", "Thriller", "Horror"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-fifth-cord/"

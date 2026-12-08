@@ -5,6 +5,7 @@ description = "In 1927 Hollywood, a silent film star falls for a chorus girl jus
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance", "Musical"]
+xmas_decades = ["1950s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/singin-in-the-rain/"

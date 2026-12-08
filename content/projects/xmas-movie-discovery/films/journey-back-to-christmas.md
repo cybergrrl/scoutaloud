@@ -5,6 +5,7 @@ description = "WWII has ended and Hanna is still grieving over her husband's dis
 
 [taxonomies]
 xmas_genres = ["Drama", "Family", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/journey-back-to-christmas/"

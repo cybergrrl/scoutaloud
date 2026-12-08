@@ -5,6 +5,7 @@ description = "Yosemite Sam is miserly Ebenezer Scrooge in this spoof of Charles
 
 [taxonomies]
 xmas_genres = ["Animation", "Comedy", "TV Movie", "A Christmas Carol"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/bugs-bunnys-christmas-carol/"

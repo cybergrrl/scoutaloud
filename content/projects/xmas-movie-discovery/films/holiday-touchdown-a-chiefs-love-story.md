@@ -5,6 +5,7 @@ description = "Alana Higman, a die-hard Kansas City Chiefs fan, and her family a
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/holiday-touchdown-a-chiefs-love-story/"

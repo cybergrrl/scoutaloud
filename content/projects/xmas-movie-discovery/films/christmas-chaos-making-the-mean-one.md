@@ -5,6 +5,7 @@ description = "The Mean One (2022) -- a twisted horror parody of the Grinch -- s
 
 [taxonomies]
 xmas_genres = ["Documentary"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-chaos-making-the-mean-one/"

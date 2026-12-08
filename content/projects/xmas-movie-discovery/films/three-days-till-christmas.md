@@ -5,6 +5,7 @@ description = "Historical Docudrama, which describes accurately - based on evide
 
 [taxonomies]
 xmas_genres = ["Documentary", "Drama", "History", "Global"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/three-days-till-christmas/"

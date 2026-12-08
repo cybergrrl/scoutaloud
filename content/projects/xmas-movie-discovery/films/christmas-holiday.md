@@ -5,6 +5,7 @@ description = "A young femme fatale realizes that the man she married is an inco
 
 [taxonomies]
 xmas_genres = ["Crime", "Drama"]
+xmas_decades = ["1940s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-holiday/"

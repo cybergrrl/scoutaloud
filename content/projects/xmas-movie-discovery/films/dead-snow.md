@@ -5,6 +5,7 @@ description = "Eight medical students on a ski trip to Norway discover that Hitl
 
 [taxonomies]
 xmas_genres = ["Horror", "Comedy"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/dead-snow/"

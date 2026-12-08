@@ -5,6 +5,7 @@ description = "Luke is expecting twins, Taylor is debating a life-changing job, 
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "Family", "TV Movie", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/three-wisest-men/"

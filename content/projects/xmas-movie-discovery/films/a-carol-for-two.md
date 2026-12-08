@@ -5,6 +5,7 @@ description = "Violette dreams of Broadway, but lands a singing waitress gig at 
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance", "Music", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-carol-for-two/"

@@ -5,6 +5,7 @@ description = "After a magical Christmas ornament brings her a string of misfort
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Comedy", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-snowflake-effect/"

@@ -5,6 +5,7 @@ description = "Felicity's ornament scavenger hunt could save her family's toy st
 
 [taxonomies]
 xmas_genres = ["Comedy", "Drama", "Romance"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-in-chicago/"

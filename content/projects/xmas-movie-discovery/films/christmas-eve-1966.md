@@ -5,6 +5,7 @@ description = "A man's surreal search for a woman named Eva on Christmas Eve."
 
 [taxonomies]
 xmas_genres = ["Drama", "Global"]
+xmas_decades = ["1960s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-eve-1966/"

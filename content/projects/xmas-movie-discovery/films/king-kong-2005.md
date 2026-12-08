@@ -5,6 +5,7 @@ description = "In 1933 New York, an overly ambitious movie producer coerces his 
 
 [taxonomies]
 xmas_genres = ["Adventure", "Drama", "Action"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/king-kong-2005/"

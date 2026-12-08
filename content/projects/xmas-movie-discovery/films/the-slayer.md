@@ -5,6 +5,7 @@ description = "Siblings, Eric & his surreal artist sister Kay, her doctor husban
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-slayer/"

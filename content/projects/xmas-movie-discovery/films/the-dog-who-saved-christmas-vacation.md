@@ -5,6 +5,7 @@ description = "The Bannister family including former K-9 police hero Zeus (voice
 
 [taxonomies]
 xmas_genres = ["Comedy", "Family"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-dog-who-saved-christmas-vacation/"

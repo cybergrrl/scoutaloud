@@ -5,6 +5,7 @@ description = "This is the story of one day in the life of a Georgian family. A 
 
 [taxonomies]
 xmas_genres = ["Documentary"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-2014/"

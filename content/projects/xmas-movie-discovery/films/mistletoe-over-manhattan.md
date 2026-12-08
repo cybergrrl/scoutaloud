@@ -5,6 +5,7 @@ description = "Rebecca, Mrs. Claus (Tedde Moore) is worried that her exhausted, 
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Family", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/mistletoe-over-manhattan/"

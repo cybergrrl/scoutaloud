@@ -5,6 +5,7 @@ description = "Social media influencer Christina Chance promotes the perfect fam
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Fantasy", "Comedy", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-chance-for-christmas/"

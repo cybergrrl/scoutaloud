@@ -5,6 +5,7 @@ description = "Just before Christmas, department store clerk Steve Mason meets b
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance", "Drama", "Oldies"]
+xmas_decades = ["1940s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/holiday-affair/"

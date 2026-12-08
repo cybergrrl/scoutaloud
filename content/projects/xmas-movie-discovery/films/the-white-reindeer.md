@@ -5,6 +5,7 @@ description = "A newly-married woman becomes frustrated as her husband, a reinde
 
 [taxonomies]
 xmas_genres = ["Fantasy", "Horror"]
+xmas_decades = ["1950s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-white-reindeer/"

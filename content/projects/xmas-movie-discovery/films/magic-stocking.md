@@ -5,6 +5,7 @@ description = "A young widow finds a tattered old Christmas stocking at a Holida
 
 [taxonomies]
 xmas_genres = ["Family", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/magic-stocking/"

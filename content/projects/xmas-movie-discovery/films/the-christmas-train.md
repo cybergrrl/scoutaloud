@@ -5,6 +5,7 @@ description = "Forced to take the intercontinental trip to Los Angeles by train,
 
 [taxonomies]
 xmas_genres = ["Family", "TV Movie", "Drama", "Romance", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-train/"

@@ -5,6 +5,7 @@ description = "A young and unskilled fairy godmother that ventures out on her ow
 
 [taxonomies]
 xmas_genres = ["Family", "Fantasy", "Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/godmothered/"

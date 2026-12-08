@@ -5,6 +5,7 @@ description = "It's Christmastime in the Hundred Acre Wood and all of the gang i
 
 [taxonomies]
 xmas_genres = ["Animation", "Family"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/winnie-the-pooh-a-very-merry-pooh-year/"

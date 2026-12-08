@@ -5,6 +5,7 @@ description = "This holiday tale has all the elements of a classic heartwarmer--
 
 [taxonomies]
 xmas_genres = ["Drama", "Family"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-12-dogs-of-christmas/"

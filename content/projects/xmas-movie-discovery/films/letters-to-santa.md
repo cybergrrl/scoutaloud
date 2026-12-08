@@ -5,6 +5,7 @@ description = "A romantic comedy set on Christmas Eve in Warsaw and centered aro
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance", "Global"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/letters-to-santa/"

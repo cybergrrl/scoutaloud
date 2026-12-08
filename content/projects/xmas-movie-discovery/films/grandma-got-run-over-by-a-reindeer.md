@@ -5,6 +5,7 @@ description = "When his beloved Grandma appears to be missing on Christmas Eve, 
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "Comedy", "Fantasy", "TV Movie"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/grandma-got-run-over-by-a-reindeer/"

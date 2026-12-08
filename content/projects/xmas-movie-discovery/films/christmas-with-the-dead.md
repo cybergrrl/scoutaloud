@@ -5,6 +5,7 @@ description = "In his quest to fulfill a promise made to his wife, Calvin sets o
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-with-the-dead/"

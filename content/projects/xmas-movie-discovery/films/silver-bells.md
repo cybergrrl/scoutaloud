@@ -5,6 +5,7 @@ description = "Manhattanite Catherine O'Mara (Heche) bonds with a young man who 
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Drama", "Family", "Hallmark"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/silver-bells/"

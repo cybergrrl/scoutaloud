@@ -5,6 +5,7 @@ description = "In Depression-era New England, a miserly businessman named Benedi
 
 [taxonomies]
 xmas_genres = ["Drama", "Family", "TV Movie", "Fantasy", "A Christmas Carol"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/an-american-christmas-carol/"

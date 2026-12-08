@@ -5,6 +5,7 @@ description = "A small-time hood shoots his way to the top, but how long can he 
 
 [taxonomies]
 xmas_genres = ["Drama", "Crime", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/little-caesar/"

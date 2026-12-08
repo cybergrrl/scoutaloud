@@ -5,6 +5,7 @@ description = "Paul Hanganu loves two women. Adriana his wife and the mother of 
 
 [taxonomies]
 xmas_genres = ["Drama", "Romance", "Global"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/tuesday-after-christmas/"

@@ -5,6 +5,7 @@ description = "Based on Charles Dickens’s own performance adaptation, Simon Ca
 
 [taxonomies]
 xmas_genres = ["Drama", "A Christmas Carol"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-christmas-carol-2018/"

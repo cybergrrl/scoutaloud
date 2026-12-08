@@ -5,6 +5,7 @@ description = "A modern day, queer variation on Charles Dickens' classic story o
 
 [taxonomies]
 xmas_genres = ["Family", "Drama", "Romance", "Queer"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/scrooge-marley/"

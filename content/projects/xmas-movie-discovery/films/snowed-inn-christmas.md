@@ -5,6 +5,7 @@ description = "Jenna Hudson and Kevin Jenner are polar opposites working for the
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance", "TV Movie"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/snowed-inn-christmas/"

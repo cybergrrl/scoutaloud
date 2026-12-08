@@ -5,6 +5,7 @@ description = "Following sudden cardiac arrest, Julia Winters is forced back to 
 
 [taxonomies]
 xmas_genres = ["Drama", "Comedy", "Romance"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-heartbeat/"

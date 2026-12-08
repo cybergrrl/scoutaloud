@@ -5,6 +5,7 @@ description = "A rich and nasty woman returns to her hometown to evict everyone 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Music", "Family", "TV Movie", "Musical"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/dolly-partons-christmas-on-the-square/"

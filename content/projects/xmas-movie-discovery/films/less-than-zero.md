@@ -5,6 +5,7 @@ description = "A college freshman returns to Los Angeles for Christmas at his ex
 
 [taxonomies]
 xmas_genres = ["Drama", "Crime"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/less-than-zero/"

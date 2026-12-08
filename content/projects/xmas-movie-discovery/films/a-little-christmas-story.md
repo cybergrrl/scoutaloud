@@ -5,6 +5,7 @@ description = "A little girl gets separated from her teddy bear and is inconsola
 
 [taxonomies]
 xmas_genres = ["Family", "Drama", "Global"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-little-christmas-story/"

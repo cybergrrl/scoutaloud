@@ -5,6 +5,7 @@ description = "Carly heads to a small town to lead a church choir at Christmasti
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Drama", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/time-for-her-to-come-home-for-christmas/"

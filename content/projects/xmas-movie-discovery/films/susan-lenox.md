@@ -5,6 +5,7 @@ description = "A young woman runs away from an abusive home and pre-arranged mar
 
 [taxonomies]
 xmas_genres = ["Drama", "Romance", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/susan-lenox/"

@@ -5,6 +5,7 @@ description = "Superenalotto winner Pasquale Esposito with his family, two penni
 
 [taxonomies]
 xmas_genres = ["Comedy", "Global"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-vacation-2000/"

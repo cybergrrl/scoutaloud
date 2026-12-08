@@ -5,6 +5,7 @@ description = "Despite busy schedules causing distance, Olivia and Prince Alexan
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-christmas-castle-proposal-a-royal-in-paradise/"

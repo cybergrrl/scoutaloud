@@ -5,6 +5,7 @@ description = "Jack Caine is a Houston vice cop who's forgotten the rule book. H
 
 [taxonomies]
 xmas_genres = ["Action", "Science Fiction", "Thriller"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/dark-angel/"

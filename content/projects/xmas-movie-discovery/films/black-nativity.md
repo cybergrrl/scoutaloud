@@ -5,6 +5,7 @@ description = "A street-wise teen from Baltimore who has been raised by a single
 
 [taxonomies]
 xmas_genres = ["Music", "Drama", "Musical"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/black-nativity/"

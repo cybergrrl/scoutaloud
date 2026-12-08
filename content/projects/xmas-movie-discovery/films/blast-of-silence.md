@@ -5,6 +5,7 @@ description = "A hired killer from Cleveland has a job to do on a second-string 
 
 [taxonomies]
 xmas_genres = ["Crime", "Drama", "Thriller"]
+xmas_decades = ["1960s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/blast-of-silence/"

@@ -5,6 +5,7 @@ description = "Three bank robbers on the run happen across a woman about to give
 
 [taxonomies]
 xmas_genres = ["Western", "Oldies"]
+xmas_decades = ["Before 1930"]
 
 [extra]
 film_url = "https://letterboxd.com/film/hells-heroes/"

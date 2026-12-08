@@ -5,6 +5,7 @@ description = "Brie Traverston is up for partner at her firm if she can successf
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/merry-matrimony/"

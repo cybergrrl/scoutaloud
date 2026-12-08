@@ -5,6 +5,7 @@ description = "Not meant for the public eye, this film reveals the dark reality 
 
 [taxonomies]
 xmas_genres = ["Action", "Comedy"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-official-rare-exports-inc-safety-instructions-2005/"

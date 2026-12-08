@@ -5,6 +5,7 @@ description = "A prominent New York doctor, unable to have a child, discovers he
 
 [taxonomies]
 xmas_genres = ["Drama", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/dr-monica/"

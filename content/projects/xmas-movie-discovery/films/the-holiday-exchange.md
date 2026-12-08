@@ -5,6 +5,7 @@ description = "Wilde has just sold his company, but facing the holidays as a sin
 
 [taxonomies]
 xmas_genres = ["Romance", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-holiday-exchange/"

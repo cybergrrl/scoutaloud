@@ -5,6 +5,7 @@ description = "On his way to be executed, the vehicle containing notorious seria
 
 [taxonomies]
 xmas_genres = ["Fantasy", "Horror", "Comedy"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/jack-frost-1997/"

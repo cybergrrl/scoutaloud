@@ -5,6 +5,7 @@ description = "According to legend, on Christmas Eve Santa Claus travels with a 
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/night-of-the-krampus/"

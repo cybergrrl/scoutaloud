@@ -5,6 +5,7 @@ description = "When a determined toy company executive, Christy, must learn abou
 
 [taxonomies]
 xmas_genres = ["Romance", "Drama", "Comedy", "TV Movie", "Hanukkah"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/mistletoe-menorahs/"

@@ -5,6 +5,7 @@ description = "Heidi, who initially left her small town of Pleasant Valley with 
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-wonderland/"

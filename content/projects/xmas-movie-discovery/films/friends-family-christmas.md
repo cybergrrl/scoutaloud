@@ -5,6 +5,7 @@ description = "Daniella has recently moved to New York to pursue an art career a
 
 [taxonomies]
 xmas_genres = ["Family", "Romance", "Hallmark", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/friends-family-christmas/"

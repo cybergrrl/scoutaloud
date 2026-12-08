@@ -5,6 +5,7 @@ description = "A man finds himself mistakenly taken hostage by a troll-size debt
 
 [taxonomies]
 xmas_genres = ["Drama", "Comedy", "Horror"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/gryla/"

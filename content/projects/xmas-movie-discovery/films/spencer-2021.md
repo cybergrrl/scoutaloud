@@ -5,6 +5,7 @@ description = "During her Christmas holidays with the royal family at the Sandri
 
 [taxonomies]
 xmas_genres = ["Drama"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/spencer-2021/"

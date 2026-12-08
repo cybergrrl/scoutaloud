@@ -5,6 +5,7 @@ description = "Amy, Kiki and Carla – three under-appreciated and over-burdened
 
 [taxonomies]
 xmas_genres = ["Comedy"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-bad-moms-christmas/"

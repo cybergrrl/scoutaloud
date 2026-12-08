@@ -5,6 +5,7 @@ description = "An heiress is kidnapped during the chaos of a riot on Christmas E
 
 [taxonomies]
 xmas_genres = ["Action"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/riot/"

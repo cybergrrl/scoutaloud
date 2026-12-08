@@ -5,6 +5,7 @@ description = "Ollie Dee and Stannie Dum try to borrow money from their employer
 
 [taxonomies]
 xmas_genres = ["Fantasy", "Comedy", "Family", "Musical"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/babes-in-toyland-1934/"

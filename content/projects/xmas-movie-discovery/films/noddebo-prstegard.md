@@ -5,6 +5,7 @@ description = "Adaptation of the classic Danish Christmas story about Nikolaj, a
 
 [taxonomies]
 xmas_genres = ["Family", "Comedy", "Drama", "Global"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/noddebo-prstegard/"

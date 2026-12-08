@@ -5,6 +5,7 @@ description = "The Herdmans – Gladys, Claude, Imogene, Leroy, Ollie and Ralph 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Drama", "Family", "TV Movie"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-best-christmas-pageant-ever/"

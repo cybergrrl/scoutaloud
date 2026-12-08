@@ -5,6 +5,7 @@ description = "After another deadly shark attack, Ellen Brody decides she has ha
 
 [taxonomies]
 xmas_genres = ["Adventure", "Thriller", "Horror"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/jaws-the-revenge/"

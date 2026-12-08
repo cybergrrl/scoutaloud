@@ -5,6 +5,7 @@ description = "Six-year-old Susan Walker has doubts about childhood's most endur
 
 [taxonomies]
 xmas_genres = ["Fantasy", "Drama", "Family"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/miracle-on-34th-street-1994/"

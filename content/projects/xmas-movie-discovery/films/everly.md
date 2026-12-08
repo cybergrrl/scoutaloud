@@ -5,6 +5,7 @@ description = "After she betrays a powerful mob boss, a woman matches wits and w
 
 [taxonomies]
 xmas_genres = ["Thriller", "Action"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/everly/"

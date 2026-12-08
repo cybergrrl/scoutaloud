@@ -5,6 +5,7 @@ description = "When her nephew is assigned a Christmas scrapbook project for his
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Comedy", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/merry-memories/"

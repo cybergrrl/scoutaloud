@@ -5,6 +5,7 @@ description = "During the Seaside Noel celebrations, Christin learns of a develo
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance", "Drama", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/nantucket-noel/"

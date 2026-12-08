@@ -5,6 +5,7 @@ description = "Elsa, Anna, Kristoff and Olaf head far into the forest to learn t
 
 [taxonomies]
 xmas_genres = ["Family", "Animation", "Adventure", "Comedy", "Fantasy"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/frozen-2/"

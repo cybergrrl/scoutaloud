@@ -5,6 +5,7 @@ description = "Traumatized by her past, Christmas is not at the top of Sarah's l
 
 [taxonomies]
 xmas_genres = ["Drama", "Romance"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-dance/"

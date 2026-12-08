@@ -5,6 +5,7 @@ description = "In the year 3010, Cookie reads us two short stories about hell an
 
 [taxonomies]
 xmas_genres = []
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-with-cookie-the-watching/"

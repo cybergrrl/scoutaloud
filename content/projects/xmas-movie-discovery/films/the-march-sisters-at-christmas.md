@@ -5,6 +5,7 @@ description = "To keep the family home from being sold, four very modern March s
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-march-sisters-at-christmas/"

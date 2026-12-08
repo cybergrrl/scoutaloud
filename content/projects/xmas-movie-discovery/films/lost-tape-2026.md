@@ -5,6 +5,7 @@ description = "A videotape capturing the final moments of an amateur urban explo
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/lost-tape-2026/"

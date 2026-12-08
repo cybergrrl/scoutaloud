@@ -5,6 +5,7 @@ description = "In 1941, Hong Kong was the Casablanca of the East, a city full of
 
 [taxonomies]
 xmas_genres = ["Drama", "History", "War", "Global"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-at-the-royal-hotel/"

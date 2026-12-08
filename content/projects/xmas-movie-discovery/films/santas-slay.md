@@ -5,6 +5,7 @@ description = "Santa Claus is actually a demon who lost a bet with an angel, so 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Fantasy", "Horror"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/santas-slay/"

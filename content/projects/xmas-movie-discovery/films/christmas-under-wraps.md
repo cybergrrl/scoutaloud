@@ -5,6 +5,7 @@ description = "When a driven doctor doesn't get the prestigious position she pla
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-under-wraps/"

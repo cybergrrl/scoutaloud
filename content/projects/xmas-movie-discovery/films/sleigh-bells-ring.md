@@ -5,6 +5,7 @@ description = "Recently divorced, Laurel struggles to get into the holiday spiri
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Family", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/sleigh-bells-ring/"

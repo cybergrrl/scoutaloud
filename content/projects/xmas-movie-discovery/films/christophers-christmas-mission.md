@@ -5,6 +5,7 @@ description = "\"Christopher's Christmas Mission\"-  A tale about a boy who stea
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "TV Movie", "Global"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christophers-christmas-mission/"

@@ -5,6 +5,7 @@ description = "Leone is a rich and powerful man whose loneliness drives him to h
 
 [taxonomies]
 xmas_genres = ["Comedy", "Global"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-perfect-family-2012/"

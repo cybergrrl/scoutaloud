@@ -5,6 +5,7 @@ description = "Santa Claus, Mickey Mouse and all his Disney pals star in an orig
 
 [taxonomies]
 xmas_genres = ["Animation", "Comedy", "Family", "Fantasy"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/mickeys-twice-upon-a-christmas/"

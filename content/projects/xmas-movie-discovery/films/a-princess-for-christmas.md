@@ -5,6 +5,7 @@ description = "After her sister and brother-in-law's tragic deaths, an American 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Family", "TV Movie", "Romance", "Drama", "Hallmark", "Royal Christmas"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-princess-for-christmas/"

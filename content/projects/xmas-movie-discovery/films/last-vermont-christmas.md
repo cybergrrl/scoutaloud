@@ -5,6 +5,7 @@ description = "When widowed mom Megan returns home for Christmas, she and her tw
 
 [taxonomies]
 xmas_genres = ["Drama", "TV Movie", "Romance", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/last-vermont-christmas/"

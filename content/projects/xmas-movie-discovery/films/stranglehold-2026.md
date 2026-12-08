@@ -5,6 +5,7 @@ description = "Fed up with their lives, barely eking by in small-town Arkansas, 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Crime", "Action"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/stranglehold-2026/"

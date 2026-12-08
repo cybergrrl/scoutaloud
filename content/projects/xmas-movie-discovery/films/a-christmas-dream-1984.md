@@ -5,6 +5,7 @@ description = "In this NBC Christmas Special from 1984, Mr. T plays a street San
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Family"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-christmas-dream-1984/"

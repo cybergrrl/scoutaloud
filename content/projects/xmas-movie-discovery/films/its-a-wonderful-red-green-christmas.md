@@ -5,6 +5,7 @@ description = "It's that time of year again: Christmas, when you spend money you
 
 [taxonomies]
 xmas_genres = ["Comedy"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/its-a-wonderful-red-green-christmas/"

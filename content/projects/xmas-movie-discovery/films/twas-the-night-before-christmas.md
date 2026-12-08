@@ -5,6 +5,7 @@ description = "When a town learns that Santa Claus has struck it off his deliver
 
 [taxonomies]
 xmas_genres = ["Animation", "Family"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/twas-the-night-before-christmas/"

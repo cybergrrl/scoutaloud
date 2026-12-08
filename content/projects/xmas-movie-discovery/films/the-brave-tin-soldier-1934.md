@@ -5,6 +5,7 @@ description = "A musical rendition of the Hans Christian Anderson Fairy Tale whe
 
 [taxonomies]
 xmas_genres = ["Animation", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-brave-tin-soldier-1934/"

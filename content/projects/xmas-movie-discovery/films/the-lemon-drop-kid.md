@@ -5,6 +5,7 @@ description = "When the Lemon Drop Kid accidentally cheats gangster Moose Moran 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Crime"]
+xmas_decades = ["1950s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-lemon-drop-kid/"

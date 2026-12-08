@@ -5,6 +5,7 @@ description = "The untold true story set in the winter of 1925 that takes you ac
 
 [taxonomies]
 xmas_genres = ["Adventure", "History", "Drama"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/togo/"

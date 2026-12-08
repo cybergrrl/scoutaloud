@@ -5,6 +5,7 @@ description = ""
 
 [taxonomies]
 xmas_genres = ["Fantasy", "Mystery", "Global"]
+xmas_decades = ["1950s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/its-never-too-late-1953/"

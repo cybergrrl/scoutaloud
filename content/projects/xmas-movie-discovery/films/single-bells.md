@@ -5,6 +5,7 @@ description = "Kati, successful advertising manager, dreams of a family with Jon
 
 [taxonomies]
 xmas_genres = ["Comedy", "TV Movie", "Global"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/single-bells/"

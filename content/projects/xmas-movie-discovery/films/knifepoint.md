@@ -5,6 +5,7 @@ description = "On Christmas Eve, two sisters sharing a Venice apartment discover
 
 [taxonomies]
 xmas_genres = ["Thriller", "Crime", "Horror"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/knifepoint/"

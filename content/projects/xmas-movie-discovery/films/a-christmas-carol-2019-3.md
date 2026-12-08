@@ -5,6 +5,7 @@ description = "It was the night before Christmas. As the towns folk merried them
 
 [taxonomies]
 xmas_genres = ["Drama", "A Christmas Carol"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-christmas-carol-2019-3/"

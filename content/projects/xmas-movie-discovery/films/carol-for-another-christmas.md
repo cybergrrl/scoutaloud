@@ -5,6 +5,7 @@ description = "Wealthy industrialist and fierce isolationist Daniel Grudge, long
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Drama", "Fantasy", "A Christmas Carol"]
+xmas_decades = ["1960s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/carol-for-another-christmas/"

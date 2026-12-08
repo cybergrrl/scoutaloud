@@ -5,6 +5,7 @@ description = "Aliens invade Earth over the Christmas holidays, and it's up to S
 
 [taxonomies]
 xmas_genres = ["Comedy", "Horror", "Science Fiction"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/feeders-2-slay-bells/"

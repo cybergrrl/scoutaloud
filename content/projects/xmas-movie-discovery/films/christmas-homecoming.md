@@ -5,6 +5,7 @@ description = "A military widow, whose faith in Christmas has lapsed, rents an a
 
 [taxonomies]
 xmas_genres = ["Drama", "TV Movie", "Romance", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-homecoming/"

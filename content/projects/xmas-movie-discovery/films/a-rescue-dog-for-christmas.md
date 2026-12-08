@@ -5,6 +5,7 @@ description = "Set in the charming town of Cedar Ridge, A Christmas Rescue follo
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-rescue-dog-for-christmas/"

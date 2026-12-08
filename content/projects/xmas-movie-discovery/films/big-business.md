@@ -5,6 +5,7 @@ description = "Stan and Ollie play door-to-door Christmas tree salesmen in Calif
 
 [taxonomies]
 xmas_genres = ["Comedy", "Oldies"]
+xmas_decades = ["Before 1930"]
 
 [extra]
 film_url = "https://letterboxd.com/film/big-business/"

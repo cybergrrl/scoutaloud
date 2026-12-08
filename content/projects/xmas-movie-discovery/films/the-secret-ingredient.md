@@ -5,6 +5,7 @@ description = "Small-town baker, Kelly, gets a big surprise when she is invited 
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-secret-ingredient/"

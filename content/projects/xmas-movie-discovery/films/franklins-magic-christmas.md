@@ -5,6 +5,7 @@ description = "Franklin and his family are off on a Christmas visit with Grandma
 
 [taxonomies]
 xmas_genres = ["Family", "Animation"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/franklins-magic-christmas/"

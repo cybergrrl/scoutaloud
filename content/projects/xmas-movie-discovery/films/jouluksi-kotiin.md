@@ -5,6 +5,7 @@ description = "Construction worker Urho Suomalainen, his factory-worker wife Sir
 
 [taxonomies]
 xmas_genres = ["Drama", "Global"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/jouluksi-kotiin/"

@@ -5,6 +5,7 @@ description = "An arborist helps a fourth generation Christmas tree farmer whose
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance", "Drama", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/you-me-and-the-christmas-trees/"

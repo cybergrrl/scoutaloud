@@ -5,6 +5,7 @@ description = "When Lauren gets stuck working her IT job on Christmas Eve, a sim
 
 [taxonomies]
 xmas_genres = ["Romance", "Queer"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/holiday-help-desk/"

@@ -5,6 +5,7 @@ description = "Katie, a former professional ice skater, is hired by the king of 
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark", "Royal Christmas"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-at-the-palace/"

@@ -5,6 +5,7 @@ description = "Los Angeles, 1949. Ruthless, Brooklyn-born mob king Mickey Cohen 
 
 [taxonomies]
 xmas_genres = ["Crime", "Drama", "Action", "Thriller"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/gangster-squad/"

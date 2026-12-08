@@ -5,6 +5,7 @@ description = "A Christmas tale and musical that proposes to open the doors to t
 
 [taxonomies]
 xmas_genres = ["Comedy", "Music"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/una-navidad-con-samantha-hudson/"

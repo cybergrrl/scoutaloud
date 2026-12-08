@@ -5,6 +5,7 @@ description = "Kevin McCallister's parents have split up. Now living with his mo
 
 [taxonomies]
 xmas_genres = ["Comedy", "Family", "TV Movie"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/home-alone-4/"

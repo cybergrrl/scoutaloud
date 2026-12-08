@@ -5,6 +5,7 @@ description = "Last minute Christmas shopping CUTS it close in this 1992 Houston
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/days-before-christmas/"

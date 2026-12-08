@@ -5,6 +5,7 @@ description = "Holly, a passionate glassblower, has big dreams of showcasing her
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Comedy", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/melt-my-heart-this-christmas/"

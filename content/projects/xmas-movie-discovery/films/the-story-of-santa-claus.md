@@ -5,6 +5,7 @@ description = "An animated musical that explains how a toymaker named Nicholas C
 
 [taxonomies]
 xmas_genres = ["Adventure", "Animation", "Comedy", "Family", "Fantasy"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-story-of-santa-claus/"

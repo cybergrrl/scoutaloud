@@ -5,6 +5,7 @@ description = "A Disgruntled elf named \" Stuffy\" will get fired, and a new zom
 
 [taxonomies]
 xmas_genres = ["Horror", "Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-zombies/"

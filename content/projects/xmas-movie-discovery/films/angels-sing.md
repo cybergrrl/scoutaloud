@@ -5,6 +5,7 @@ description = "As a child, Michael Walker wished every day could be Christmas. T
 
 [taxonomies]
 xmas_genres = ["Comedy", "Family", "Drama", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/angels-sing/"

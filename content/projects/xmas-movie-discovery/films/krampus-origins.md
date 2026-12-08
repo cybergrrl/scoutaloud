@@ -5,6 +5,7 @@ description = "The first World War rages on when a group of American soldiers fi
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/krampus-origins/"

@@ -5,6 +5,7 @@ description = "A handsome prince hopes to convince an American fashion company t
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Drama", "Romance", "Royal Christmas"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-christmas-in-royal-fashion/"

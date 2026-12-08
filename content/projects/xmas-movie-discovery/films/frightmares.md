@@ -5,6 +5,7 @@ description = "A trilogy of horror stories from the director of Evil Night, Deat
 
 [taxonomies]
 xmas_genres = []
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/frightmares/"

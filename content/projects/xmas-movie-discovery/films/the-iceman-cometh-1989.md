@@ -5,6 +5,7 @@ description = "When 16th-century Ming guard Fong Sau-Ching sets out to capture v
 
 [taxonomies]
 xmas_genres = ["Action", "Comedy", "Science Fiction"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-iceman-cometh-1989/"

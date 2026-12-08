@@ -5,6 +5,7 @@ description = "When a dedicated young designer at a crossroads reluctantly follo
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance", "TV Movie"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/an-ozark-mountain-christmas/"

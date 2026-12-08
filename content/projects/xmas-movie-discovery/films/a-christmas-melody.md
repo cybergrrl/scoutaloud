@@ -5,6 +5,7 @@ description = "Kristin has just had to close her small Manhattan clothing boutiq
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-christmas-melody/"

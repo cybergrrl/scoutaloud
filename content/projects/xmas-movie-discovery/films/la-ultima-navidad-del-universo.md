@@ -5,6 +5,7 @@ description = "December 25th of next year. Humanity has gone to hell and only a 
 
 [taxonomies]
 xmas_genres = ["Action", "Comedy"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/la-ultima-navidad-del-universo/"

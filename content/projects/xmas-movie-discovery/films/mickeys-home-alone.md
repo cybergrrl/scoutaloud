@@ -5,6 +5,7 @@ description = "Looking forward to spending Christmas at home, Mickey's plans tak
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "TV Movie", "Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/mickeys-home-alone/"

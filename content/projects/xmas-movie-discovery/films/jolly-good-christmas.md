@@ -5,6 +5,7 @@ description = "David is an American architect who relocates across the pond to t
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "Drama", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/jolly-good-christmas/"

@@ -5,6 +5,7 @@ description = "Pop superstar Adelaide Kay is so fed up with her controlling mana
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Drama", "Romance", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-song-for-christmas/"

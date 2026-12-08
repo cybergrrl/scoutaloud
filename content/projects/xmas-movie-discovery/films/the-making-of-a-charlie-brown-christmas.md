@@ -5,6 +5,7 @@ description = "Now, years later, fans can get a behind-the-scenes look at the ma
 
 [taxonomies]
 xmas_genres = ["Documentary", "TV Movie"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-making-of-a-charlie-brown-christmas/"

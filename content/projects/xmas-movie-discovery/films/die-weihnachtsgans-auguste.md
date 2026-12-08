@@ -5,6 +5,7 @@ description = "The opera singer Ludwig Löwenhaupt wants a proper festive roast 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Family", "Fantasy", "Global"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/die-weihnachtsgans-auguste/"

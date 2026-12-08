@@ -5,6 +5,7 @@ description = "When a spiteful coworker sabotages her deliveries, a courier and 
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "Global"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/delivery-by-christmas/"

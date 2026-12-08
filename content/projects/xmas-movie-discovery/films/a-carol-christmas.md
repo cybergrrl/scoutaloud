@@ -5,6 +5,7 @@ description = "Carol Cartman, a tempestuous talk show host, is a high-heeled, hi
 
 [taxonomies]
 xmas_genres = ["Family", "Fantasy", "Comedy", "TV Movie", "Hallmark"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-carol-christmas/"

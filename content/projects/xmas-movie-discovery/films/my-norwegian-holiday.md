@@ -5,6 +5,7 @@ description = "JJ, grieving the loss of her grandmother, jumps at the chance to 
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Drama", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/my-norwegian-holiday/"

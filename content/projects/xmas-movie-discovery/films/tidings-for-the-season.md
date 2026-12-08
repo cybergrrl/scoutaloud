@@ -5,6 +5,7 @@ description = "A local newscaster’s life changes when he meets a 10-year-old f
 
 [taxonomies]
 xmas_genres = ["Romance", "Drama", "TV Movie", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/tidings-for-the-season/"

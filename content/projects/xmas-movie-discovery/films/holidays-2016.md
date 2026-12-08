@@ -5,6 +5,7 @@ description = "An anthology feature film that puts a uniquely dark and original 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Horror", "Fantasy", "Mystery"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/holidays-2016/"

@@ -5,6 +5,7 @@ description = "In Paris, the prestigious plastic surgeon Frank Flamand (Helmut B
 
 [taxonomies]
 xmas_genres = ["Horror", "Global"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/faceless/"

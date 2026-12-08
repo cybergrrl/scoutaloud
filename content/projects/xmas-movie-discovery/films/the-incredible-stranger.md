@@ -5,6 +5,7 @@ description = "In December 1892, a silent mysterious and very private man, for w
 
 [taxonomies]
 xmas_genres = ["Mystery", "Drama"]
+xmas_decades = ["1940s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-incredible-stranger/"

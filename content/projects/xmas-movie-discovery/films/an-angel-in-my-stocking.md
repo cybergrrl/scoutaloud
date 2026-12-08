@@ -5,6 +5,7 @@ description = "Three years after a disastrous marriage, Amanda unexpectedly gets
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/an-angel-in-my-stocking/"

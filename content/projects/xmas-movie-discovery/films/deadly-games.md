@@ -5,6 +5,7 @@ description = "A masked maniac with a penchant for a monster-themed board game i
 
 [taxonomies]
 xmas_genres = ["Horror", "Mystery", "Crime"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/deadly-games/"

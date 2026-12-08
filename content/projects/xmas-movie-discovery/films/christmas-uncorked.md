@@ -5,6 +5,7 @@ description = "A sophisticated sommelier returns to her small hometown for Chris
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "TV Movie"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-uncorked/"

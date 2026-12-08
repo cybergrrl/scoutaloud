@@ -5,6 +5,7 @@ description = "Davey Stone, a 33-year old party animal, finds himself in trouble
 
 [taxonomies]
 xmas_genres = ["Animation", "Comedy", "Hanukkah"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/eight-crazy-nights/"

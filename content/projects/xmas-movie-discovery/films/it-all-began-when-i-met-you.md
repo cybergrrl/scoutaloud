@@ -5,6 +5,7 @@ description = "Six love stories following the love lives of ten different people
 
 [taxonomies]
 xmas_genres = ["Romance", "Global"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/it-all-began-when-i-met-you/"

@@ -5,6 +5,7 @@ description = "Nicole learns to deal with grief, with the help of her grandfathe
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Drama", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-promise/"

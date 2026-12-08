@@ -5,6 +5,7 @@ description = "An elite trio of expert hunters venture into the woods to track a
 
 [taxonomies]
 xmas_genres = ["Comedy", "Action"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/rare-exports-inc/"

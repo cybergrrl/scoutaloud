@@ -5,6 +5,7 @@ description = "Eloise is a precocious but lovable six-year-old girl who lives in
 
 [taxonomies]
 xmas_genres = ["Family", "Comedy", "Drama", "TV Movie"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/eloise-at-christmastime/"

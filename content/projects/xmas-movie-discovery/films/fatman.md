@@ -5,6 +5,7 @@ description = "A rowdy, unorthodox Santa Claus is fighting to save his declining
 
 [taxonomies]
 xmas_genres = ["Action", "Fantasy", "Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/fatman/"

@@ -5,6 +5,7 @@ description = "Baby Santa's Music Box, the stimulation is similar, yet the learn
 
 [taxonomies]
 xmas_genres = ["Family"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/baby-einstein-baby-santas-music-box/"

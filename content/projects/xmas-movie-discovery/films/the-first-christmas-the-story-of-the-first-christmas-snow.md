@@ -5,6 +5,7 @@ description = "A young shepherd, Lucas, is blinded by lightening, and some kindl
 
 [taxonomies]
 xmas_genres = ["Animation"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-first-christmas-the-story-of-the-first-christmas-snow/"

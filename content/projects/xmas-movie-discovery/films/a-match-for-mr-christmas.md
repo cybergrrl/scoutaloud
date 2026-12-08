@@ -5,6 +5,7 @@ description = "A no-nonsense PR executive Lori agrees to help a charmingly irres
 
 [taxonomies]
 xmas_genres = ["Romance", "Family", "TV Movie"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-match-for-mr-christmas/"

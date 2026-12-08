@@ -5,6 +5,7 @@ description = "In this adaptation of Charles Dickens' A Christmas Carol, Daffy D
 
 [taxonomies]
 xmas_genres = ["Animation", "Comedy", "Family", "A Christmas Carol"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/bah-humduck-a-looney-tunes-christmas/"

@@ -5,6 +5,7 @@ description = "Private Gumdrop of Santa's Special Ops has been sent on a mission
 
 [taxonomies]
 xmas_genres = ["Comedy", "Horror"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/shelved-2016/"

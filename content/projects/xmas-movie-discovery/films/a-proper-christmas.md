@@ -5,6 +5,7 @@ description = "When her beloved British grandmother Iris arrives just in time fo
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-proper-christmas/"

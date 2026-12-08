@@ -5,6 +5,7 @@ description = "Leah Meyer, a Jewish woman who has always dreamed of experiencing
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance", "Hallmark", "Hanukkah", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/leahs-perfect-gift/"

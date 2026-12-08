@@ -5,6 +5,7 @@ description = "Snoop Dogg hosts a festive hotel suite party with celebrity guest
 
 [taxonomies]
 xmas_genres = ["TV Movie"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-with-snoop/"

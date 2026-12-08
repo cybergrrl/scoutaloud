@@ -5,6 +5,7 @@ description = "Winnie's life is less than wonderful one year after saving her to
 
 [taxonomies]
 xmas_genres = ["Horror", "Comedy", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/its-a-wonderful-knife-2023/"

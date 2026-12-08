@@ -5,6 +5,7 @@ description = "Georgia is an ambitious young woman and the manager of the high-e
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "TV Movie"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/hotel-for-the-holidays/"

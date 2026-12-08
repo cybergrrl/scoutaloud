@@ -5,6 +5,7 @@ description = "A French-American millionaire, his girlfriend and his war buddy t
 
 [taxonomies]
 xmas_genres = ["Drama", "Global"]
+xmas_decades = ["1960s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-tree-1969/"

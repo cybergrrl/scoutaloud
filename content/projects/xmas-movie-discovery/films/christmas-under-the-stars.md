@@ -5,6 +5,7 @@ description = "When Nick is fired from his high-powered investment firm at Chris
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-under-the-stars/"

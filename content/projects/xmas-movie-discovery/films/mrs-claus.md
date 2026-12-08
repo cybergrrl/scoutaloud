@@ -5,6 +5,7 @@ description = "Students attending a Christmas party at a sorority house with a s
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/mrs-claus/"

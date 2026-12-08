@@ -5,6 +5,7 @@ description = "A son's letter to Santa for Christmas turns his father's evening 
 
 [taxonomies]
 xmas_genres = ["Drama", "History", "Global"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-gift-2018/"

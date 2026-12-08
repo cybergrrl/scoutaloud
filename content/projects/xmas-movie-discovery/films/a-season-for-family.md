@@ -5,6 +5,7 @@ description = "While Maddie’s adopted son wants to meet his brother Cody, who 
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Drama", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-season-for-family/"

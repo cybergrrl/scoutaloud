@@ -5,6 +5,7 @@ description = "​In Making Christmas Bright, Kay, is a devoted middle school te
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/making-christmas-bright/"

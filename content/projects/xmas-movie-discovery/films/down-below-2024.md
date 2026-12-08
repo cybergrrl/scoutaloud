@@ -5,6 +5,7 @@ description = "On the 20th anniversary of the gruesome Christmas Eve murders at 
 
 [taxonomies]
 xmas_genres = ["Horror", "Thriller"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/down-below-2024/"

@@ -5,6 +5,7 @@ description = "A down-and-out Santa is robbed of all the toys for all the poor k
 
 [taxonomies]
 xmas_genres = ["Action"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/black-santas-revenge/"

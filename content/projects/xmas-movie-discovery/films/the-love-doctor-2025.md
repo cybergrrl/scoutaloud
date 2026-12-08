@@ -5,6 +5,7 @@ description = "A relationship coach helping others find holiday love faces his o
 
 [taxonomies]
 xmas_genres = ["Family", "Romance"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-love-doctor-2025/"

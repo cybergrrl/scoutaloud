@@ -5,6 +5,7 @@ description = "Things get complicated for the expecting Prince Alexander and Dr.
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Royal Christmas"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-with-a-prince-the-royal-baby/"

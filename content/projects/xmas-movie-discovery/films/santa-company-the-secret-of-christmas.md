@@ -5,6 +5,7 @@ description = "A feature-length version of the short anime film Santa Company (2
 
 [taxonomies]
 xmas_genres = ["Animation", "Fantasy"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/santa-company-the-secret-of-christmas/"

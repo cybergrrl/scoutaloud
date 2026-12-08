@@ -5,6 +5,7 @@ description = "Neglected by her husband during the pre-Christmas rush, Mrs. Clau
 
 [taxonomies]
 xmas_genres = ["Family", "Fantasy", "Music", "Comedy", "TV Movie"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/mrs-santa-claus/"

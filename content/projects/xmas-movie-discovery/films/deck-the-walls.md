@@ -5,6 +5,7 @@ description = "Rose, a Chicago-based interior designer, returns to her Ohio home
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/deck-the-walls/"

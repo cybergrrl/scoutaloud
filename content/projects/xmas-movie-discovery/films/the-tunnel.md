@@ -5,6 +5,7 @@ description = "When a truck crashes inside a tunnel, people on their way home fo
 
 [taxonomies]
 xmas_genres = ["Thriller", "Drama", "Global"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-tunnel/"

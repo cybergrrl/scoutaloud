@@ -5,6 +5,7 @@ description = "Nicholas Nickleby, a young boy in search of a better life, strugg
 
 [taxonomies]
 xmas_genres = ["Adventure", "Drama"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/nicholas-nickleby/"

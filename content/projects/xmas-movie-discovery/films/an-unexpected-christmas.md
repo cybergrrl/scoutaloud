@@ -5,6 +5,7 @@ description = "Jamie hasn’t told his family that he and his now ex-girlfriend 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance", "Drama", "Hallmark", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/an-unexpected-christmas/"

@@ -5,6 +5,7 @@ description = "Eight months after the death of his wife, Frank Goode looks forwa
 
 [taxonomies]
 xmas_genres = ["Drama", "Queer"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/everybodys-fine-2009/"

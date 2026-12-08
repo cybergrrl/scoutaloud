@@ -5,6 +5,7 @@ description = "Recently separated, Kate hopes to celebrate one last perfect fami
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-merry-little-ex-mas/"

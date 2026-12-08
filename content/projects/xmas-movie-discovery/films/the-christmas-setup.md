@@ -5,6 +5,7 @@ description = "Follows the story of New York lawyer Hugo who heads to Milwaukee 
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Drama", "Romance", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-setup/"

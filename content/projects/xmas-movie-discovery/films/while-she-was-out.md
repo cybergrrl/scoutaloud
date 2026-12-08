@@ -5,6 +5,7 @@ description = "Della Myers, a suburban housewife, lives with her twin children a
 
 [taxonomies]
 xmas_genres = ["Drama", "Thriller", "Horror"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/while-she-was-out/"

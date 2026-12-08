@@ -5,6 +5,7 @@ description = "While on Christmas vacation, a young couple contemplates their fu
 
 [taxonomies]
 xmas_genres = ["Horror", "Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/it-cuts-deep/"

@@ -5,6 +5,7 @@ description = "San Antonio is a festival town and Christmas is a most festive ti
 
 [taxonomies]
 xmas_genres = []
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/travel-scope-a-san-antonio-christmas/"

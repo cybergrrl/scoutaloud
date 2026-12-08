@@ -5,6 +5,7 @@ description = "Max, an angel in exile, walks around the United States to help hu
 
 [taxonomies]
 xmas_genres = ["Drama", "Family", "Fantasy", "Hallmark"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/when-angels-come-to-town/"

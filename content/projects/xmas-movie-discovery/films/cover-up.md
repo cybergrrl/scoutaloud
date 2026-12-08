@@ -5,6 +5,7 @@ description = "Insurance investigator Sam Donovan is looking into the apparent s
 
 [taxonomies]
 xmas_genres = ["Mystery"]
+xmas_decades = ["1940s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/cover-up/"

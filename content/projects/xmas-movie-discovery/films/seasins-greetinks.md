@@ -5,6 +5,7 @@ description = "Popeye skates over to Olive's house to give her a Christmas prese
 
 [taxonomies]
 xmas_genres = ["Animation", "Comedy", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/seasins-greetinks/"

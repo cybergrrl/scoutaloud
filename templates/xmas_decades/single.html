@@ -1,0 +1,10 @@
+{% extends "xmas_genres/single.html" %}
+
+{% block title %}{{ term.name }} - Christmas Movie Discovery{% endblock title %}
+{% block subtitle %}There are {{ term.pages | length }} festive movies from {% if term.name == "Before 1930" %}before 1930{% else %}the {{ term.name }}{% endif %}.{% endblock subtitle %}
+
+{% block og_title %}Christmas Movies: {{ term.name }}{% endblock og_title %}
+{% block og_description %}Browse Christmas movies from {{ term.name }}. Find your next festive favourite from my movie collection.{% endblock og_description %}
+{% block twitter_title %}Christmas Movies: {{ term.name }}{% endblock twitter_title %}
+{% block twitter_description %}Browse Christmas movies from {{ term.name }}. Find your next festive favourite from my movie collection.{% endblock twitter_description %}
+{% block meta_description %}Browse Christmas movies from {{ term.name }}. Find your next festive favourite from my movie collection.{% endblock meta_description %}

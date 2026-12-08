@@ -5,6 +5,7 @@ description = "A small but brave donkey and his animal friends become the unsung
 
 [taxonomies]
 xmas_genres = ["Animation", "Comedy", "Adventure", "Family", "Fantasy"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-star-2017/"

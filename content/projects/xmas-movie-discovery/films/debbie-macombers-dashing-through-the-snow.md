@@ -5,6 +5,7 @@ description = "Stranded at an airport at Christmastime, Ashley Harrison accepts 
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Family", "Mystery", "Romance", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/debbie-macombers-dashing-through-the-snow/"

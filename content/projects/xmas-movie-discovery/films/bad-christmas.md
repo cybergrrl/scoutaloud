@@ -5,6 +5,7 @@ description = "A peaceful Christmas Eve is interrupted when a thief breaks into 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Crime", "Global"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/bad-christmas/"

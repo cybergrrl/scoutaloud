@@ -5,6 +5,7 @@ description = "Carrie Bishop, a successful event planner in New York City, is le
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Family", "Fantasy", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-magic/"

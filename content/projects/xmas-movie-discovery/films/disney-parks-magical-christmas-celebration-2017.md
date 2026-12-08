@@ -5,6 +5,7 @@ description = "The 2017 Disney Parks Christmas Parade Special with musical perfo
 
 [taxonomies]
 xmas_genres = []
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/disney-parks-magical-christmas-celebration-2017/"

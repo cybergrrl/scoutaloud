@@ -5,6 +5,7 @@ description = "Just when Jack begins to think he’s too old for Christmas, he e
 
 [taxonomies]
 xmas_genres = ["Fantasy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-invisible-horse/"

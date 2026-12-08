@@ -5,6 +5,7 @@ description = "In 1978, CBS aired the “Star Wars Holiday Special” the week b
 
 [taxonomies]
 xmas_genres = ["Documentary"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-disturbance-in-the-force-how-the-star-wars-holiday-special-happened/"

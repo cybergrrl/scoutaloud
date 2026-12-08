@@ -5,6 +5,7 @@ description = "A horror film that depicts St. Nicholas as a murderous bishop who
 
 [taxonomies]
 xmas_genres = ["Horror", "Comedy", "Global"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/saint/"

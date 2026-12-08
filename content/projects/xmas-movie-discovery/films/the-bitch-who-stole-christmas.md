@@ -5,6 +5,7 @@ description = "A workaholic big-city fashion journalist is sent to a Christmas-o
 
 [taxonomies]
 xmas_genres = ["Comedy", "TV Movie", "Drama", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-bitch-who-stole-christmas/"

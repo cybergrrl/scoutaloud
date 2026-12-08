@@ -5,6 +5,7 @@ description = "Reidar is a resident at Solihøgda psychiatric institution. He is
 
 [taxonomies]
 xmas_genres = ["Drama", "Comedy", "Global"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/falling-sky-2002/"

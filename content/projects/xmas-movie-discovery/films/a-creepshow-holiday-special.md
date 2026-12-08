@@ -5,6 +5,7 @@ description = "In the holiday themed, hour-long episode, “Shapeshifters Anonym
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-creepshow-holiday-special/"

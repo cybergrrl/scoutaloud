@@ -5,6 +5,7 @@ description = "Heartless Mrs. Mavilda runs an orphanage where kids live in miser
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "TV Movie"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-tree-1991/"

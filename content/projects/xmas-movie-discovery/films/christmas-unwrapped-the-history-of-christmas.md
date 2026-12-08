@@ -5,6 +5,7 @@ description = "Christmas abounds with traditions, from neighborhood carolers to 
 
 [taxonomies]
 xmas_genres = ["Documentary", "History"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-unwrapped-the-history-of-christmas/"

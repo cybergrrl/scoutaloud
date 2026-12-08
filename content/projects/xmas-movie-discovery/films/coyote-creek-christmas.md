@@ -5,6 +5,7 @@ description = "While throwing a \"Christmas Around the World\" party at her fami
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance", "Drama", "Hallmark", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/coyote-creek-christmas/"

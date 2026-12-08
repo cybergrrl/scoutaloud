@@ -5,6 +5,7 @@ description = "The third film adaptation of Selma Lagerlöf's novel of the same 
 
 [taxonomies]
 xmas_genres = ["Drama"]
+xmas_decades = ["1950s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-phantom-carriage-1958/"

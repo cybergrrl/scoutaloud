@@ -5,6 +5,7 @@ description = "A tough-on-crime street cop must protect the only surviving witne
 
 [taxonomies]
 xmas_genres = ["Action", "Crime", "Thriller"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/cobra-1986/"

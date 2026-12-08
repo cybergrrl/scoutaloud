@@ -5,6 +5,7 @@ description = "Considered to be lost."
 
 [taxonomies]
 xmas_genres = ["Drama"]
+xmas_decades = ["Before 1930"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-right-to-be-happy/"

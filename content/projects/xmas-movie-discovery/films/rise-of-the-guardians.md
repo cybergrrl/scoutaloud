@@ -5,6 +5,7 @@ description = "Generation after generation, immortal Guardians have protected th
 
 [taxonomies]
 xmas_genres = ["Action", "Adventure", "Animation", "Family", "Fantasy"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/rise-of-the-guardians/"

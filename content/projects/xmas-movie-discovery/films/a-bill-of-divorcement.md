@@ -5,6 +5,7 @@ description = "A World War I veteran returns home after fifteen years in an asyl
 
 [taxonomies]
 xmas_genres = ["Drama", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-bill-of-divorcement/"

@@ -5,6 +5,7 @@ description = "With the holidays approaching, a young party planner arranges a s
 
 [taxonomies]
 xmas_genres = ["Comedy", "TV Movie", "Drama", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/best-christmas-party-ever/"

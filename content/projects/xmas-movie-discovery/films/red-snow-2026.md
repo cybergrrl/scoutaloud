@@ -5,6 +5,7 @@ description = "In Finland, sixteen-year-old emo teen Johanna dreams of a glitter
 
 [taxonomies]
 xmas_genres = ["Horror", "Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/red-snow-2026/"

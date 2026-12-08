@@ -5,6 +5,7 @@ description = "The owner of a bank (Miss Bitterman) wants to own the Muppet Thea
 
 [taxonomies]
 xmas_genres = ["Comedy", "Family"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/its-a-very-merry-muppet-christmas-movie/"

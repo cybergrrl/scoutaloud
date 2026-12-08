@@ -5,6 +5,7 @@ description = "It's an unforgettable Christmas for the townsfolk of Wellington-o
 
 [taxonomies]
 xmas_genres = ["Animation", "Comedy", "Family", "Fantasy", "Adventure"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/that-christmas/"

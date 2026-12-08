@@ -5,6 +5,7 @@ description = "A brilliantly animated adaptation of the classic Christian story,
 
 [taxonomies]
 xmas_genres = ["Animation", "Fantasy", "Family", "Global"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-3-wise-men/"

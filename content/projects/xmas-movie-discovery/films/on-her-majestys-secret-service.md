@@ -5,6 +5,7 @@ description = "With the help of Marc-Ange Draco, head of the Unione Corse crime 
 
 [taxonomies]
 xmas_genres = ["Adventure", "Action", "Thriller"]
+xmas_decades = ["1960s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/on-her-majestys-secret-service/"

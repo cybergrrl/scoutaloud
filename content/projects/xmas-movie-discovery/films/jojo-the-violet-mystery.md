@@ -5,6 +5,7 @@ description = "Violet is new to JoJo’s school. She has a big nose, and lots of
 
 [taxonomies]
 xmas_genres = ["Family", "Global"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/jojo-the-violet-mystery/"

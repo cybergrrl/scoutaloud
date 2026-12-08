@@ -5,6 +5,7 @@ description = "In the year 2022, a ruthless prison warden has created the ultima
 
 [taxonomies]
 xmas_genres = ["Action", "Drama", "Science Fiction", "Thriller"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/no-escape-1994/"

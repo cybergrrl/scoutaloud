@@ -5,6 +5,7 @@ description = "A newlywed couple burdened with economic hardship decides not to 
 
 [taxonomies]
 xmas_genres = ["Drama", "Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/gift-of-the-magi/"

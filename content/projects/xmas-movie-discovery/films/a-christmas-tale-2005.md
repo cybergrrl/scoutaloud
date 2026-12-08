@@ -5,6 +5,7 @@ description = "Cubelles, Spain, Christmas 1985. Five friends make an unexpected 
 
 [taxonomies]
 xmas_genres = ["Drama", "Thriller", "TV Movie", "Global"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-christmas-tale-2005/"

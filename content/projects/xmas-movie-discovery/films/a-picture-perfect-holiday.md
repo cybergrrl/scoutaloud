@@ -5,6 +5,7 @@ description = "Gaby Jones, fashion photographer, takes a holiday retreat against
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance", "Family", "Drama", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-picture-perfect-holiday/"

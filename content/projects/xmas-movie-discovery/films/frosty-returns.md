@@ -5,6 +5,7 @@ description = "Mr. Twitchell, a greedy old businessman, has invented Summer Whee
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "TV Movie"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/frosty-returns/"

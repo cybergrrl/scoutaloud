@@ -5,6 +5,7 @@ description = "Santa Claus's wish comes true when he accidentally bumps his head
 
 [taxonomies]
 xmas_genres = ["Animation", "Comedy", "Family", "Adventure"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/superklaus/"

@@ -5,6 +5,7 @@ description = "Partly based on a true story, a little girl writes to the editor 
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "TV Movie"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/yes-virginia-there-is-a-santa-claus/"

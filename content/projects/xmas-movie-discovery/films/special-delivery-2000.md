@@ -5,6 +5,7 @@ description = "A bumbling courier at a private adoption agency botches the deliv
 
 [taxonomies]
 xmas_genres = ["Comedy", "Hallmark"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/special-delivery-2000/"

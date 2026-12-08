@@ -5,6 +5,7 @@ description = "The winter holidays find Bear and his friends planning a big cele
 
 [taxonomies]
 xmas_genres = ["Comedy"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/bear-in-the-big-blue-house-a-berry-bear-christmas/"

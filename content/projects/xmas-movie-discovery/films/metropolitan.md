@@ -5,6 +5,7 @@ description = "A radical student is adopted by a group of young New Yorkers, ser
 
 [taxonomies]
 xmas_genres = ["Comedy", "Drama", "Romance"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/metropolitan/"

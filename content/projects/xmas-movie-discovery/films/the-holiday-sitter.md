@@ -5,6 +5,7 @@ description = "Sam is a workaholic bachelor who babysits his niece and nephew be
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance", "Hallmark", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-holiday-sitter/"

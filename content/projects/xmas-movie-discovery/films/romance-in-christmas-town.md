@@ -5,6 +5,7 @@ description = "A Christmas booking blunder in Frankenmuth, Michigan's beloved Ba
 
 [taxonomies]
 xmas_genres = ["Romance"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/romance-in-christmas-town/"

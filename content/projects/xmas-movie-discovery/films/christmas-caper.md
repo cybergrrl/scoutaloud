@@ -5,6 +5,7 @@ description = "A Grinch-like thief retreats to her hometown in Connecticut after
 
 [taxonomies]
 xmas_genres = ["Comedy", "Drama", "Family"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-caper/"

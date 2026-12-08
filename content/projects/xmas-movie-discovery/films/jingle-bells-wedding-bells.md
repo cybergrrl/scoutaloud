@@ -5,6 +5,7 @@ description = "Gracie Madden can plan the perfect wedding, but an impossible Chr
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/jingle-bells-wedding-bells/"

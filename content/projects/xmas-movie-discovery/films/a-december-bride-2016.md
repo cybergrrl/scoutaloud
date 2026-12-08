@@ -5,6 +5,7 @@ description = "Aspiring interior designer Layla is dreading the Christmastime we
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-december-bride-2016/"

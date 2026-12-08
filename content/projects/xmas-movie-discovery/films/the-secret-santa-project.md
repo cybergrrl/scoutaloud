@@ -5,6 +5,7 @@ description = "Landing her first 'adult' job in the council's accounts departmen
 
 [taxonomies]
 xmas_genres = ["Comedy", "Drama"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-secret-santa-project/"

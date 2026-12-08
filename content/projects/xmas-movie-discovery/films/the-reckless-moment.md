@@ -5,6 +5,7 @@ description = "After discovering the dead body of her teenage daughter's lover, 
 
 [taxonomies]
 xmas_genres = ["Drama", "Thriller", "Crime"]
+xmas_decades = ["1940s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-reckless-moment/"

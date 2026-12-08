@@ -5,6 +5,7 @@ description = "Little Rafik learns about Santa Claus in School, when he arrives 
 
 [taxonomies]
 xmas_genres = ["Drama", "Global"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/first-christmas-2000/"

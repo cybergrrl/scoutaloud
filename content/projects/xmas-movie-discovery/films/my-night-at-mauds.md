@@ -5,6 +5,7 @@ description = "Devout Roman Catholic Jean-Louis subscribes to an austere moral c
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "Drama", "Global"]
+xmas_decades = ["1960s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/my-night-at-mauds/"

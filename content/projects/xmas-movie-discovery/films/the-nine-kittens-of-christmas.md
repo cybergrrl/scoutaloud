@@ -5,6 +5,7 @@ description = "Cat lovers Zachary and Marilee are thrown back together at Christ
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance", "Drama", "Fantasy", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-nine-kittens-of-christmas/"

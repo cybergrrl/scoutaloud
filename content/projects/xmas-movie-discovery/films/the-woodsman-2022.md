@@ -5,6 +5,7 @@ description = "Bernie Davis, a Christmas tree salesman, has three trees left to 
 
 [taxonomies]
 xmas_genres = ["Horror", "Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-woodsman-2022/"

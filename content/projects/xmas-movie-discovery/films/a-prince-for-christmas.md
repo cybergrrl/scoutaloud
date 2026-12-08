@@ -5,6 +5,7 @@ description = "A prince from Europe meets a charming waitress when he travels to
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Royal Christmas"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-prince-for-christmas/"

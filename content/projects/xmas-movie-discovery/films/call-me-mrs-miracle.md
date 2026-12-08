@@ -5,6 +5,7 @@ description = "Mrs Merkle (or Mrs. Miracle as she is know by some) finds herself
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Fantasy", "Drama", "Family", "Comedy", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/call-me-mrs-miracle/"

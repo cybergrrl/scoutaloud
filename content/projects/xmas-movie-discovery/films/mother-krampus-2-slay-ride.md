@@ -5,6 +5,7 @@ description = "It's Christmas time in Cleveland, Ohio and four young ladies are 
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/mother-krampus-2-slay-ride/"

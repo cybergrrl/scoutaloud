@@ -5,6 +5,7 @@ description = "A military veteran goes on a journey into the future, where he ca
 
 [taxonomies]
 xmas_genres = ["Drama", "Mystery", "Science Fiction", "Thriller", "Fantasy"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-jacket/"

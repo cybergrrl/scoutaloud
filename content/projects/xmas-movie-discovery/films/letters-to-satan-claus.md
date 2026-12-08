@@ -5,6 +5,7 @@ description = "After returning to her hometown of Ornaments as a big city news r
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Horror", "Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/letters-to-satan-claus/"

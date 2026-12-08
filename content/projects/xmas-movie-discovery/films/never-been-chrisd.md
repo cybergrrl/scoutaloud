@@ -5,6 +5,7 @@ description = "Best friends Naomi and Liz return home for the holidays and simul
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance", "Hallmark", "Hanukkah"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/never-been-chrisd/"

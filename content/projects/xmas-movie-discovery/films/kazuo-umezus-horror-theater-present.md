@@ -5,6 +5,7 @@ description = "A bunch of happy students enjoying themselves at a Christmas part
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/kazuo-umezus-horror-theater-present/"

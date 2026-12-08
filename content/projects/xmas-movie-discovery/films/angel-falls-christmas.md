@@ -5,6 +5,7 @@ description = "A devoted doctor with little time for the Christmas spirit is in 
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/angel-falls-christmas/"

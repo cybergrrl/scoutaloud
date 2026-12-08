@@ -5,6 +5,7 @@ description = "When Lacey takes a rare break from work for her friend Ava's Chri
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-cottage/"

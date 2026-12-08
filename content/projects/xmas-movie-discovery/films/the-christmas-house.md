@@ -5,6 +5,7 @@ description = "Working through some difficult decisions, Mitchell family matriar
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-house/"

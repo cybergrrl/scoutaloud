@@ -5,6 +5,7 @@ description = "A widowed mother, Grace Guidry, is struggling to keep her family 
 
 [taxonomies]
 xmas_genres = ["Romance"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/love-reins-at-christmas/"

@@ -5,6 +5,7 @@ description = "Christmas is a busy, busy time for the residents of Green River, 
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/finding-santa/"

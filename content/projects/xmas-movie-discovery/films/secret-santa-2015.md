@@ -5,6 +5,7 @@ description = "Secret Santa tells the story of a group of eccentric college kids
 
 [taxonomies]
 xmas_genres = ["Horror", "Comedy"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/secret-santa-2015/"

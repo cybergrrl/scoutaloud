@@ -5,6 +5,7 @@ description = "When pro real estate 'closer' Lexie Crenshaw is sent to her homet
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-cowboy-christmas-romance/"

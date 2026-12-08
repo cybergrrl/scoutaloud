@@ -5,6 +5,7 @@ description = "What do magic mushrooms, Arctic Shamans, and the pagan god Odin h
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-visit-from-krampus/"

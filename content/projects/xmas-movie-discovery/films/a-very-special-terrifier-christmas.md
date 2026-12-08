@@ -5,6 +5,7 @@ description = "Fight off a killer winter and settle in by the fire with Art the 
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-very-special-terrifier-christmas/"

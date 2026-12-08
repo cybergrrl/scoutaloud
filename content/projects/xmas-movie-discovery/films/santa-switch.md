@@ -5,6 +5,7 @@ description = "A struggling dad gets a new start after a strange encounter repla
 
 [taxonomies]
 xmas_genres = ["Comedy", "Family", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/santa-switch/"

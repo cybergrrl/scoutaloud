@@ -5,6 +5,7 @@ description = "Charlotte is an American, who has lived in Vienna since inheritin
 
 [taxonomies]
 xmas_genres = ["Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/my-sweet-austrian-holiday/"

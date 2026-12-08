@@ -5,6 +5,7 @@ description = "During the holiday season, Ethan, a meteorologist, and his wife A
 
 [taxonomies]
 xmas_genres = ["Science Fiction", "Drama", "Action", "TV Movie", "Thriller", "Adventure"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-twister/"

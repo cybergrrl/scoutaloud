@@ -5,6 +5,7 @@ description = "A wealthy and successful career woman gets a second chance in lif
 
 [taxonomies]
 xmas_genres = ["Drama", "TV Movie", "Fantasy", "Hallmark"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/eves-christmas/"

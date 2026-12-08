@@ -5,6 +5,7 @@ description = "High school classmates, who once dubbed themselves the “cursed 
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Comedy", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-class-reunion/"

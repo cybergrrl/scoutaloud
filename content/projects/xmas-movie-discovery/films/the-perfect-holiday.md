@@ -5,6 +5,7 @@ description = "Nancy Taylor, a divorced mother of three, feels especially lonely
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance", "Family"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-perfect-holiday/"

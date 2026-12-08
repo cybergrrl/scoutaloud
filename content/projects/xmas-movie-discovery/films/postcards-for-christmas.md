@@ -5,6 +5,7 @@ description = "Hannah Norton moves to Mistletoe Valley for the holidays to work 
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/postcards-for-christmas/"

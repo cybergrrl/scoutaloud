@@ -5,6 +5,7 @@ description = "While newspaper writer Church struggles with the death of his wif
 
 [taxonomies]
 xmas_genres = ["Family", "Fantasy", "TV Movie"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/yes-virginia-there-is-a-santa-claus-1991/"

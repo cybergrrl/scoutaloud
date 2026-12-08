@@ -5,6 +5,7 @@ description = "Lucy has a social media channel where she hunts evidence of actua
 
 [taxonomies]
 xmas_genres = ["Horror", "Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/werewolf-santa/"

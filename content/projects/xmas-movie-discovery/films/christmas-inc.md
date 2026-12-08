@@ -5,6 +5,7 @@ description = "With Christmas approaching, Santa Claus has to contend with the f
 
 [taxonomies]
 xmas_genres = ["Comedy", "Global"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-inc/"

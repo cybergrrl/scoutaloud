@@ -5,6 +5,7 @@ description = "Emily's wish for a picture-perfect Christmas comes true when a ma
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Fantasy", "Hallmark", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/sugarplummed/"

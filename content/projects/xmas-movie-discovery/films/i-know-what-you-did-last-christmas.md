@@ -5,6 +5,7 @@ description = "A group of estranged friends are lured to a secluded Christmas pa
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/i-know-what-you-did-last-christmas/"

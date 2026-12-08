@@ -5,6 +5,7 @@ description = "Writer Johannes Pfeiffer who goes undercover as a student in a hi
 
 [taxonomies]
 xmas_genres = ["Comedy", "Family", "Global"]
+xmas_decades = ["1940s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-punch-bowl/"

@@ -5,6 +5,7 @@ description = "Recreating festivities from Henry VIII's era, Lucy Worsley dresse
 
 [taxonomies]
 xmas_genres = ["Documentary", "History"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-merry-tudor-christmas-with-lucy-worsley/"

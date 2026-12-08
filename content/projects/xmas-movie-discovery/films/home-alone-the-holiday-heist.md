@@ -5,6 +5,7 @@ description = "10-year-old Finn is terrified to learn his family is relocating f
 
 [taxonomies]
 xmas_genres = ["Comedy", "Family", "TV Movie"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/home-alone-the-holiday-heist/"

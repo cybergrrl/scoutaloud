@@ -5,6 +5,7 @@ description = "On the Apennines of Emilia in 1944 three fascists stop and seize 
 
 [taxonomies]
 xmas_genres = ["Drama", "War", "Global"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-last-day-of-school-before-christmas/"

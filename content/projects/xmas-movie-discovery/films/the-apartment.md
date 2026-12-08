@@ -5,6 +5,7 @@ description = "Bud Baxter is a minor clerk in a huge New York insurance company,
 
 [taxonomies]
 xmas_genres = ["Comedy", "Drama", "Romance"]
+xmas_decades = ["1960s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-apartment/"

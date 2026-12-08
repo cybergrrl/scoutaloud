@@ -5,6 +5,7 @@ description = "When Blanca Snow is faced with spending Christmas with her dastar
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Comedy"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-snow-white-christmas-2018/"

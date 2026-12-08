@@ -5,6 +5,7 @@ description = "An ailing man summons his four daughters home for Christmas and a
 
 [taxonomies]
 xmas_genres = ["Horror", "Thriller", "TV Movie"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/home-for-the-holidays/"

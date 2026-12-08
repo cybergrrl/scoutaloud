@@ -5,6 +5,7 @@ description = "Teddy Duncan's middle-class family embarks on a road trip from th
 
 [taxonomies]
 xmas_genres = ["Comedy", "Family", "Drama", "TV Movie"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/good-luck-charlie-its-christmas/"

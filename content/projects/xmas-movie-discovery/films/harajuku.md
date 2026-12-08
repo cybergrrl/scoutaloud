@@ -5,6 +5,7 @@ description = "The evening before Christmas eve, Vilde is hanging out with her f
 
 [taxonomies]
 xmas_genres = ["Drama", "Global"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/harajuku/"

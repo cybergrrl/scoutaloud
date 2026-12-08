@@ -5,6 +5,7 @@ description = "Romance blossoms between two music teachers who compete for the s
 
 [taxonomies]
 xmas_genres = ["Family", "Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-song/"

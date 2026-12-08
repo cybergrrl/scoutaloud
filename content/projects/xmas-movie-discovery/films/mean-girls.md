@@ -5,6 +5,7 @@ description = "Cady Heron is a hit with The Plastics, the A-list girl clique at 
 
 [taxonomies]
 xmas_genres = ["Drama", "Comedy", "Queer"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/mean-girls/"

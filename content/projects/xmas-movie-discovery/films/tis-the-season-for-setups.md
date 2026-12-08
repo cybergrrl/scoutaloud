@@ -5,6 +5,7 @@ description = "Hyper organized single mom and party planner Lexi, her free-spiri
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/tis-the-season-for-setups/"

@@ -5,6 +5,7 @@ description = "When a boy's Christmas wish of having different parents comes tru
 
 [taxonomies]
 xmas_genres = ["Family", "TV Movie"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/all-i-want-for-christmas-2014/"

@@ -5,6 +5,7 @@ description = "Christmas enthusiast party planners Ella  and her sister, Mariann
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/sense-sensibility-snowmen/"

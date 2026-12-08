@@ -5,6 +5,7 @@ description = "A struggling pastor moves his family to a troubled New York neigh
 
 [taxonomies]
 xmas_genres = ["Music", "Family", "Drama"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-gospel-of-christmas/"

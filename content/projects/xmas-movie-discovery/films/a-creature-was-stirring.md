@@ -5,6 +5,7 @@ description = "A nurse taking care of her daughter's mysterious affliction strug
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-creature-was-stirring/"

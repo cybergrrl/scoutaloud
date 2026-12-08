@@ -5,6 +5,7 @@ description = "In the year 2019, after global destruction and descent into savag
 
 [taxonomies]
 xmas_genres = ["Adventure", "Comedy", "Fantasy", "Science Fiction", "Horror"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/goodbye-20th-century/"

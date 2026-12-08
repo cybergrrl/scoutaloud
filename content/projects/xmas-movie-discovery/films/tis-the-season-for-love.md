@@ -5,6 +5,7 @@ description = "An out-of-work New York City actress returns home to the quaint s
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/tis-the-season-for-love/"

@@ -5,6 +5,7 @@ description = "Looking to escape his Royal life, a dashing prince comes to the U
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Drama", "Romance", "Royal Christmas"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-royal-christmas-on-ice/"

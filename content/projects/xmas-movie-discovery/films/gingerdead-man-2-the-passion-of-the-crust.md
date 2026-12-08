@@ -5,6 +5,7 @@ description = "The horrifying yet delicious and chewy Gingerdead Man causes murd
 
 [taxonomies]
 xmas_genres = ["Horror", "Comedy"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/gingerdead-man-2-the-passion-of-the-crust/"

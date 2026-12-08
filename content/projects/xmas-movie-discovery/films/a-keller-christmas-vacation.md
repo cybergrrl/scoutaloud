@@ -5,6 +5,7 @@ description = "The Keller family, including the parents and their three adult ch
 
 [taxonomies]
 xmas_genres = ["Family", "TV Movie", "Comedy", "Adventure", "Hallmark", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-keller-christmas-vacation/"

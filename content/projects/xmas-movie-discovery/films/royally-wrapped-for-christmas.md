@@ -5,6 +5,7 @@ description = "Lindsay Palmer, the NY director of an international charity organ
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance", "Royal Christmas"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/royally-wrapped-for-christmas/"

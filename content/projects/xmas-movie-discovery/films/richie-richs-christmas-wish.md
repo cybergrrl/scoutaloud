@@ -5,6 +5,7 @@ description = "After getting blamed for spoiling Christmas, the richest kid in t
 
 [taxonomies]
 xmas_genres = ["Family", "Comedy", "Fantasy"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/richie-richs-christmas-wish/"

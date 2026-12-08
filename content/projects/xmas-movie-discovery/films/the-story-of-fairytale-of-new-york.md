@@ -5,6 +5,7 @@ description = "A look at the creation of The Pogues' song \"Fairytale of New Yor
 
 [taxonomies]
 xmas_genres = ["Music", "Documentary"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-story-of-fairytale-of-new-york/"

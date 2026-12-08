@@ -5,6 +5,7 @@ description = "Mary Class is a highly successful business executive - who just h
 
 [taxonomies]
 xmas_genres = ["Comedy", "TV Movie", "Fantasy"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/santa-baby/"

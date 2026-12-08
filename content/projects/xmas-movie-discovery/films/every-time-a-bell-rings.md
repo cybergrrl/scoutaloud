@@ -5,6 +5,7 @@ description = "Three reunited sisters discover their late father planned one las
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance", "Drama", "Hallmark", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/every-time-a-bell-rings/"

@@ -5,6 +5,7 @@ description = "Charles Whitley travels from 1903 to 2020 where he meets Megan Tu
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-timeless-christmas/"

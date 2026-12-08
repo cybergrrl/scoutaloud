@@ -5,6 +5,7 @@ description = "Bugs Bunny presents three holiday-themed Looney Tunes cartoons: Y
 
 [taxonomies]
 xmas_genres = ["Animation", "TV Movie", "Comedy"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/bugs-bunnys-looney-christmas-tales/"

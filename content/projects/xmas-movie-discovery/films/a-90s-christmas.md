@@ -5,6 +5,7 @@ description = "Workaholic lawyer Lucy Clark is celebrating her promotion alone o
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Comedy", "Hallmark", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-90s-christmas/"

@@ -5,6 +5,7 @@ description = "Jack is an executive in a financial brokerage firm trying to impr
 
 [taxonomies]
 xmas_genres = ["Family", "Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/come-dance-with-me-2012/"

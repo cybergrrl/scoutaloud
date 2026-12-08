@@ -5,6 +5,7 @@ description = "Watch Okon, Charles Awurum and Charles Onojie in this hilarious m
 
 [taxonomies]
 xmas_genres = []
+xmas_decades = []
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-gift-1/"

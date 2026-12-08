@@ -5,6 +5,7 @@ description = "When larcenous real estate clerk Marion Crane goes on the lam wit
 
 [taxonomies]
 xmas_genres = ["Horror", "Thriller", "Mystery"]
+xmas_decades = ["1960s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/psycho/"

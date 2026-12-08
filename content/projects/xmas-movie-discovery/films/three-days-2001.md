@@ -5,6 +5,7 @@ description = "Ten years ago, Andrew married his childhood sweetheart, Beth. Now
 
 [taxonomies]
 xmas_genres = ["Family", "Fantasy", "Drama", "TV Movie"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/three-days-2001/"

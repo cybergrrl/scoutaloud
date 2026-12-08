@@ -5,6 +5,7 @@ description = "Detective Tony Church is forced to retire and become a store rent
 
 [taxonomies]
 xmas_genres = ["Comedy", "Crime", "Action"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/rent-a-cop/"

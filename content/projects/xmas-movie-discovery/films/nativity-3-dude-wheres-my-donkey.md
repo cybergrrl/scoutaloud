@@ -5,6 +5,7 @@ description = "This Christmas the pupils of St Bernadette's and their much-loved
 
 [taxonomies]
 xmas_genres = ["Comedy", "Family"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/nativity-3-dude-wheres-my-donkey/"

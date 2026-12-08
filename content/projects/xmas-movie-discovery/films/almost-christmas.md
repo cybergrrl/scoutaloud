@@ -5,6 +5,7 @@ description = "A dysfunctional family gathers together for their first Christmas
 
 [taxonomies]
 xmas_genres = ["Comedy", "Drama"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/almost-christmas/"

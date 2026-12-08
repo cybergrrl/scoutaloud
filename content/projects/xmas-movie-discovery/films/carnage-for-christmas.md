@@ -5,6 +5,7 @@ description = "It’s Christmas, so come with us on a blood-soaked sleigh ride t
 
 [taxonomies]
 xmas_genres = ["Horror", "Comedy", "Mystery", "Drama", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/carnage-for-christmas/"

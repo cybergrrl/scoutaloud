@@ -5,6 +5,7 @@ description = "Sequel to the indie thriller She Was So Pretty"
 
 [taxonomies]
 xmas_genres = ["Drama", "Horror", "Thriller"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/she-was-so-pretty-be-good-for-goodness-sake/"

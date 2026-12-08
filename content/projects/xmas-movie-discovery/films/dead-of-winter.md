@@ -5,6 +5,7 @@ description = "A fledgling actress is lured to a remote mansion for a screen-tes
 
 [taxonomies]
 xmas_genres = ["Horror", "Thriller"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/dead-of-winter/"

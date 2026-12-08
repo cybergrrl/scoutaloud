@@ -5,6 +5,7 @@ description = "Three brothers get the surprise of their lives when they are forc
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Drama", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/three-wise-men-and-a-baby/"

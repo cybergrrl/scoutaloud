@@ -5,6 +5,7 @@ description = "A skeptical journalist is assigned to chronicle the 50th annivers
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/farewell-mr-kringle/"

@@ -5,6 +5,7 @@ description = "Noel is an 11-year-old girl who despises Christmas. She has lived
 
 [taxonomies]
 xmas_genres = ["Fantasy", "Animation"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/santa-company/"

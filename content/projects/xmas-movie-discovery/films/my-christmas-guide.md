@@ -5,6 +5,7 @@ description = "A college professor connects with a guide dog trainer after losin
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance", "Drama", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/my-christmas-guide/"

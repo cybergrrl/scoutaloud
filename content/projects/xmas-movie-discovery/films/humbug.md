@@ -5,6 +5,7 @@ description = "When her neighbor refuses to get into the Christmas spirit, a jol
 
 [taxonomies]
 xmas_genres = ["Comedy", "Horror"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/humbug/"

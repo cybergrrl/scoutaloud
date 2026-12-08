@@ -5,6 +5,7 @@ description = "Cate, CEO of the Merry and Bright Candy Cane Company, meets Gabe 
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/merry-bright/"

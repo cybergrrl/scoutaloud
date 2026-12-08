@@ -5,6 +5,7 @@ description = "Five extremely disturbed, sociopathic children escape from their 
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/devil-times-five/"

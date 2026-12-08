@@ -5,6 +5,7 @@ description = "Emily Harris is not doing great. In a desperate attempt to improv
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/all-i-didnt-want-for-christmas/"

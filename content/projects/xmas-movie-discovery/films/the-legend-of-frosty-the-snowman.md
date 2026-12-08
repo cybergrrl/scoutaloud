@@ -5,6 +5,7 @@ description = "Frosty the Snowman goes where he is needed most, and the town of 
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "Comedy"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-legend-of-frosty-the-snowman/"

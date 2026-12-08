@@ -5,6 +5,7 @@ description = "Hotel manager Cassidy Evergreen evaluates a cozy ski lodge, but C
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/snowbound-for-the-holidays/"

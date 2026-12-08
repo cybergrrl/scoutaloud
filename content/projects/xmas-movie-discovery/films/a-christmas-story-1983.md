@@ -5,6 +5,7 @@ description = "The comic mishaps and adventures of a young boy named Ralph, tryi
 
 [taxonomies]
 xmas_genres = ["Comedy", "Family"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-christmas-story-1983/"

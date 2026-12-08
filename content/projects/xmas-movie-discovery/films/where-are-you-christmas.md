@@ -5,6 +5,7 @@ description = "After Addy wishes for a year without Christmas, she wakes up in a
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Drama", "Fantasy", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/where-are-you-christmas/"

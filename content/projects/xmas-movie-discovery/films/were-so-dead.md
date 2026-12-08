@@ -5,6 +5,7 @@ description = "The restaurant is dead in more ways than one. A huge party has ca
 
 [taxonomies]
 xmas_genres = ["Comedy", "Horror"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/were-so-dead/"

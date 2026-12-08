@@ -5,6 +5,7 @@ description = "A chance meeting between two strangers who share a disdain for Ch
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Comedy", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-mistletoe-promise/"

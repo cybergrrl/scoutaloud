@@ -5,6 +5,7 @@ description = "Tis the season for making dreams true. If everything goes accordi
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Drama", "Family", "Hallmark"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/all-i-want-for-christmas-2007/"

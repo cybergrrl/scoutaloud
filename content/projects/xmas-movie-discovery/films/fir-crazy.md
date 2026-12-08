@@ -5,6 +5,7 @@ description = "When marketing executive Elise MacKenzie decides to help sell Chr
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/fir-crazy/"

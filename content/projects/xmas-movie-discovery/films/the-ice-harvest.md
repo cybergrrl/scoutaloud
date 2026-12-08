@@ -5,6 +5,7 @@ description = "A shady lawyer attempts a Christmas Eve crime, hoping to swindle 
 
 [taxonomies]
 xmas_genres = ["Crime", "Comedy", "Thriller"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-ice-harvest/"

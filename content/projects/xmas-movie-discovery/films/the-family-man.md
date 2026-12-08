@@ -5,6 +5,7 @@ description = "Jack's lavish, fast-paced lifestyle changes one Christmas night w
 
 [taxonomies]
 xmas_genres = ["Comedy", "Drama", "Romance", "Fantasy"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-family-man/"

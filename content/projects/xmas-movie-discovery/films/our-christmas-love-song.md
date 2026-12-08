@@ -5,6 +5,7 @@ description = "When country star Melody Jones is accused of plagiarizing her hol
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/our-christmas-love-song/"

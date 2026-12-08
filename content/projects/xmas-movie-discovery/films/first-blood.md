@@ -5,6 +5,7 @@ description = "When former Green Beret John Rambo is harassed by local law enfor
 
 [taxonomies]
 xmas_genres = ["Action", "Thriller", "Drama"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/first-blood/"

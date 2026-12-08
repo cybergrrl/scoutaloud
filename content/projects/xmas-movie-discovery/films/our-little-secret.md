@@ -5,6 +5,7 @@ description = "After discovering their significant others are siblings, two rese
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "Drama"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/our-little-secret/"

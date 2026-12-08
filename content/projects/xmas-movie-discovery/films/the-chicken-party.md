@@ -5,6 +5,7 @@ description = "Two Japanese sisters come to Los Angeles for the first time, duri
 
 [taxonomies]
 xmas_genres = ["Horror", "Thriller"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-chicken-party/"

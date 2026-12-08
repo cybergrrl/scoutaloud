@@ -5,6 +5,7 @@ description = "An English pianist living in Rome witnesses the brutal murder of 
 
 [taxonomies]
 xmas_genres = ["Horror", "Mystery", "Thriller"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/deep-red/"

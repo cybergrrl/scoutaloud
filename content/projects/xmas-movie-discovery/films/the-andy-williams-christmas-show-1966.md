@@ -5,6 +5,7 @@ description = "Andy Williams celebrates the holidays with his entire family, inc
 
 [taxonomies]
 xmas_genres = ["Music", "TV Movie"]
+xmas_decades = ["1960s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-andy-williams-christmas-show-1966/"

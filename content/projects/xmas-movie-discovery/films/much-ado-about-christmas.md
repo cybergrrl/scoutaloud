@@ -5,6 +5,7 @@ description = "Haley is a wealthy heiress known for her acts of kindness. Haley 
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/much-ado-about-christmas/"

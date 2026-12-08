@@ -5,6 +5,7 @@ description = "Christmas at a roadkill collection company gets bloody as employe
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-very-flattened-christmas/"

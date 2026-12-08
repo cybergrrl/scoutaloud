@@ -5,6 +5,7 @@ description = "Bride-to-be Jessie Patterson calls off her third engagement - dur
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-bride-for-christmas/"

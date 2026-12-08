@@ -5,6 +5,7 @@ description = "Single mom Maggie is facing Christmas alone until Lucas crashes i
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "TV Movie", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/never-kiss-a-man-in-a-christmas-sweater/"

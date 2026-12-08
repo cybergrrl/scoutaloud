@@ -5,6 +5,7 @@ description = "The story of how George Michael and Andrew Ridgeley's Wham! turne
 
 [taxonomies]
 xmas_genres = ["Documentary", "Music"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/wham-last-christmas-unwrapped/"

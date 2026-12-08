@@ -5,6 +5,7 @@ description = "Colin, a timid man, meets Ray, a confident biker gang leader, who
 
 [taxonomies]
 xmas_genres = ["Romance", "Drama", "Comedy", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/pillion-2025/"

@@ -5,6 +5,7 @@ description = "Every year, Christmas Eve turns into a nightmare for Nathalie and
 
 [taxonomies]
 xmas_genres = ["Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/les-boules-de-noel/"

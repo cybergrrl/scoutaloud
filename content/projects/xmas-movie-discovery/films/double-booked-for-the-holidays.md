@@ -5,6 +5,7 @@ description = "Identical twins Abigail and Charlie spend their first Christmas w
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/double-booked-for-the-holidays/"

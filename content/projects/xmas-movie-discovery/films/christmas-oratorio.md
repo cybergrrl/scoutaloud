@@ -5,6 +5,7 @@ description = "The 1930s. Sidner's mother Solveig dies in a very unfortunate bic
 
 [taxonomies]
 xmas_genres = ["Drama", "Global"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-oratorio/"

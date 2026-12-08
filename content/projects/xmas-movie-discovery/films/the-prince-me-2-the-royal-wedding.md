@@ -5,6 +5,7 @@ description = "With just weeks before their royal wedding, Paige and Edvard find
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "Family", "Royal Christmas"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-prince-me-2-the-royal-wedding/"

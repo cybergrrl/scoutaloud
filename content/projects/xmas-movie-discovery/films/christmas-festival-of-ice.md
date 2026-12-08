@@ -5,6 +5,7 @@ description = "A young woman faces her future as a lawyer in a small New England
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-festival-of-ice/"

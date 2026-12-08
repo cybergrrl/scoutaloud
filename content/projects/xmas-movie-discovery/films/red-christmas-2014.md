@@ -5,6 +5,7 @@ description = "I'm Tara, I like killing people! I've been doing it a long time n
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/red-christmas-2014/"

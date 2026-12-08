@@ -5,6 +5,7 @@ description = "A large house surrounded by vineyards. A Christmas Eve in a very 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Global"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/divin-enfant/"

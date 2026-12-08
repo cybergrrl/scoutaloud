@@ -5,6 +5,7 @@ description = "Winterbolt is trying to make the North Pole his evil wonderland, 
 
 [taxonomies]
 xmas_genres = ["Animation", "Fantasy", "Family", "TV Movie"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/rudolph-and-frostys-christmas-in-july/"

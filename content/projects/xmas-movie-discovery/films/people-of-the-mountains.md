@@ -5,6 +5,7 @@ description = "A simple, religious Hungarian woodcutter lives with his wife and 
 
 [taxonomies]
 xmas_genres = ["Drama", "Global"]
+xmas_decades = ["1940s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/people-of-the-mountains/"

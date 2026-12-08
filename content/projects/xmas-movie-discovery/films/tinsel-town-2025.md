@@ -5,6 +5,7 @@ description = "A washed-up Hollywood action hero is tricked into starring in a s
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/tinsel-town-2025/"

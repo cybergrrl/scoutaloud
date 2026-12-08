@@ -5,6 +5,7 @@ description = "When Chuck E. Cheese and Friends learn that Santa Claus has never
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "Comedy", "Fantasy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-chuck-e-cheese-christmas/"

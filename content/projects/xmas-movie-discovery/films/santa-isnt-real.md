@@ -5,6 +5,7 @@ description = "After suffering a brutal attack on Christmas Eve, Nikki struggles
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/santa-isnt-real/"

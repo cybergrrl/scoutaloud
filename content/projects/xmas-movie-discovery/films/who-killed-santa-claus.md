@@ -5,6 +5,7 @@ description = "A village in the French Alps is rocked by a series of crimes, inc
 
 [taxonomies]
 xmas_genres = ["Crime", "Mystery", "Global"]
+xmas_decades = ["1940s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/who-killed-santa-claus/"

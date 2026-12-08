@@ -5,6 +5,7 @@ description = "Two bear cubs want to meet Santa despite their mother telling the
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "Fantasy"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/santa-and-the-three-bears/"

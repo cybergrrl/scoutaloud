@@ -5,6 +5,7 @@ description = "A zombie apocalypse threatens the sleepy town of Little Haven—a
 
 [taxonomies]
 xmas_genres = ["Horror", "Comedy", "Fantasy", "Musical", "Queer"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/anna-and-the-apocalypse/"

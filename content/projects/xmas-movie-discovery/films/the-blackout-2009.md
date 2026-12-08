@@ -5,6 +5,7 @@ description = "It's Christmas Eve, the city goes dark, and the few remaining ten
 
 [taxonomies]
 xmas_genres = ["Science Fiction", "Thriller", "Horror"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-blackout-2009/"

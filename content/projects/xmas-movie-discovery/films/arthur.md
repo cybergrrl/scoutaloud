@@ -5,6 +5,7 @@ description = "Arthur is a 30-year-old child who will inherit $750 million if he
 
 [taxonomies]
 xmas_genres = ["Comedy", "Drama", "Romance"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/arthur/"

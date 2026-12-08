@@ -5,6 +5,7 @@ description = "\"Happy Helladays\" is a 2011 horror movie where a baby is left o
 
 [taxonomies]
 xmas_genres = ["Comedy", "Horror"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/happy-helladays/"

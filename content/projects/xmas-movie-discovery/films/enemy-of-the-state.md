@@ -5,6 +5,7 @@ description = "When the videotape of the murder of a congressman unknowingly end
 
 [taxonomies]
 xmas_genres = ["Action", "Drama", "Thriller"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/enemy-of-the-state/"

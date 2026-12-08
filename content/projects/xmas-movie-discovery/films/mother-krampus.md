@@ -5,6 +5,7 @@ description = "Based on the myth of Frau Perchta, a witch that comes on the 12 d
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/mother-krampus/"

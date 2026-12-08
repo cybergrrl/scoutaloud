@@ -5,6 +5,7 @@ description = "A group of air mail pilots risk their lives to deliver important 
 
 [taxonomies]
 xmas_genres = ["Adventure", "Drama", "Action", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/air-mail/"

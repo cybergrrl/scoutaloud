@@ -6,16 +6,16 @@
 <div class="content-standard">
   <div class="hero-section">
     <h1>{{ term.name | title }}</h1>
-    <p class="subtitle">There are {{ term.pages | length }} festive {{ term.name | lower }} movies.</p>
+    <p class="subtitle">{% block subtitle %}There are {{ term.pages | length }} festive {{ term.name | lower }} movies.{% endblock subtitle %}</p>
   </div>
   <p class="breadcrumb"><a href="/projects/xmas-movie-discovery/">← Back to all movies</a></p>
 
-  <div class="list-controls" data-browse-control hidden>
-    {% include "xmas-movie-search-control.html" %}
-    {% include "xmas-movie-sort-control.html" %}
-  </div>
+  {% set current_genre = "" %}
+  {% set current_decade = "" %}
+  {% if taxonomy.name == "xmas_genres" %}{% set current_genre = term.name %}{% else %}{% set current_decade = term.name %}{% endif %}
+  {% include "xmas-movie-list-controls.html" %}
 
-  <div class="movie-grid" tabindex="-1" data-base-url="{{ term.path }}" data-genre="{{ term.name }}">
+  <div class="movie-grid" tabindex="-1" data-base-url="{{ term.path }}">
   {% for page in paginator.pages %}
     {{<movie_card url={page.permalink} title={page.title} poster_path={page.extra.tmdb_poster_path or ""} rating={page.extra.average_rating or 0} />}}
   {% endfor %}

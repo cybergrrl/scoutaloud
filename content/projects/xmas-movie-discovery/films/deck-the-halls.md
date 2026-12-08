@@ -5,6 +5,7 @@ description = "Determined to unseat Steve Finch's reign as the town's holiday se
 
 [taxonomies]
 xmas_genres = ["Comedy", "Family"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/deck-the-halls/"

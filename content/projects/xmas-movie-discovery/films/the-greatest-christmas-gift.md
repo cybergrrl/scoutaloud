@@ -5,6 +5,7 @@ description = "When an unexpected setback threatens their Christmas wedding, Emm
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-greatest-christmas-gift/"

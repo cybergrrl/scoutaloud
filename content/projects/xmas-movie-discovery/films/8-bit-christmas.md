@@ -5,6 +5,7 @@ description = "In suburban Chicago during the late 1980s, ten-year-old Jake Doyl
 
 [taxonomies]
 xmas_genres = ["Family", "Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/8-bit-christmas/"

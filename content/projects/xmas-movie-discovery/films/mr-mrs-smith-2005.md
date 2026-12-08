@@ -5,6 +5,7 @@ description = "A husband and wife struggle to keep their marriage alive until th
 
 [taxonomies]
 xmas_genres = ["Action", "Comedy", "Drama", "Thriller"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/mr-mrs-smith-2005/"

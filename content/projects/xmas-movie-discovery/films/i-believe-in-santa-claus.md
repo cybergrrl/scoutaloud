@@ -5,6 +5,7 @@ description = "All Simon wants for Christmas is his parents (who are being held 
 
 [taxonomies]
 xmas_genres = ["Family", "Fantasy", "Global"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/i-believe-in-santa-claus/"

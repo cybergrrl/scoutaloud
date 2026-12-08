@@ -5,6 +5,7 @@ description = "A chance encounter with a homeless man named Bob inspires a worka
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Drama", "Romance", "Hallmark"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-choir/"

@@ -5,6 +5,7 @@ description = "Michael Chapman, a former child TV star, runs a struggling talent
 
 [taxonomies]
 xmas_genres = ["Comedy", "Family"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/life-with-mikey/"

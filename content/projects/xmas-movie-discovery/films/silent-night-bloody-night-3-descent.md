@@ -5,6 +5,7 @@ description = "It's Oscar's first day of working at Bradbury Asylum, where the h
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/silent-night-bloody-night-3-descent/"

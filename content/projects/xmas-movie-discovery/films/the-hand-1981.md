@@ -5,6 +5,7 @@ description = "Jon Lansdale is a comic book artist who loses his right hand in a
 
 [taxonomies]
 xmas_genres = ["Horror", "Thriller"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-hand-1981/"

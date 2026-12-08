@@ -5,6 +5,7 @@ description = "An acquisitions executive who returns home for Christmas and unex
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-trouble-with-mistletoe-2026/"

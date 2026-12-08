@@ -5,6 +5,7 @@ description = "When chef Emily Parker takes a job at Verdonia's royal palace for
 
 [taxonomies]
 xmas_genres = ["Romance", "Royal Christmas"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-royal-christmas-secret/"

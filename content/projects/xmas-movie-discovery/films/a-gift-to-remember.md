@@ -5,6 +5,7 @@ description = "After colliding with a pedestrian on her bicycle who loses his me
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-gift-to-remember/"

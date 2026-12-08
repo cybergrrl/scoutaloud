@@ -5,6 +5,7 @@ description = "The Nutcracker is Mikhail Baryshnikov's breathtaking and critical
 
 [taxonomies]
 xmas_genres = ["Music", "Fantasy"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-nutcracker/"

@@ -5,6 +5,7 @@ description = "Maddie, a high-powered marketing executive, is on her way to a cl
 
 [taxonomies]
 xmas_genres = ["Drama", "Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/love-you-like-christmas/"

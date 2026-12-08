@@ -5,6 +5,7 @@ description = "While her life is falling apart, single mother Christine finds a 
 
 [taxonomies]
 xmas_genres = ["Romance", "Drama", "Family", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-secret-2014/"

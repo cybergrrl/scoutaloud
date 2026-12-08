@@ -5,6 +5,7 @@ description = "After an unexpected tragedy, Suzanne searches for the true meanin
 
 [taxonomies]
 xmas_genres = ["Comedy"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/white-reindeer/"

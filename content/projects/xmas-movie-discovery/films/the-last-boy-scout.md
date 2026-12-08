@@ -5,6 +5,7 @@ description = "Somewhere in Los Angeles, the city of broken dreams, a stripper i
 
 [taxonomies]
 xmas_genres = ["Action", "Thriller"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-last-boy-scout/"

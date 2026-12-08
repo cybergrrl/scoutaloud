@@ -5,6 +5,7 @@ description = "Upon leaving London and working at a cooking hotline, Abby connec
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Drama", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/holiday-hotline/"

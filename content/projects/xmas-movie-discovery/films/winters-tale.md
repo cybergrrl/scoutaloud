@@ -5,6 +5,7 @@ description = "A burglar falls for an heiress as she dies in his arms. When he l
 
 [taxonomies]
 xmas_genres = ["Drama", "Fantasy", "Mystery", "Romance"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/winters-tale/"

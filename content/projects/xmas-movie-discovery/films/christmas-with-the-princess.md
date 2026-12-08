@@ -5,6 +5,7 @@ description = "After learning she has been dating a prince, she must now be trai
 
 [taxonomies]
 xmas_genres = ["Comedy", "Royal Christmas"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-with-the-princess/"

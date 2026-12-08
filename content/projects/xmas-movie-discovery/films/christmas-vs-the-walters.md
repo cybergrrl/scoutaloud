@@ -5,6 +5,7 @@ description = "Diane Walters, an over-burdened mother of two with a third child 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Drama"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-vs-the-walters/"

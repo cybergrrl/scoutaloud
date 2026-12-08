@@ -5,6 +5,7 @@ description = "A broke single mother lands a job at a small town diner where the
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Family", "Drama", "Comedy", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-christmas-wish/"

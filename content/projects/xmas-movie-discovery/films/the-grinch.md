@@ -5,6 +5,7 @@ description = "The Grinch hatches a scheme to ruin Christmas when the residents 
 
 [taxonomies]
 xmas_genres = ["Animation", "Comedy", "Family", "Fantasy"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-grinch/"

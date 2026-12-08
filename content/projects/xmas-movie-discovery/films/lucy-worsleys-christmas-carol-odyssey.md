@@ -5,6 +5,7 @@ description = "Lucy Worsley reveals the surprising stories behind our favourite 
 
 [taxonomies]
 xmas_genres = ["Documentary", "History"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/lucy-worsleys-christmas-carol-odyssey/"

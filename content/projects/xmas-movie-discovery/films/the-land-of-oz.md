@@ -5,6 +5,7 @@ description = "In Yekaterinburg over the Christmas period, shop assistant Lenka 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Global"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-land-of-oz/"

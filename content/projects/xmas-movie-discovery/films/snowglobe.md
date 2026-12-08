@@ -5,6 +5,7 @@ description = "A young woman discovers a Christmas-themed dreamworld inside a ma
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Family", "Fantasy", "Science Fiction"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/snowglobe/"

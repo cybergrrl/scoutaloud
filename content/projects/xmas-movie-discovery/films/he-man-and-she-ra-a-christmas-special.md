@@ -5,6 +5,7 @@ description = "In this special Christmas episode of the He-Man and She-Ra cartoo
 
 [taxonomies]
 xmas_genres = ["Animation", "Adventure", "Family", "TV Movie"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/he-man-and-she-ra-a-christmas-special/"

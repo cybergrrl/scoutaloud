@@ -5,6 +5,7 @@ description = "Ella returns to her hometown to mend fences with her fractured fa
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Drama", "Family", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/holiday-heritage/"

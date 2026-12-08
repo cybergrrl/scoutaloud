@@ -5,6 +5,7 @@ description = "Santa has been turned into a vampire, and only Billy and Mandy ca
 
 [taxonomies]
 xmas_genres = ["Animation", "TV Movie", "Family", "Fantasy", "Action", "Adventure", "Horror", "Comedy"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/billy-and-mandy-save-christmas/"

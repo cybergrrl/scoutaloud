@@ -5,6 +5,7 @@ description = "When Emma returns to her hometown for Christmas after years away,
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-treehouse/"

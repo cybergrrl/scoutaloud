@@ -5,6 +5,7 @@ description = "Santa Claus lives on the fourth floor of an apartment block. Sant
 
 [taxonomies]
 xmas_genres = ["Documentary"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/33-animals-of-santa-claus-2011/"

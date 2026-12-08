@@ -5,6 +5,7 @@ description = "On the night before Hogswatch, the holiday where children anticip
 
 [taxonomies]
 xmas_genres = ["Comedy", "Family", "Sci-Fi & Fantasy", "Drama"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/hogfather-2006/"

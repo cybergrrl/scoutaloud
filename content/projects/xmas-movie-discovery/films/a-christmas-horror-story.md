@@ -5,6 +5,7 @@ description = "Christmas is supposed to be a time of joy, peace and goodwill. Bu
 
 [taxonomies]
 xmas_genres = ["Horror", "Fantasy"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-christmas-horror-story/"

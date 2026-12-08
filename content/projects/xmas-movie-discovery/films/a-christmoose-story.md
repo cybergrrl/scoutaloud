@@ -5,6 +5,7 @@ description = "Based on the best-selling novel, A CHRISTMOOSE STORY brings to li
 
 [taxonomies]
 xmas_genres = ["Family", "Fantasy"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-christmoose-story/"

@@ -5,6 +5,7 @@ description = "Agent Jesus Juarez (aka Chucho) has always played the Devil in hi
 
 [taxonomies]
 xmas_genres = ["Fantasy", "Comedy", "Romance", "Global"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/pastorela/"

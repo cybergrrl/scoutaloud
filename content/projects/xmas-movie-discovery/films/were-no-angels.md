@@ -5,6 +5,7 @@ description = "Three convicts escape from prison on Devil's Island just before C
 
 [taxonomies]
 xmas_genres = ["Comedy", "Crime"]
+xmas_decades = ["1950s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/were-no-angels/"

@@ -5,6 +5,7 @@ description = "In a town called New Jerusalem, three bandits hold up a bank. Aft
 
 [taxonomies]
 xmas_genres = ["Action", "Drama", "Western"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/three-godfathers/"

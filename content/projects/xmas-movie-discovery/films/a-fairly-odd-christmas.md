@@ -5,6 +5,7 @@ description = "After Timmy Turner causes Santa amnesia he must become the new Sa
 
 [taxonomies]
 xmas_genres = ["Family", "Fantasy", "TV Movie"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-fairly-odd-christmas/"

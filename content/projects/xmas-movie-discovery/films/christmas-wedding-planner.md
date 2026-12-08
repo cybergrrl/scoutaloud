@@ -5,6 +5,7 @@ description = "Wedding Planner, Kelsey Wilson, is about to have her big break: p
 
 [taxonomies]
 xmas_genres = ["Romance", "Family", "TV Movie"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-wedding-planner/"

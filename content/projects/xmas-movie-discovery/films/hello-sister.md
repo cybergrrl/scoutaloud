@@ -5,6 +5,7 @@ description = "While Peggy deeply falls in love with Jimmy, her best friend Mill
 
 [taxonomies]
 xmas_genres = ["Drama", "Romance", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/hello-sister/"

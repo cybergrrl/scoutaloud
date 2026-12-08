@@ -5,6 +5,7 @@ description = "St. Moritz, Switzerland. On a snowy Christmas Eve in a grand moun
 
 [taxonomies]
 xmas_genres = ["Comedy", "Global", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/o-night-divine/"

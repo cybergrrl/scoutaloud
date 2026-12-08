@@ -5,6 +5,7 @@ description = "When a drug heist swerves lethally out of control, a jaded cop fi
 
 [taxonomies]
 xmas_genres = ["Action", "Crime", "Thriller", "Drama"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/havoc-2025/"

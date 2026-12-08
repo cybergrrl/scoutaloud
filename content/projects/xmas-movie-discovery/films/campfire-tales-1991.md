@@ -5,6 +5,7 @@ description = "A grizzled derelict tells a quartet of horror tales to a trio of 
 
 [taxonomies]
 xmas_genres = ["Thriller", "Horror"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/campfire-tales-1991/"

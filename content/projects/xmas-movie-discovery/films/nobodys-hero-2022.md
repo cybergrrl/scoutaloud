@@ -5,6 +5,7 @@ description = "Clermont-Ferrand, central France. Médéric meets and falls in lo
 
 [taxonomies]
 xmas_genres = ["Drama", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/nobodys-hero-2022/"

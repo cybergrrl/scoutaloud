@@ -5,6 +5,7 @@ description = "On Christmas Eve, a little girl named Marie falls asleep and drea
 
 [taxonomies]
 xmas_genres = ["Fantasy", "Music", "Family"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-nutcracker-1993/"

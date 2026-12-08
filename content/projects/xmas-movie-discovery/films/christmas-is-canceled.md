@@ -5,6 +5,7 @@ description = "A father begins dating his 29-year-old daughter Emma's high schoo
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-is-canceled/"

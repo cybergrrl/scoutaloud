@@ -5,6 +5,7 @@ description = "Faced with his own mortality, an ingenious alchemist tried to per
 
 [taxonomies]
 xmas_genres = ["Drama", "Horror", "Thriller"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/cronos/"

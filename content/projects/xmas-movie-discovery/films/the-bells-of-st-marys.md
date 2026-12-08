@@ -5,6 +5,7 @@ description = "Father O'Malley is sent to St. Mary's, a run-down parochial schoo
 
 [taxonomies]
 xmas_genres = ["Drama", "Comedy", "Oldies"]
+xmas_decades = ["1940s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-bells-of-st-marys/"

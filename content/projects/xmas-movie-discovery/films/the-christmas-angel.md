@@ -5,6 +5,7 @@ description = "A poor family in a rundown house where snow falls through the bro
 
 [taxonomies]
 xmas_genres = ["Drama", "Global"]
+xmas_decades = ["Before 1930"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-angel/"

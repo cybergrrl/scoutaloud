@@ -5,6 +5,7 @@ description = "Ebenezer Scrooge malcontentedly shuffles through life as a cruel,
 
 [taxonomies]
 xmas_genres = ["Fantasy", "Drama", "A Christmas Carol", "Oldies"]
+xmas_decades = ["1950s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/scrooge-1951/"

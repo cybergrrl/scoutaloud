@@ -5,6 +5,7 @@ description = "An unknown assailant spikes a family's Christmas punch with a mil
 
 [taxonomies]
 xmas_genres = ["Horror", "Thriller", "Mystery"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/secret-santa-2018-1/"

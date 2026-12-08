@@ -5,6 +5,7 @@ description = "During the annual Christmas gathering at the family home, the par
 
 [taxonomies]
 xmas_genres = ["Comedy", "Global"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/dearest-relatives-poisonous-relations/"

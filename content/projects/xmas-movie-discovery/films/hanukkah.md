@@ -5,6 +5,7 @@ description = "A group of Jewish teens are getting ready to party for the holida
 
 [taxonomies]
 xmas_genres = ["Horror", "Hanukkah"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/hanukkah/"

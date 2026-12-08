@@ -5,6 +5,7 @@ description = "Joanna’s plans for a quiet, cozy holiday season are shattered w
 
 [taxonomies]
 xmas_genres = ["Comedy", "Drama"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-in-paradise-2022/"

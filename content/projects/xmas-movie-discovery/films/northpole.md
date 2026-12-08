@@ -5,6 +5,7 @@ description = "Northpole, the magical city where Santa and his elves live and wo
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Fantasy", "Family", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/northpole/"

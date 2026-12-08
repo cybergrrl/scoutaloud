@@ -5,6 +5,7 @@ description = "Sarah is a children’s book author who returns to her hometown, 
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Drama", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-kismet-christmas/"

@@ -5,6 +5,7 @@ description = "In this enchanting third story in the Home Sweet Christmas franch
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance", "TV Movie"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-sweet-christmas-anniversary/"

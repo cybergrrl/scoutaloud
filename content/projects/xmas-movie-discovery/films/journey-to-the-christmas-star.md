@@ -5,6 +5,7 @@ description = "13 year old kind-hearted Sonja arrives at a tiny village together
 
 [taxonomies]
 xmas_genres = ["Fantasy", "Adventure", "Family", "Global"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/journey-to-the-christmas-star/"

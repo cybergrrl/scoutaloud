@@ -5,6 +5,7 @@ description = "Natasha Lloyd has built a unique business helping clients locate 
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-wrapped-in-love/"

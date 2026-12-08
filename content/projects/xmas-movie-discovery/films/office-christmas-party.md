@@ -5,6 +5,7 @@ description = "When Carol Vanstone, CEO of the technology company Zenotek, expre
 
 [taxonomies]
 xmas_genres = ["Comedy"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/office-christmas-party/"

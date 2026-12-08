@@ -5,6 +5,7 @@ description = "Kris Kringle's daughter, Noelle, sets off on a mission to find an
 
 [taxonomies]
 xmas_genres = ["Family", "Comedy", "Fantasy"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/noelle-2019/"

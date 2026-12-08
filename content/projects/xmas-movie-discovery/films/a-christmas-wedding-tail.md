@@ -5,6 +5,7 @@ description = "It's love at first sight when Rusty the Labrador and Cheri the Po
 
 [taxonomies]
 xmas_genres = ["Comedy", "Drama", "Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-christmas-wedding-tail/"

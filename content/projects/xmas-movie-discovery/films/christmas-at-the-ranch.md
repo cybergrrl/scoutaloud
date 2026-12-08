@@ -5,6 +5,7 @@ description = "When Haley Hollis returns to her family ranch to try and save it 
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "Drama", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-at-the-ranch/"

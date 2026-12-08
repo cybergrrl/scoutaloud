@@ -5,6 +5,7 @@ description = "What would happen if, one year, Santa Claus was forced to cancel 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Family"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-night-my-dad-saved-christmas/"

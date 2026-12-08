@@ -5,6 +5,7 @@ description = "A mother must protect her family on Christmas Day from a demented
 
 [taxonomies]
 xmas_genres = ["Horror", "Thriller"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/red-christmas/"

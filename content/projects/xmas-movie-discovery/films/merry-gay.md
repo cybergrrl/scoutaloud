@@ -5,6 +5,7 @@ description = "Broadway star Becca comes home for the holidays to see her family
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/merry-gay/"

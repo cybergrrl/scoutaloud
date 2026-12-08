@@ -5,6 +5,7 @@ description = "On New Year's Eve, inside a police station that's about to be clo
 
 [taxonomies]
 xmas_genres = ["Thriller", "Action", "Adventure", "Crime"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/assault-on-precinct-13-2005/"

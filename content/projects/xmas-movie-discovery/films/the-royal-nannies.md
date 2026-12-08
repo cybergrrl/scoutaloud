@@ -5,6 +5,7 @@ description = "Carter is tasked with serving as both nanny and protector to Prin
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-royal-nannies/"

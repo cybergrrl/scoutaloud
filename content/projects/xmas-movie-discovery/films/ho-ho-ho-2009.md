@@ -5,6 +5,7 @@ description = "Horace, a 8 years old boy, who still believes in Santa Clause, re
 
 [taxonomies]
 xmas_genres = ["Comedy", "Family", "Global"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/ho-ho-ho-2009/"

@@ -5,6 +5,7 @@ description = "In their farm house in a New York village, Ma Shelby prepares bre
 
 [taxonomies]
 xmas_genres = ["Drama", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/over-the-hill-1931/"

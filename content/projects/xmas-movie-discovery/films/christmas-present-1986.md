@@ -5,6 +5,7 @@ description = "On Christmas night, four estranged friends reunite to rip off a w
 
 [taxonomies]
 xmas_genres = ["Drama", "Global"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-present-1986/"

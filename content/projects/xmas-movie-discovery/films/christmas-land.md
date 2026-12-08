@@ -5,6 +5,7 @@ description = "Jules has just inherited a quaint magical Christmas-themed villag
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-land/"

@@ -5,6 +5,7 @@ description = "An extreme-sports photographer returns home for the holiday to ta
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Drama", "Comedy", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/picture-a-perfect-christmas/"

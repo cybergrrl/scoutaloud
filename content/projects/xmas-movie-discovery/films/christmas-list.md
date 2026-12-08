@@ -5,6 +5,7 @@ description = "Isobel Gray plans a storybook Christmas with her boyfriend, inclu
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-list/"

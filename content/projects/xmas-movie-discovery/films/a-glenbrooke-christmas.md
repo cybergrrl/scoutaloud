@@ -5,6 +5,7 @@ description = "As Christmas nears, heiress Jessica Morgan seizes what seems like
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-glenbrooke-christmas/"

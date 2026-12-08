@@ -5,6 +5,7 @@ description = "Wally has won a vacation to sunny Amityville! While there he has 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance", "Horror"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/amityville-christmas-vacation/"

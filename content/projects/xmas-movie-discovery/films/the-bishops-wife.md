@@ -5,6 +5,7 @@ description = "An Episcopal Bishop, Henry Brougham, has been working for months 
 
 [taxonomies]
 xmas_genres = ["Fantasy", "Drama", "Oldies"]
+xmas_decades = ["1940s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-bishops-wife/"

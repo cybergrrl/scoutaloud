@@ -5,6 +5,7 @@ description = "As Geppetto prepares for Christmas, Pinocchio joins a puppet show
 
 [taxonomies]
 xmas_genres = ["Family", "Animation", "Fantasy", "TV Movie"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/pinocchios-christmas/"

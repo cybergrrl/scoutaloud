@@ -5,6 +5,7 @@ description = "Two young men, alone for the holidays for different reasons, grav
 
 [taxonomies]
 xmas_genres = ["Drama", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/meet-me-outside-2020/"

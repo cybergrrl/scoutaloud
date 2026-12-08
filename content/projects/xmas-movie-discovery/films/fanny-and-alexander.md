@@ -5,6 +5,7 @@ description = "As children in the loving Ekdahl family, Fanny and Alexander enjo
 
 [taxonomies]
 xmas_genres = ["Fantasy", "Drama", "Mystery", "Global"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/fanny-and-alexander/"

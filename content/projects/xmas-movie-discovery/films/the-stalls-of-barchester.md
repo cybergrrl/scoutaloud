@@ -5,6 +5,7 @@ description = "Scholar Dr. Black's seemingly mundane assignment of sorting throu
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Horror"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-stalls-of-barchester/"

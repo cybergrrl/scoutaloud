@@ -5,6 +5,7 @@ description = "Herb and Rex, the Jurassic odd couple, guide a Christmas choral c
 
 [taxonomies]
 xmas_genres = ["Animation", "Comedy"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/claymation-christmas-celebration/"

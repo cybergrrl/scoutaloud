@@ -5,6 +5,7 @@ description = "An ugly sweater party turns into a bloodbath when an evil Christm
 
 [taxonomies]
 xmas_genres = ["Comedy", "Horror"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/ugly-sweater-party/"

@@ -5,6 +5,7 @@ description = "When a bestselling lesbian Christmas author is paralyzed by write
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-writer/"

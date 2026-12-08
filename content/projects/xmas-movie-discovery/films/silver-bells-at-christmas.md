@@ -5,6 +5,7 @@ description = "In Comfort, Kentucky, Ginny Nolan tries to keep her family's Chri
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/silver-bells-at-christmas/"

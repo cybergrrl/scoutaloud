@@ -5,6 +5,7 @@ description = "Heidi heads to the Heidelberg Christmas market to sell her hand-p
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Family", "Drama", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-heidelberg-holiday/"

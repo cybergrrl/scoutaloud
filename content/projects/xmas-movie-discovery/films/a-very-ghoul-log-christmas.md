@@ -5,6 +5,7 @@ description = "The Ghoul Log is back with a special holiday edition combining a 
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-very-ghoul-log-christmas/"

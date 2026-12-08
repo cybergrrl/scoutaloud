@@ -5,6 +5,7 @@ description = "Three couples decide to party in a storage facility after hours a
 
 [taxonomies]
 xmas_genres = ["Horror", "Thriller"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/axemas/"

@@ -5,6 +5,7 @@ description = "Two neurotics, working for a suicide hotline on the night of Chri
 
 [taxonomies]
 xmas_genres = ["Comedy", "Global"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/santa-claus-is-a-stinker/"

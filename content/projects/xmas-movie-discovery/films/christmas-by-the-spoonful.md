@@ -5,6 +5,7 @@ description = "When a food critic with no culinary abilities of her own is taske
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-by-the-spoonful/"

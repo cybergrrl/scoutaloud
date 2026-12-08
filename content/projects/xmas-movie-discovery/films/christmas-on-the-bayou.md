@@ -5,6 +5,7 @@ description = "When successful New York marketing executive Katherine discovers 
 
 [taxonomies]
 xmas_genres = ["Romance", "Drama", "TV Movie"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-on-the-bayou/"

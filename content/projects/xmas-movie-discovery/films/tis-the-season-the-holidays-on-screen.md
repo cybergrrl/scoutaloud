@@ -5,6 +5,7 @@ description = "A CNN Documentary covering the history and impact of Christmas mo
 
 [taxonomies]
 xmas_genres = ["Documentary", "TV Movie"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/tis-the-season-the-holidays-on-screen/"

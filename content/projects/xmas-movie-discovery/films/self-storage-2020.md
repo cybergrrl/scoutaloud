@@ -5,6 +5,7 @@ description = "A year after being mysteriously dumped by his girlfriend Olivia, 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Horror"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/self-storage-2020/"

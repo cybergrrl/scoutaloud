@@ -5,6 +5,7 @@ description = "An acerbic critic wreaks havoc when a hip injury forces him to mo
 
 [taxonomies]
 xmas_genres = ["Comedy", "Oldies"]
+xmas_decades = ["1940s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-man-who-came-to-dinner/"

@@ -5,6 +5,7 @@ description = "A photographer determined to complete her exhibit by capturing a 
 
 [taxonomies]
 xmas_genres = ["Romance", "Drama", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/falling-like-snowflakes/"

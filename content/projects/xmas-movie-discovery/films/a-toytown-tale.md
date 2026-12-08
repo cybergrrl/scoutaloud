@@ -5,6 +5,7 @@ description = "Late night in the toy shop. The toymaker goes up to bed, leaving 
 
 [taxonomies]
 xmas_genres = ["Animation", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-toytown-tale/"

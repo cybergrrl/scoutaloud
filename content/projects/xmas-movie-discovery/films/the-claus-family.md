@@ -5,6 +5,7 @@ description = "When his grandfather suddenly falls ill, holiday-hating Jules lea
 
 [taxonomies]
 xmas_genres = ["Family", "Fantasy", "Global"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-claus-family/"

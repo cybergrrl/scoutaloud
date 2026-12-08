@@ -5,6 +5,7 @@ description = "When dog trainer Grace Walker is called to a European palace to t
 
 [taxonomies]
 xmas_genres = ["Romance"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/royal-puppies-for-christmas/"

@@ -5,6 +5,7 @@ description = "Recently divorced Helena is getting anxious about spending christ
 
 [taxonomies]
 xmas_genres = ["Comedy", "Drama", "Global"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/wonderland-2017-1/"

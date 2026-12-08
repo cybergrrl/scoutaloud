@@ -5,6 +5,7 @@ description = "An English clergyman's neglect of his grown children, in his zeal
 
 [taxonomies]
 xmas_genres = ["Drama"]
+xmas_decades = ["1950s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-holly-and-the-ivy/"

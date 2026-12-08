@@ -5,6 +5,7 @@ description = "An up-and-coming attorney risks it all to help defend Santa when 
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Fantasy", "Comedy", "Drama", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-case-for-christmas/"

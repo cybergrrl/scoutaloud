@@ -5,6 +5,7 @@ description = "Every summer, a horde of professional Santas, Mrs. Clauses, and e
 
 [taxonomies]
 xmas_genres = ["Documentary"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/santa-camp/"

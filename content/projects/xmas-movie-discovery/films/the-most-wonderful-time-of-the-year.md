@@ -5,6 +5,7 @@ description = "Five-time Emmy nominee and Golden Globe winner Henry Winkler star
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Drama", "Romance", "Hallmark"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-most-wonderful-time-of-the-year/"

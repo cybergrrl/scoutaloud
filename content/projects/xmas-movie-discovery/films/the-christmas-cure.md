@@ -5,6 +5,7 @@ description = "A doctor returns home for Christmas to find that her father has d
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Drama", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-cure/"

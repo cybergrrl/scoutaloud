@@ -5,6 +5,7 @@ description = "In this true-life twist on a holiday fable, Jeremy Morris brings 
 
 [taxonomies]
 xmas_genres = ["Documentary"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/twas-the-fight-before-christmas/"

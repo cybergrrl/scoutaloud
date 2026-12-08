@@ -5,6 +5,7 @@ description = "Five former friends are abducted and held in a locked mall by a p
 
 [taxonomies]
 xmas_genres = ["Horror", "Thriller"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/hide-seek/"

@@ -5,6 +5,7 @@ description = "Fugitive Chris Hale starts over in a small Midwestern town in Ohi
 
 [taxonomies]
 xmas_genres = ["Drama", "Crime", "Romance"]
+xmas_decades = ["1950s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/walk-softly-stranger/"

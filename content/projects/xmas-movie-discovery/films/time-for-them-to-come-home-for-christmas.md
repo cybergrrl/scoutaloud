@@ -5,6 +5,7 @@ description = "During the holidays, a woman with amnesia catches a ride with her
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance", "Drama", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/time-for-them-to-come-home-for-christmas/"

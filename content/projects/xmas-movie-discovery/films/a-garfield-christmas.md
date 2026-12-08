@@ -5,6 +5,7 @@ description = "Garfield, Jon and Odie go to Jon's family farm for Christmas, whe
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "Comedy", "TV Movie"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-garfield-christmas/"

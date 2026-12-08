@@ -5,6 +5,7 @@ description = "Two separate stories mesh - in the first, a young music teacher, 
 
 [taxonomies]
 xmas_genres = ["Drama", "TV Movie"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-shoes/"

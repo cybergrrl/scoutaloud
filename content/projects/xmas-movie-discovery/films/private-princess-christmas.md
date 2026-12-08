@@ -5,6 +5,7 @@ description = "Princess Violet of Wingravia must complete a tough leadership boo
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/private-princess-christmas/"

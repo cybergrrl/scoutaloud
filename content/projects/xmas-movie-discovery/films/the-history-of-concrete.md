@@ -5,6 +5,7 @@ description = "After attending a workshop on how to write and sell a Hallmark mo
 
 [taxonomies]
 xmas_genres = ["Documentary", "Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-history-of-concrete/"

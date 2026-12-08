@@ -5,6 +5,7 @@ description = "A cavalcade of English life from New Year's Eve 1899 until 1933 i
 
 [taxonomies]
 xmas_genres = ["Drama", "War", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/cavalcade/"

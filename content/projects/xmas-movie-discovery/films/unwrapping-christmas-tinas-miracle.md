@@ -5,6 +5,7 @@ description = "Tina Mitchell, a successful business owner, meets a charming guy,
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/unwrapping-christmas-tinas-miracle/"

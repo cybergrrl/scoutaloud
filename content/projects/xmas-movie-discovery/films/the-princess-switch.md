@@ -5,6 +5,7 @@ description = "When a down-to-earth Chicago baker and a soon-to-be princess disc
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "Royal Christmas"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-princess-switch/"

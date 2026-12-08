@@ -5,6 +5,7 @@ description = "When a New England Christmas decorating competition searches for 
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/its-beginning-to-look-a-lot-like-christmas/"

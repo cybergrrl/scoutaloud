@@ -5,6 +5,7 @@ description = "Coming home from the holidays is something most families cherish.
 
 [taxonomies]
 xmas_genres = ["Drama", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/coming-home-for-christmas-2021/"

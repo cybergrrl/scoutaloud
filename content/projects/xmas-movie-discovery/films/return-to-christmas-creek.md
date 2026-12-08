@@ -5,6 +5,7 @@ description = "As Christmas approaches, Amelia Hughes, a career-focused Chicago 
 
 [taxonomies]
 xmas_genres = ["Romance", "Family", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/return-to-christmas-creek/"

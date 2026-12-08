@@ -5,6 +5,7 @@ description = "With Christmas approaching, a struggling single mom finds herself
 
 [taxonomies]
 xmas_genres = ["Romance", "Family", "Drama", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-at-cartwrights/"

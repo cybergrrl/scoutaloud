@@ -5,6 +5,7 @@ description = "Amy, the young, friendless daughter of Oliver and Alice Reed, bef
 
 [taxonomies]
 xmas_genres = ["Fantasy", "Drama", "Horror"]
+xmas_decades = ["1940s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-curse-of-the-cat-people/"

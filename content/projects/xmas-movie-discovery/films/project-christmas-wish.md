@@ -5,6 +5,7 @@ description = "For years Lucy has played Santa to her small town’s community b
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Family", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/project-christmas-wish/"

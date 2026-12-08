@@ -5,6 +5,7 @@ description = "When Joan’s son’s wedding planner unexpectedly quits, she mus
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/meet-me-at-christmas/"

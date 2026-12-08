@@ -5,6 +5,7 @@ description = "One year after his heroics in Los Angeles, John McClane is an off
 
 [taxonomies]
 xmas_genres = ["Action", "Thriller"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/die-hard-2/"

@@ -5,6 +5,7 @@ description = "This Christmas film, created as a special for television broadcas
 
 [taxonomies]
 xmas_genres = ["Animation", "Family"]
+xmas_decades = ["1950s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-spirit-of-christmas-1953/"

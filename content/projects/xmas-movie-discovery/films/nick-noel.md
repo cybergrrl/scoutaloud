@@ -5,6 +5,7 @@ description = "A singer and her dog move next door to a widowed father, his litt
 
 [taxonomies]
 xmas_genres = ["Animation", "Adventure", "Family"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/nick-noel/"

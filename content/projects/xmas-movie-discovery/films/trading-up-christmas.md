@@ -5,6 +5,7 @@ description = "Michelle, a dreamer determined to help her sister, embarks on a j
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/trading-up-christmas/"

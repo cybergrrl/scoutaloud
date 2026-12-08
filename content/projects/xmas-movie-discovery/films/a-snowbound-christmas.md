@@ -5,6 +5,7 @@ description = "A high-powered city lawyer's perfectly planned Christmas and life
 
 [taxonomies]
 xmas_genres = ["Family", "Romance"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-snowbound-christmas/"

@@ -5,6 +5,7 @@ description = "Kristin, a cynical 34-year-old, drinks a mysterious champagne on 
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Family", "Fantasy"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/kristins-christmas-past/"

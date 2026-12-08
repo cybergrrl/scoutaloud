@@ -5,6 +5,7 @@ description = "A young girl wishes Christmas was over for good, and her wish is 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Drama", "Global"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/worlds-first-christmas/"

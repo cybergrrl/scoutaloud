@@ -5,6 +5,7 @@ description = "Becca and Robby are a married couple having a hard time connectin
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/we-wish-you-a-married-christmas/"

@@ -5,6 +5,7 @@ description = "Dr. Blake runs a TV show called \"Independent Thinkers\", which i
 
 [taxonomies]
 xmas_genres = ["Horror", "Science Fiction"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-brain/"

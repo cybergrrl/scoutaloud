@@ -5,6 +5,7 @@ description = "Pooh is so busy gathering up his friends' wish lists for Santa th
 
 [taxonomies]
 xmas_genres = ["Animation", "Family"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/winnie-the-pooh-christmas-too/"

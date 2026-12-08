@@ -5,6 +5,7 @@ description = "A man calling himself Saint Nick crashes a Christmas party to tel
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-fright-before-christmas-2020/"

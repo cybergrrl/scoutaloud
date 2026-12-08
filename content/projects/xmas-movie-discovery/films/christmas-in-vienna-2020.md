@@ -5,6 +5,7 @@ description = "Jess, a concert violinist whose heart just isn’t in it anymore,
 
 [taxonomies]
 xmas_genres = ["Romance", "Drama", "TV Movie", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-in-vienna-2020/"

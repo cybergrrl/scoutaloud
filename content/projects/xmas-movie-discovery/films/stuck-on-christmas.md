@@ -5,6 +5,7 @@ description = "It's Christmas Eve in a small mountain train station and no train
 
 [taxonomies]
 xmas_genres = ["Comedy", "Global"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/stuck-on-christmas/"

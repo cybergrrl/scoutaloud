@@ -5,6 +5,7 @@ description = "When Amber spends the holidays with her Aunt Dora and helps plan 
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-family-christmas-gift/"

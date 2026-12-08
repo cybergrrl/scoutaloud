@@ -5,6 +5,7 @@ description = "High-tech robots equipped with state-of-the-art security devices 
 
 [taxonomies]
 xmas_genres = ["Horror", "Science Fiction"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/chopping-mall/"

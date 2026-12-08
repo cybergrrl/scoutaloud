@@ -5,6 +5,7 @@ description = "A workaholic television producer receives a visit from her recent
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-nashville-christmas-carol/"

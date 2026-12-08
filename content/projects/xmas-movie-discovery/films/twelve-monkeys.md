@@ -5,6 +5,7 @@ description = "In the year 2035, convict James Cole reluctantly volunteers to be
 
 [taxonomies]
 xmas_genres = ["Science Fiction", "Thriller", "Mystery"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/twelve-monkeys/"

@@ -5,6 +5,7 @@ description = "Eric Randall, an author of bachelor lifestyle books, is left in c
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-next-door/"

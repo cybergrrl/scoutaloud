@@ -5,6 +5,7 @@ description = "Having already faced the Great White Pine in TREES, Ranger Cody i
 
 [taxonomies]
 xmas_genres = ["Horror", "Comedy"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/trees-2-the-root-of-all-evil/"

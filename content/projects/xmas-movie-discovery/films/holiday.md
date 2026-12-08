@@ -5,6 +5,7 @@ description = "Johnny Case, a freethinking financier, has finally found the girl
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance", "Drama", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/holiday/"

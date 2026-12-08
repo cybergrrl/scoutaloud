@@ -5,6 +5,7 @@ description = "When Anna offers a stranded mother and son shelter in a blizzard,
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/one-royal-holiday/"

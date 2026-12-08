@@ -5,6 +5,7 @@ description = "Year three at Hogwarts means new fun and new challenges as Harry 
 
 [taxonomies]
 xmas_genres = ["Adventure", "Fantasy"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/harry-potter-and-the-prisoner-of-azkaban/"

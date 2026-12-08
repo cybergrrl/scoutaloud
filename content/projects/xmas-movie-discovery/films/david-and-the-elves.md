@@ -5,6 +5,7 @@ description = "Christmas is drawing near, but it’s not a happy time for David.
 
 [taxonomies]
 xmas_genres = ["Family", "Fantasy", "Comedy", "Global"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/david-and-the-elves/"

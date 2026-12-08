@@ -5,6 +5,7 @@ description = "Kevin just wants a normal Christmas with his son and ex-wife’s 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Family", "Fantasy", "TV Movie"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-do-over/"

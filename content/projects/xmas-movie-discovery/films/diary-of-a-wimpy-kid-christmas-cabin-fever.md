@@ -5,6 +5,7 @@ description = "A hilarious and heartfelt holiday tale centered around everyone's
 
 [taxonomies]
 xmas_genres = ["Animation", "Comedy", "Family"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/diary-of-a-wimpy-kid-christmas-cabin-fever/"

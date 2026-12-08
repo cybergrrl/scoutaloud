@@ -5,6 +5,7 @@ description = "After his father's death, a young boy finds solace in action movi
 
 [taxonomies]
 xmas_genres = ["Fantasy", "Action", "Comedy"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/last-action-hero/"

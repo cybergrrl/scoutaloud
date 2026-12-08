@@ -5,6 +5,7 @@ description = "Five disparate kids snowed in at the airport on Christmas Eve lea
 
 [taxonomies]
 xmas_genres = ["Family", "Comedy"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/unaccompanied-minors/"

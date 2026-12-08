@@ -5,6 +5,7 @@ description = "Socialite Letty Lynton is returning to New York, abandoning one-t
 
 [taxonomies]
 xmas_genres = ["Drama", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/letty-lynton/"

@@ -5,6 +5,7 @@ description = "An action figure from a young gay man's Christmas Past comes to l
 
 [taxonomies]
 xmas_genres = ["Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-coming-out/"

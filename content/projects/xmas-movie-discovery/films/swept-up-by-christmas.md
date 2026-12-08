@@ -5,6 +5,7 @@ description = "An antique seller and a cleaner clash over how to downsize a magn
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/swept-up-by-christmas/"

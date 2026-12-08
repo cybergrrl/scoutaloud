@@ -5,6 +5,7 @@ description = "Olivia, the gift wrapping expert at All Wrapped Up, makes a deliv
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/unwrapping-christmas-olivias-reunion/"

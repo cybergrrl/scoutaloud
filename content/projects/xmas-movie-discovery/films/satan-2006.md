@@ -5,6 +5,7 @@ description = "A group of young people leave a disco and bump into a shepherd wh
 
 [taxonomies]
 xmas_genres = ["Comedy", "Horror", "Thriller"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/satan-2006/"

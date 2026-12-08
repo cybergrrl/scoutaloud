@@ -5,6 +5,7 @@ description = "Newly engaged Asha Singh and Jake O'Brien are excited to spend Ch
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "Family", "TV Movie", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-with-the-singhs/"

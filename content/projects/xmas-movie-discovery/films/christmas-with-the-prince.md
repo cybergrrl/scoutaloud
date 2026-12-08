@@ -5,6 +5,7 @@ description = "A turn of events finds a fashion designer spending her Christmas 
 
 [taxonomies]
 xmas_genres = ["Adventure", "Royal Christmas"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-with-the-prince/"

@@ -5,6 +5,7 @@ description = "Don't trust Santa Clause - he is a serial killer."
 
 [taxonomies]
 xmas_genres = ["Thriller"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-santa-suicides/"

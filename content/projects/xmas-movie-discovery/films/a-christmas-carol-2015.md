@@ -5,6 +5,7 @@ description = "When the miserly Ebeneezer Scrooge receives ghostly visitations o
 
 [taxonomies]
 xmas_genres = ["Music", "Drama", "Fantasy", "A Christmas Carol", "Musical"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-christmas-carol-2015/"

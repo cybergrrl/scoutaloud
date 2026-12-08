@@ -5,6 +5,7 @@ description = "On Christmas Eve, an Icelandic family comes face to face with the
 
 [taxonomies]
 xmas_genres = ["Horror", "Adventure"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/krampuss/"

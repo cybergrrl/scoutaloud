@@ -5,6 +5,7 @@ description = "Stuck at home with his bedridden Grandma, Saul plans to kill hims
 
 [taxonomies]
 xmas_genres = ["Comedy", "Drama", "Horror", "Thriller"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/sincerely-saul/"

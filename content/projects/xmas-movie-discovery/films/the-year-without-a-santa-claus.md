@@ -5,6 +5,7 @@ description = "Feeling forgotten by the children of the world, old St. Nick deci
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "TV Movie", "Fantasy", "Musical"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-year-without-a-santa-claus/"

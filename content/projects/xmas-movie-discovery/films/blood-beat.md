@@ -5,6 +5,7 @@ description = "Sarah and her boyfriend have decided to spend Christmas at his ho
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/blood-beat/"

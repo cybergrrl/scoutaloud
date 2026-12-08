@@ -5,6 +5,7 @@ description = "Damien Thorn is dead, but his prophecy is reborn in a mysterious 
 
 [taxonomies]
 xmas_genres = ["Horror", "Mystery", "Thriller", "TV Movie"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/omen-iv-the-awakening/"

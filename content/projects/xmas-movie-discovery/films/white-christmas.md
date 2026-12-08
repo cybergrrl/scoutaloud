@@ -5,6 +5,7 @@ description = "Two talented song-and-dance men team up after the war to become o
 
 [taxonomies]
 xmas_genres = ["Comedy", "Music", "Romance", "Musical", "Oldies"]
+xmas_decades = ["1950s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/white-christmas/"

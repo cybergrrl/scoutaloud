@@ -5,6 +5,7 @@ description = "When a small town single mom falls for her ex-husband's beautiful
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "Drama", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-holiday-i-do/"

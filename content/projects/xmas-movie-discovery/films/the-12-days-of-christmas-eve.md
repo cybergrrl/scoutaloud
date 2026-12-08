@@ -5,6 +5,7 @@ description = "When Brian Conway, a successful businessman whose family relation
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Fantasy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-12-days-of-christmas-eve/"

@@ -5,6 +5,7 @@ description = "Paralyzed at a young age, Jing is a kind piano teacher who leads 
 
 [taxonomies]
 xmas_genres = ["Drama", "Global"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-rose/"

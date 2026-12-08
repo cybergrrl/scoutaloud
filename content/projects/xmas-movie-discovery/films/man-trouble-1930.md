@@ -5,6 +5,7 @@ description = "A hard-boiled nightclub owner saves a beautiful young girl from d
 
 [taxonomies]
 xmas_genres = ["Romance", "Crime", "Drama", "Music", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/man-trouble-1930/"

@@ -5,6 +5,7 @@ description = "Paxton, an amateur archeologist, travels to the town of Seaburgh 
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Horror", "Drama"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-warning-to-the-curious/"

@@ -5,6 +5,7 @@ description = "At the time of the Greek junta, in an isolated army camp, a lieut
 
 [taxonomies]
 xmas_genres = ["Drama", "Romance", "Global"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-tango/"

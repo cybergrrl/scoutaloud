@@ -5,6 +5,7 @@ description = "The film centers on Gino, whose traditional Italian family Christ
 
 [taxonomies]
 xmas_genres = ["Horror", "Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/unholy-night-2026/"

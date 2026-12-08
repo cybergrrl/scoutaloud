@@ -5,6 +5,7 @@ description = "Each Christmas Eve, the Ghost of Christmas Present selects one da
 
 [taxonomies]
 xmas_genres = ["Comedy", "A Christmas Carol", "Musical"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/spirited/"

@@ -5,6 +5,7 @@ description = "The daughter of Santa Claus vows to transform a single father and
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Family", "Comedy", "Fantasy"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/once-upon-a-christmas/"

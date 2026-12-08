@@ -5,6 +5,7 @@ description = "The origins of Kwanzaa and the seven principles upon which the pa
 
 [taxonomies]
 xmas_genres = ["Documentary"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-black-candle-2008/"

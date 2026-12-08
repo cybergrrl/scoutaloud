@@ -5,6 +5,7 @@ description = "Christmas brings the ultimate gift to Aldovia: a royal baby. But 
 
 [taxonomies]
 xmas_genres = ["Romance", "Family", "TV Movie", "Royal Christmas"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-christmas-prince-the-royal-baby/"

@@ -5,6 +5,7 @@ description = "A cat lover (Lana Turner) kills her husband, blackmails her lover
 
 [taxonomies]
 xmas_genres = ["Horror", "Drama", "Thriller"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/persecution-1974/"

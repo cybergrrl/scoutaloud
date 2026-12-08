@@ -5,6 +5,7 @@ description = "11-year-old Lisa has no time for toys; she's too busy taking care
 
 [taxonomies]
 xmas_genres = ["Family", "Fantasy", "TV Movie", "Adventure", "Musical"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/babes-in-toyland-1986/"

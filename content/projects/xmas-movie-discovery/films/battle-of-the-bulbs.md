@@ -5,6 +5,7 @@ description = "Bob and Stu are former best friends who still hold a grudge from 
 
 [taxonomies]
 xmas_genres = ["Drama", "Comedy", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/battle-of-the-bulbs/"

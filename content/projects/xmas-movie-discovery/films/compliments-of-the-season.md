@@ -5,6 +5,7 @@ description = "On Christmas Eve, a former thief, recently released from prison, 
 
 [taxonomies]
 xmas_genres = ["Drama", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/compliments-of-the-season/"

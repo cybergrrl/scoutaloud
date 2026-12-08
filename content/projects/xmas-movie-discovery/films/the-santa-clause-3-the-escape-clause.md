@@ -5,6 +5,7 @@ description = "Now that Santa and Mrs. Claus have the North Pole running smoothl
 
 [taxonomies]
 xmas_genres = ["Comedy", "Family", "Adventure"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-santa-clause-3-the-escape-clause/"

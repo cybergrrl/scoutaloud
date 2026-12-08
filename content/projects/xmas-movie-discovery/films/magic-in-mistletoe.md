@@ -5,6 +5,7 @@ description = "Successful yet recluse author Harrington returns to his hometown 
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Drama", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/magic-in-mistletoe/"

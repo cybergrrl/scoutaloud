@@ -5,6 +5,7 @@ description = "JoBeth is an 11-year-old girl who gets bullied at school. Despera
 
 [taxonomies]
 xmas_genres = ["Comedy", "Drama"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/coming-to-town/"

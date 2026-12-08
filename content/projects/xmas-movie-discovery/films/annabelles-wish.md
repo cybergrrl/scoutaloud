@@ -5,6 +5,7 @@ description = "Annabelle - a calf who has a special wish for Christmas - wants t
 
 [taxonomies]
 xmas_genres = ["Family", "Animation", "Music", "Adventure"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/annabelles-wish/"

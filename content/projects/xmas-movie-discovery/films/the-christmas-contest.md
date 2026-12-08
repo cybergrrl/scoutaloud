@@ -5,6 +5,7 @@ description = "Exes Lara and Ben compete in a Christmas contest to win money for
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Drama", "Comedy", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-contest/"

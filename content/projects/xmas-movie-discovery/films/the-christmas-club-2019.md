@@ -5,6 +5,7 @@ description = "Two busy strangers meet when they help an elderly woman find her 
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-club-2019/"

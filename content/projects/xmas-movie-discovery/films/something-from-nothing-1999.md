@@ -5,6 +5,7 @@ description = "A holiday special based on Phoebe Gilman's award-winning book, th
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "Hanukkah"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/something-from-nothing-1999/"

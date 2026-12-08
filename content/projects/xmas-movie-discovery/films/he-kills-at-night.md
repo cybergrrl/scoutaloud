@@ -5,6 +5,7 @@ description = "It’s Christmas Eve and Fern is driving home for the holiday. Bu
 
 [taxonomies]
 xmas_genres = ["Horror", "Thriller", "Crime"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/he-kills-at-night/"

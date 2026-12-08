@@ -5,6 +5,7 @@ description = "During Christmas, in the winter sky are shining magic stars and m
 
 [taxonomies]
 xmas_genres = ["Romance", "Drama", "Global"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-miracle-2000/"

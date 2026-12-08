@@ -5,6 +5,7 @@ description = "A bookish husband tries to win back the affections of his horse-b
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance", "Oldies"]
+xmas_decades = ["1940s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-bride-wore-boots/"

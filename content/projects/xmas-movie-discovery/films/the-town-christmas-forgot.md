@@ -5,6 +5,7 @@ description = "An urban family that can’t seem to get along gets stranded in a
 
 [taxonomies]
 xmas_genres = ["Comedy", "TV Movie", "Family", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-town-christmas-forgot/"

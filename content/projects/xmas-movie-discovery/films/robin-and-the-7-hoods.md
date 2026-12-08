@@ -5,6 +5,7 @@ description = "Set in Prohibition era Chicago, bootlegger Robbo and his cronies 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Crime"]
+xmas_decades = ["1960s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/robin-and-the-7-hoods/"

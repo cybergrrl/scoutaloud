@@ -5,6 +5,7 @@ description = "On Christmas Eve, a relentlessly cheerful woman escapes from the 
 
 [taxonomies]
 xmas_genres = ["Fantasy", "Comedy", "Drama"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/reckless-1995/"

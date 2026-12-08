@@ -5,6 +5,7 @@ description = "The film \"Christmas Stories\" consists of two short stories, the
 
 [taxonomies]
 xmas_genres = ["Family"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-stories/"

@@ -5,6 +5,7 @@ description = "On a snowy Christmas Eve, former mild-mannered college student Ca
 
 [taxonomies]
 xmas_genres = ["Comedy", "Action", "Horror"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/killer-raccoons-2-dark-christmas-in-the-dark/"

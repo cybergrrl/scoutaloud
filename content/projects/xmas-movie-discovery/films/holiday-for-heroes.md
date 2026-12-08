@@ -5,6 +5,7 @@ description = "A woman and a soldier exchange letters for a year before their wo
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/holiday-for-heroes/"

@@ -5,6 +5,7 @@ description = "The inspirational tale of Chippey, the young scout elf who is ass
 
 [taxonomies]
 xmas_genres = ["Family", "Fantasy", "Science Fiction", "Animation"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/an-elfs-story/"

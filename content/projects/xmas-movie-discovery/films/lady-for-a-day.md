@@ -5,6 +5,7 @@ description = "Apple Annie is an aging New York City fruit seller whose daughter
 
 [taxonomies]
 xmas_genres = ["Comedy", "Drama", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/lady-for-a-day/"

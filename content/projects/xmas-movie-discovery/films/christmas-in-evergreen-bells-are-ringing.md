@@ -5,6 +5,7 @@ description = "As Michelle’s wedding approaches, Hannah steps up to help finis
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-in-evergreen-bells-are-ringing/"

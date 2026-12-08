@@ -5,6 +5,7 @@ description = "When the Italian Premier and his companion find a dead body in hi
 
 [taxonomies]
 xmas_genres = ["Comedy", "Global"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/5-star-christmas/"

@@ -5,6 +5,7 @@ description = "A small suburban town receives a visit from a castaway unfinished
 
 [taxonomies]
 xmas_genres = ["Fantasy", "Drama", "Romance"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/edward-scissorhands/"

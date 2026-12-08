@@ -5,6 +5,7 @@ description = "It is a hot, humid and sticky night. Inés, a woman in her fortie
 
 [taxonomies]
 xmas_genres = ["Comedy", "Drama"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/come-to-my-home-this-christmas/"

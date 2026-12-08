@@ -5,6 +5,7 @@ description = "When Anna Parisi, an unemployed fine arts painter, is unable to m
 
 [taxonomies]
 xmas_genres = ["Family", "TV Movie", "Comedy", "Romance", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/12-gifts-of-christmas/"

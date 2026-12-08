@@ -5,6 +5,7 @@ description = "Erin is planning the town’s Christmas celebration and must win 
 
 [taxonomies]
 xmas_genres = ["Family", "Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-christmas-tree-grows-in-colorado/"

@@ -5,6 +5,7 @@ description = "When their regal matriarch falls ill, the troubled Vuillard famil
 
 [taxonomies]
 xmas_genres = ["Comedy", "Drama", "Global"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-christmas-tale/"

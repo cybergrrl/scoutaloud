@@ -5,6 +5,7 @@ description = "For the first time in 5 years, Gary decides to break his traditio
 
 [taxonomies]
 xmas_genres = ["Romance", "Drama", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/some-kind-of-christmas/"

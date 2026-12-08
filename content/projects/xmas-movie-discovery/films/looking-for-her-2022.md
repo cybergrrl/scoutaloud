@@ -5,6 +5,7 @@ description = "Taylor is headed home for the holidays and her family is finally 
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "Drama", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/looking-for-her-2022/"

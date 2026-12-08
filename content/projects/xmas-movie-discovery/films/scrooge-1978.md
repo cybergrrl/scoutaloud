@@ -5,6 +5,7 @@ description = "On Christmas Eve, an old miser named Ebenezer Scrooge is visited 
 
 [taxonomies]
 xmas_genres = ["A Christmas Carol"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/scrooge-1978/"

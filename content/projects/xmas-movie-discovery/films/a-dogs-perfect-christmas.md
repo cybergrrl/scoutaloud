@@ -5,6 +5,7 @@ description = "When a medical emergency pulls the Goss family apart, determined 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Drama"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-dogs-perfect-christmas/"

@@ -5,6 +5,7 @@ description = "In early 19th century England, ambitious and ruthless orphan Rebe
 
 [taxonomies]
 xmas_genres = ["Drama", "Romance", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/vanity-fair-1932/"

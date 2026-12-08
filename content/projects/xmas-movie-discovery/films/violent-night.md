@@ -5,6 +5,7 @@ description = "When a team of mercenaries breaks into a wealthy family compound 
 
 [taxonomies]
 xmas_genres = ["Action", "Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/violent-night/"

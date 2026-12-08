@@ -5,6 +5,7 @@ description = "Charity, an ambitious reporter, learns the true meaning of Christ
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Comedy", "Drama"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-unwrapped/"

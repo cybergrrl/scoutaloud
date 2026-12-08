@@ -5,6 +5,7 @@ description = "Kris Kringle, seemingly the embodiment of Santa Claus, is asked t
 
 [taxonomies]
 xmas_genres = ["Comedy", "Drama", "Family", "Oldies"]
+xmas_decades = ["1940s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/miracle-on-34th-street/"

@@ -5,6 +5,7 @@ description = "Emily Church joins her sister Zoe and Zoe’s longtime boyfriend 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/snow-globe-town/"

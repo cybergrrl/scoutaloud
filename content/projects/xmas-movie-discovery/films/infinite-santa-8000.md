@@ -5,6 +5,7 @@ description = "A thousand years ago the world completely collapsed. War, famine,
 
 [taxonomies]
 xmas_genres = ["Comedy", "Action", "Animation", "Horror"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/infinite-santa-8000/"

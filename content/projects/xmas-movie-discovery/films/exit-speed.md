@@ -5,6 +5,7 @@ description = "On Christmas Eve, ten strangers board a bus traveling across Texa
 
 [taxonomies]
 xmas_genres = ["Action", "Thriller"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/exit-speed/"

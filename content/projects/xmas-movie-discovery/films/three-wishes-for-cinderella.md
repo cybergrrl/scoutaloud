@@ -5,6 +5,7 @@ description = "Popelka, a resourceful and independent young girl, is a servant i
 
 [taxonomies]
 xmas_genres = ["Fantasy", "Family", "Romance"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/three-wishes-for-cinderella/"

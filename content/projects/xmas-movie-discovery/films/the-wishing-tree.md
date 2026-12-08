@@ -5,6 +5,7 @@ description = "A special Christmas tree decorated with handwritten wishes helps 
 
 [taxonomies]
 xmas_genres = ["Comedy", "TV Movie", "Romance", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-wishing-tree/"

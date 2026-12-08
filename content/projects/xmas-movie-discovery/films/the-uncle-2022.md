@@ -5,6 +5,7 @@ description = "Yugoslavia, late 1980s. Parents and son are hastily making the fi
 
 [taxonomies]
 xmas_genres = ["Thriller", "Mystery", "Horror", "Global"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-uncle-2022/"

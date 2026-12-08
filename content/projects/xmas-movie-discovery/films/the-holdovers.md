@@ -5,6 +5,7 @@ description = "A curmudgeonly instructor at a New England prep school is forced 
 
 [taxonomies]
 xmas_genres = ["Drama", "Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-holdovers/"

@@ -5,6 +5,7 @@ description = "Alpha 5, Zordon, and the kids from Angel Grove celebrate Christma
 
 [taxonomies]
 xmas_genres = ["Family"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/mighty-morphin-power-rangers-alphas-magical-christmas/"

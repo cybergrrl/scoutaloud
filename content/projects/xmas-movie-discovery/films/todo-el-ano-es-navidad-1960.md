@@ -5,6 +5,7 @@ description = "A celestial envoy comes to Earth to help solve some small conflic
 
 [taxonomies]
 xmas_genres = ["Comedy", "Fantasy", "Global"]
+xmas_decades = ["1960s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/todo-el-ano-es-navidad-1960/"

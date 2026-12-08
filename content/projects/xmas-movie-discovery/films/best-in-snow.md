@@ -5,6 +5,7 @@ description = "A festive holiday special, hosted by Tituss Burgess, featuring te
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Family"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/best-in-snow/"

@@ -5,6 +5,7 @@ description = "On the eve of Christmas, Sheriff Rick Langston has lost his holid
 
 [taxonomies]
 xmas_genres = ["Family", "Comedy", "Drama"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/small-town-santa/"

@@ -5,6 +5,7 @@ description = "In a beautiful mountain village, Santa and his trusty mule sideki
 
 [taxonomies]
 xmas_genres = ["Animation", "Family"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/mule-tide-christmas/"

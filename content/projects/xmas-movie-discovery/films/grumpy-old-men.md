@@ -5,6 +5,7 @@ description = "For decades, next-door neighbors and former friends John and Max 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/grumpy-old-men/"

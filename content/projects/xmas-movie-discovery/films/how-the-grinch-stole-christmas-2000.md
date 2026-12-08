@@ -5,6 +5,7 @@ description = "The Grinch decides to rob Whoville of Christmas - but a dash of k
 
 [taxonomies]
 xmas_genres = ["Family", "Comedy", "Fantasy", "Musical"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/how-the-grinch-stole-christmas-2000/"

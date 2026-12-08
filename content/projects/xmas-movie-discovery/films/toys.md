@@ -5,6 +5,7 @@ description = "Leslie Zevo is a fun-loving inventor who must save his late fathe
 
 [taxonomies]
 xmas_genres = ["Comedy", "Science Fiction", "Fantasy"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/toys/"

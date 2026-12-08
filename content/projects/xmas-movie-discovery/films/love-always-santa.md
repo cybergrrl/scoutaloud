@@ -5,6 +5,7 @@ description = "After losing her husband Bradley three years ago on Christmas Day
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/love-always-santa/"

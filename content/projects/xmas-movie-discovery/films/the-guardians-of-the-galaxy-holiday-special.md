@@ -5,6 +5,7 @@ description = "On a mission to make Christmas unforgettable for Quill, the Guard
 
 [taxonomies]
 xmas_genres = ["Comedy", "Science Fiction", "Adventure"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-guardians-of-the-galaxy-holiday-special/"

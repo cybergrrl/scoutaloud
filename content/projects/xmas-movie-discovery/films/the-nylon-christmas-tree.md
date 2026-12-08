@@ -5,6 +5,7 @@ description = "A group of people who happen to be on the same bus try to get hom
 
 [taxonomies]
 xmas_genres = ["Comedy", "Drama", "Global"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-nylon-christmas-tree/"

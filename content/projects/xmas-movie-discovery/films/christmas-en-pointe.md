@@ -5,6 +5,7 @@ description = "Years after breaking off their engagement, a small-town dance tea
 
 [taxonomies]
 xmas_genres = ["Romance"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-en-pointe/"

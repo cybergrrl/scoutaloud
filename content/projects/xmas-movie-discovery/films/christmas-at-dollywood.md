@@ -5,6 +5,7 @@ description = "Event planner Rachel lands her biggest job yet – Dollywood's 30
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-at-dollywood/"

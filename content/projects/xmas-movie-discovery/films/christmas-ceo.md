@@ -5,6 +5,7 @@ description = "A small toy company CEO gets a once in a lifetime offer to merge 
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-ceo/"

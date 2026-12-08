@@ -5,6 +5,7 @@ description = "Terminal Island, New York: 2020. Overcrowding in the US penal sys
 
 [taxonomies]
 xmas_genres = ["Action", "Thriller", "Science Fiction"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/death-race/"

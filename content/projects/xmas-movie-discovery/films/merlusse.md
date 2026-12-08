@@ -5,6 +5,7 @@ description = "\"Merlusse\" is French schoolboy slang for codfish, and M. Blanch
 
 [taxonomies]
 xmas_genres = ["Drama", "Comedy"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/merlusse/"

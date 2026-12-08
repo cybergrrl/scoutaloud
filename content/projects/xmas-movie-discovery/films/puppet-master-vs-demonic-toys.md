@@ -5,6 +5,7 @@ description = "A group of toymakers seek to use Andre Toulon's formula, now in t
 
 [taxonomies]
 xmas_genres = ["Horror", "Comedy", "TV Movie"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/puppet-master-vs-demonic-toys/"

@@ -5,6 +5,7 @@ description = "A romantic Christmas dinner for two turns into a bloody mess when
 
 [taxonomies]
 xmas_genres = ["Comedy", "Horror"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/last-christmas-wish/"

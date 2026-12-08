@@ -5,6 +5,7 @@ description = "Mia, an accountant at All Wrapped Up, is stunned when local celeb
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/unwrapping-christmas-mias-prince/"

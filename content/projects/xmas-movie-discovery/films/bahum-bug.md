@@ -5,6 +5,7 @@ description = "When bad guy Bahum Bug steals the Naughty-or-Nice list, Santa's l
 
 [taxonomies]
 xmas_genres = ["Family", "Animation"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/bahum-bug/"

@@ -5,6 +5,7 @@ description = "Two sisters reunite in Lapland for Christmas, but chaos erupts wh
 
 [taxonomies]
 xmas_genres = ["Comedy", "Family"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/laponia/"

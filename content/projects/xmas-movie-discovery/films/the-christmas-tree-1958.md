@@ -5,6 +5,7 @@ description = "The Christmas Tree is a 1958 Hallmark Hall of Fame made-for-telev
 
 [taxonomies]
 xmas_genres = ["Drama"]
+xmas_decades = ["1950s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-tree-1958/"

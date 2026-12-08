@@ -5,6 +5,7 @@ description = "An overlooked middle child finds himself in the unexpected spotli
 
 [taxonomies]
 xmas_genres = ["Fantasy", "Family", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/petes-christmas/"

@@ -5,6 +5,7 @@ description = "Four \"It-girls\" celebrate the 5th of December on the countrysid
 
 [taxonomies]
 xmas_genres = []
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/4-models-for-the-devil/"

@@ -5,6 +5,7 @@ description = "On Christmas Eve, Mya tells chilling tales of Jack Frost, The Gin
 
 [taxonomies]
 xmas_genres = ["Horror", "TV Movie", "Fantasy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/twas-the-night-2023/"

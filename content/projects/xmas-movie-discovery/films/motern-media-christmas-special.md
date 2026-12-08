@@ -5,6 +5,7 @@ description = "The Christmas special you've been looking for is here! MattFarley
 
 [taxonomies]
 xmas_genres = ["Comedy", "Music"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/motern-media-christmas-special/"

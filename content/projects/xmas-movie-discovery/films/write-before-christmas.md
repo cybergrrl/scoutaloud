@@ -5,6 +5,7 @@ description = "A recently single Jessica sends Christmas cards to people who hav
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/write-before-christmas/"

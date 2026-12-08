@@ -5,6 +5,7 @@ description = "The story of a suburban family that finds themselves barricaded i
 
 [taxonomies]
 xmas_genres = ["Comedy", "Horror"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/santa-claus-versus-the-zombies/"

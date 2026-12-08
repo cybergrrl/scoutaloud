@@ -5,6 +5,7 @@ description = "A young woman uses her body and her sexuality to help her climb t
 
 [taxonomies]
 xmas_genres = ["Drama", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/baby-face/"

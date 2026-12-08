@@ -5,6 +5,7 @@ description = "After leaving their company Christmas Party together, David Hargr
 
 [taxonomies]
 xmas_genres = ["Horror", "Thriller"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/atm/"

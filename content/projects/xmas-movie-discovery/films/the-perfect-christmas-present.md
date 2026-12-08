@@ -5,6 +5,7 @@ description = "Tom Jacobs is Mr Christmas! He's built an entire business around 
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-perfect-christmas-present/"

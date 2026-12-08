@@ -5,6 +5,7 @@ description = "Mame Dennis, a progressive and independent woman of the 1920s, is
 
 [taxonomies]
 xmas_genres = ["Comedy", "Drama", "Oldies"]
+xmas_decades = ["1950s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/auntie-mame/"

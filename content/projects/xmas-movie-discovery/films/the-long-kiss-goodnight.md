@@ -5,6 +5,7 @@ description = "Samantha Caine is a small-town schoolteacher and mom with no memo
 
 [taxonomies]
 xmas_genres = ["Crime", "Action", "Mystery", "Thriller"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-long-kiss-goodnight/"

@@ -5,6 +5,7 @@ description = "When Penny Proud’s rant about Wizmas and the commercialization 
 
 [taxonomies]
 xmas_genres = ["Animation", "Comedy", "Music", "TV Movie"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-proud-family-wizmas/"

@@ -5,6 +5,7 @@ description = "Sophie Bennett begins a new holiday tradition of spending every h
 
 [taxonomies]
 xmas_genres = ["Drama", "TV Movie", "Romance", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-at-holly-lodge/"

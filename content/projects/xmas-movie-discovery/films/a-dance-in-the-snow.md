@@ -5,6 +5,7 @@ description = "Melanie’s autistic daughter Jenny, a high school senior, plans 
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Drama", "Comedy", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-dance-in-the-snow/"

@@ -5,6 +5,7 @@ description = "After Nell’s family cancels holiday plans at the last minute, s
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Comedy", "Drama", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/single-on-the-25th/"

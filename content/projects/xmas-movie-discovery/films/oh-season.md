@@ -5,6 +5,7 @@ description = "Felix McCoy is a young boy grappling with the loss of his mother,
 
 [taxonomies]
 xmas_genres = ["Comedy", "Drama", "Music"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/oh-season/"

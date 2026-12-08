@@ -5,6 +5,7 @@ description = "Alfred Carlton Gilbert invented the Erector Set and is trying to 
 
 [taxonomies]
 xmas_genres = ["Drama", "TV Movie"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-man-who-saved-christmas/"

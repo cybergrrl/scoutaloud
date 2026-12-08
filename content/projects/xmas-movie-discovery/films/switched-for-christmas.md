@@ -5,6 +5,7 @@ description = "Identical twins Kate and Chris Lockhart plot to be the other sist
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Drama", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/switched-for-christmas/"

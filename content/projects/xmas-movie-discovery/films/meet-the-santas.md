@@ -5,6 +5,7 @@ description = "Because she is marrying the man who assumed the mantle of Santa C
 
 [taxonomies]
 xmas_genres = ["Family", "Comedy", "Fantasy", "TV Movie", "Hallmark"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/meet-the-santas/"

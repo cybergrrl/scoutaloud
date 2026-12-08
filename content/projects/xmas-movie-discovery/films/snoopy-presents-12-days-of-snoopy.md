@@ -5,6 +5,7 @@ description = "Eager to get off Santa's naughty list, Snoopy goes all out to be 
 
 [taxonomies]
 xmas_genres = ["Animation", "Family"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/snoopy-presents-12-days-of-snoopy/"

@@ -5,6 +5,7 @@ description = "Mia, the loyal and hard-working manager of a quaint neighborhood 
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Family", "Drama", "Romance", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/hats-off-to-christmas/"

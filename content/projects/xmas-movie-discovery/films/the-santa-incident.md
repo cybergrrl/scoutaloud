@@ -5,6 +5,7 @@ description = "During a ride on his sleigh Santa is mistaken for an alien in a U
 
 [taxonomies]
 xmas_genres = ["Family", "Comedy", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-santa-incident/"

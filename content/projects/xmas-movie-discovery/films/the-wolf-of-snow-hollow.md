@@ -5,6 +5,7 @@ description = "Terror grips a small mountain town as bodies are discovered after
 
 [taxonomies]
 xmas_genres = ["Horror", "Thriller"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-wolf-of-snow-hollow/"

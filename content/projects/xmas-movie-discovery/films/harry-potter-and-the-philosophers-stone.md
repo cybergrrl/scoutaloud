@@ -5,6 +5,7 @@ description = "Harry Potter has lived under the stairs at his aunt and uncle's h
 
 [taxonomies]
 xmas_genres = ["Adventure", "Fantasy"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/harry-potter-and-the-philosophers-stone/"

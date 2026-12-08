@@ -5,6 +5,7 @@ description = "Ruffus and friends present the classic tale of Scrooge in this or
 
 [taxonomies]
 xmas_genres = ["A Christmas Carol"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/ruffus-the-dogs-christmas-carol/"

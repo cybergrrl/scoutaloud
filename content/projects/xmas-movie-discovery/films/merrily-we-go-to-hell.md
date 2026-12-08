@@ -5,6 +5,7 @@ description = "A drunken newspaperman, Jerry Corbett, is rescued from his alcoho
 
 [taxonomies]
 xmas_genres = ["Comedy", "Drama", "Romance", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/merrily-we-go-to-hell/"

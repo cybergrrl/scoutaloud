@@ -5,6 +5,7 @@ description = "Ron Douglas has no luck in women. After his bride runs away on th
 
 [taxonomies]
 xmas_genres = ["Comedy", "Horror"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/lucky-stiff/"

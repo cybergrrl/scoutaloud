@@ -5,6 +5,7 @@ description = "An amateur production of A Christmas Carol at a retirement home i
 
 [taxonomies]
 xmas_genres = ["Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/merry-christmas-aubrey-flint/"

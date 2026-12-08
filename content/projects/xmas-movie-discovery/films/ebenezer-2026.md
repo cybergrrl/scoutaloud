@@ -5,6 +5,7 @@ description = "An elderly miser embarks on a supernatural journey after visits f
 
 [taxonomies]
 xmas_genres = ["Fantasy", "Comedy", "A Christmas Carol"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/ebenezer-2026/"

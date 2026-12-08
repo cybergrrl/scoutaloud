@@ -5,6 +5,7 @@ description = "Classic holiday tale about a flying reindeer who helps Santa Clau
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "Fantasy"]
+xmas_decades = ["1940s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/rudolph-the-red-nosed-reindeer-1948/"

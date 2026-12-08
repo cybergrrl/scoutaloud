@@ -5,6 +5,7 @@ description = "Carpenter Andersen and Santa Claus makes a deal which saves Chris
 
 [taxonomies]
 xmas_genres = ["Family", "Comedy", "Global"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/santa-swap-merry-christmas-mr-andersen/"

@@ -5,6 +5,7 @@ description = "A man engulfed in the suffocating grip of loss finds his life fra
 
 [taxonomies]
 xmas_genres = ["Horror", "Drama"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/grieve-2023/"

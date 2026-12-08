@@ -5,6 +5,7 @@ description = "Five years after the events of the first film, Christmas is once 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Drama", "TV Movie", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/three-wiser-men-and-a-boy/"

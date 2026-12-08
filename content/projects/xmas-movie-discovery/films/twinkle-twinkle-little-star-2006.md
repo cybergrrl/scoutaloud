@@ -5,6 +5,7 @@ description = "A chamber play taking place around Christmas, where Liv, her brot
 
 [taxonomies]
 xmas_genres = ["Drama", "Global"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/twinkle-twinkle-little-star-2006/"

@@ -5,6 +5,7 @@ description = "This sequel to the popular British comedy sees a new teacher (Dav
 
 [taxonomies]
 xmas_genres = ["Comedy", "Family"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/nativity-2-danger-in-the-manger/"

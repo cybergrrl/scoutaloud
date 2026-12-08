@@ -5,6 +5,7 @@ description = "A writer seeks the identity of the person who helps grant wishes 
 
 [taxonomies]
 xmas_genres = ["Mystery", "TV Movie", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-angel-tree/"

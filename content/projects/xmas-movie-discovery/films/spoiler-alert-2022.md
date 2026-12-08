@@ -5,6 +5,7 @@ description = "Journalist Michael Ausiello embarks on a rollercoaster ride of em
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "Drama", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/spoiler-alert-2022/"

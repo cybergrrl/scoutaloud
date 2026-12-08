@@ -5,6 +5,7 @@ description = "Teenage delinquent Dawn Davenport, incensed after her parents do 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Crime", "Queer"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/female-trouble/"

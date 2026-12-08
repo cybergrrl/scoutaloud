@@ -5,6 +5,7 @@ description = "A once famous actor now performs as Santa Claus in a mall due to 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Drama"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmess/"

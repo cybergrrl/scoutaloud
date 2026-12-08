@@ -5,6 +5,7 @@ description = "It's almost Christmas but these three people are still on the roa
 
 [taxonomies]
 xmas_genres = ["Drama", "Global"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-painting-sellers/"

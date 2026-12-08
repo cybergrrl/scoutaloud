@@ -5,6 +5,7 @@ description = "A resentful older sister fills her brother's head with bizarre ta
 
 [taxonomies]
 xmas_genres = ["Comedy", "Horror"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/night-terrors-2014/"

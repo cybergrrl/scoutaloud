@@ -5,6 +5,7 @@ description = "Hawk, a Native American ex-foster youth, who visits Enid, Oklahom
 
 [taxonomies]
 xmas_genres = ["Family", "Drama"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-one-2026/"

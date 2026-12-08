@@ -5,6 +5,7 @@ description = "In the season of giving, the department took his badge. Criminals
 
 [taxonomies]
 xmas_genres = ["Action", "TV Movie"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-rush/"

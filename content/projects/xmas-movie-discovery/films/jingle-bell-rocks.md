@@ -5,6 +5,7 @@ description = "In JINGLE BELL ROCKS!, director Mitchell Kezin delves into the mi
 
 [taxonomies]
 xmas_genres = ["Documentary"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/jingle-bell-rocks/"

@@ -5,6 +5,7 @@ description = "When a doubting young boy takes an extraordinary train ride to th
 
 [taxonomies]
 xmas_genres = ["Adventure", "Animation", "Family", "Fantasy", "Musical"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-polar-express/"

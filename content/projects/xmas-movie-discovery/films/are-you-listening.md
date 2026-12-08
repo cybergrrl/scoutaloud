@@ -5,6 +5,7 @@ description = "WBLA is on the air, presenting the live music, the sudsy dramas a
 
 [taxonomies]
 xmas_genres = ["Drama", "Crime", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/are-you-listening/"

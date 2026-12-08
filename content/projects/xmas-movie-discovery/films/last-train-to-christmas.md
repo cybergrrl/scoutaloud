@@ -5,6 +5,7 @@ description = "When successful 80s nightclub manager Tony Towers boards a magica
 
 [taxonomies]
 xmas_genres = ["Fantasy", "Drama"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/last-train-to-christmas/"

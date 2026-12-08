@@ -5,6 +5,7 @@ description = "It’s Holiday Season in Reno, and Lieutenant Dangle wishes he’
 
 [taxonomies]
 xmas_genres = ["Comedy", "Fantasy", "Crime", "TV Movie"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/reno-911-its-a-wonderful-heist/"

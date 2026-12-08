@@ -5,6 +5,7 @@ description = "Before the Christmas Eve deadline, Sonny helps Will write a holid
 
 [taxonomies]
 xmas_genres = ["Drama", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/days-of-our-lives-a-very-salem-christmas/"

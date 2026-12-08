@@ -5,6 +5,7 @@ description = "Brought together by community service, Eric and Joy find new purp
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance", "Drama", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-godwink-christmas-miracle-of-love/"

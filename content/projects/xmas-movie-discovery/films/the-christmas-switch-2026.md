@@ -5,6 +5,7 @@ description = "Craving a change of pace, work-hard-play-hard city girl Freddie s
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-switch-2026/"

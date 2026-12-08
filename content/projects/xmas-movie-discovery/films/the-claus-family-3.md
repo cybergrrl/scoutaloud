@@ -5,6 +5,7 @@ description = "When the delivery of presents goes wrong and Grandpa Noël gets i
 
 [taxonomies]
 xmas_genres = ["Family", "Comedy", "Fantasy", "Global"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-claus-family-3/"

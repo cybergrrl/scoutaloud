@@ -5,6 +5,7 @@ description = "Jay Rountree, a young, rising businessman and a son of a wealthy 
 
 [taxonomies]
 xmas_genres = ["Drama", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/party-girl-1930/"

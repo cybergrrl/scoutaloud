@@ -5,6 +5,7 @@ description = "As Christmas draws closer, a group of orphans and their chaperone
 
 [taxonomies]
 xmas_genres = ["Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/when-calls-the-heart-the-greatest-christmas/"

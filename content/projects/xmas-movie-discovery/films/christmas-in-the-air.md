@@ -5,6 +5,7 @@ description = "Lydia, a successful professional organizer, is constantly trying 
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Drama", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-in-the-air/"

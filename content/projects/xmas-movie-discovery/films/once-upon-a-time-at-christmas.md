@@ -5,6 +5,7 @@ description = "In the twelve days leading up to Christmas, the residents of the 
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/once-upon-a-time-at-christmas/"

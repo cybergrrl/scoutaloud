@@ -5,6 +5,7 @@ description = "Grace and Tony are from two separate families who are in the busi
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Drama", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/making-spirits-bright/"

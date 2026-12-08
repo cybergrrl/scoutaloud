@@ -5,6 +5,7 @@ description = "Prince Edmond, to ingratiate himself with his mother, gives him \
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-royal-corgi-christmas/"

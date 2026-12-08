@@ -5,6 +5,7 @@ description = "Feature-length documentary covering the making and cult following
 
 [taxonomies]
 xmas_genres = []
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/slay-bells-ring-again-the-story-of-silent/"

@@ -5,6 +5,7 @@ description = "The Colucci siblings, in an effort to jog the memory of their gra
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Drama", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/our-italian-christmas-memories/"

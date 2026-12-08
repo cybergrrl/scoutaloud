@@ -5,6 +5,7 @@ description = "The made for television movie Munster's Scary Little Christmas, c
 
 [taxonomies]
 xmas_genres = ["Comedy", "Family", "TV Movie", "Horror"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-munsters-scary-little-christmas/"

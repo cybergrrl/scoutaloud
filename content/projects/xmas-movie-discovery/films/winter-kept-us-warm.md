@@ -5,6 +5,7 @@ description = "It is the 1960s at the University of Toronto. Doug is a well-like
 
 [taxonomies]
 xmas_genres = ["Drama"]
+xmas_decades = ["1960s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/winter-kept-us-warm/"

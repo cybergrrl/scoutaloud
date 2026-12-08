@@ -5,6 +5,7 @@ description = "Niko the reindeer joins his father in Santa's Flying Forces, but 
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "Fantasy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/niko-beyond-the-northern-lights/"

@@ -5,6 +5,7 @@ description = "Pierre and Patricia have some friends around for Christmas Eve. B
 
 [taxonomies]
 xmas_genres = ["Thriller"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/silent-night-bloody-night-2014/"

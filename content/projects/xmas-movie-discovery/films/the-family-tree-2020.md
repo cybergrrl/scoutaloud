@@ -5,6 +5,7 @@ description = "An old Panamanian holiday tradition personified as a homeless man
 
 [taxonomies]
 xmas_genres = ["Romance", "Global"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-family-tree-2020/"

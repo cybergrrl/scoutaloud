@@ -5,6 +5,7 @@ description = "Two street-wise Chicago cops have to shake off some rust after re
 
 [taxonomies]
 xmas_genres = ["Comedy", "Crime", "Thriller", "Action"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/running-scared/"

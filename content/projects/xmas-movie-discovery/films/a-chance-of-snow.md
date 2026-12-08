@@ -5,6 +5,7 @@ description = "After signing her divorce papers, a woman heads out to her Minnes
 
 [taxonomies]
 xmas_genres = ["Drama", "TV Movie"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-chance-of-snow/"

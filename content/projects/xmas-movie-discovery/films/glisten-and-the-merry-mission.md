@@ -5,6 +5,7 @@ description = "Follows Marzipan, a young elfling, and her mother Cinnameg, as Ma
 
 [taxonomies]
 xmas_genres = ["Adventure", "Animation", "Family", "Fantasy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/glisten-and-the-merry-mission/"

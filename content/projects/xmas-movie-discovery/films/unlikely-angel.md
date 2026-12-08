@@ -5,6 +5,7 @@ description = "A country singer dies prematurely, but cannot enter heaven until 
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Fantasy", "Comedy"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/unlikely-angel/"

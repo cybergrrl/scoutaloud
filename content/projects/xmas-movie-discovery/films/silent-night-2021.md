@@ -5,6 +5,7 @@ description = "Nell, Simon, and their boy Art are ready to welcome friends and f
 
 [taxonomies]
 xmas_genres = ["Comedy", "Science Fiction", "Horror", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/silent-night-2021/"

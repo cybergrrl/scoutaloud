@@ -5,6 +5,7 @@ description = "Two ex-lovers get snowed in at a regional airport overnight. Inde
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/what-happens-later/"

@@ -5,6 +5,7 @@ description = "When ambitious assistant Lindsay must track down the season’s m
 
 [taxonomies]
 xmas_genres = ["Romance", "Family", "TV Movie"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/love-on-the-christmas-list-2026/"

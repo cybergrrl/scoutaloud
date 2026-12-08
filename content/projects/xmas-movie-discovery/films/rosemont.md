@@ -5,6 +5,7 @@ description = "Four people become trapped in the once-vibrant Rosemont Lodge dur
 
 [taxonomies]
 xmas_genres = ["Drama", "TV Movie"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/rosemont/"

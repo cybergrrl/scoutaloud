@@ -5,6 +5,7 @@ description = "A big city veterinarian rushes home to help her family recover fr
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-christmas-ornament-to-remember/"

@@ -5,6 +5,7 @@ description = "Corrine's holiday season gets an unexpected dose of romance when 
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Family", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/angels-and-ornaments/"

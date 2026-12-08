@@ -5,6 +5,7 @@ description = "Get in the holiday spirit with this cozy, crackling fire."
 
 [taxonomies]
 xmas_genres = ["Comedy", "Horror", "Science Fiction"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/adult-swim-yule-log/"

@@ -5,6 +5,7 @@ description = "Black Beauty is being trained to run in the steeplechase race, up
 
 [taxonomies]
 xmas_genres = ["Drama", "Romance", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/black-beauty-1933/"

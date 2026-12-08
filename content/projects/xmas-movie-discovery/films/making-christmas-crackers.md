@@ -5,6 +5,7 @@ description = "Factory workers make Christmas crackers, a process that is shown 
 
 [taxonomies]
 xmas_genres = ["Documentary"]
+xmas_decades = ["Before 1930"]
 
 [extra]
 film_url = "https://letterboxd.com/film/making-christmas-crackers/"

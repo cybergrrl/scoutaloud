@@ -5,6 +5,7 @@ description = "While recovering in a hospital, war hero Jefferson Jones grows fa
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance", "Oldies"]
+xmas_decades = ["1940s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-in-connecticut/"

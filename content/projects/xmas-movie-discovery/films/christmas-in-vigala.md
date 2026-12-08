@@ -5,6 +5,7 @@ description = "The Christmas of 1905 in Vigala is not a peaceful holiday. The ma
 
 [taxonomies]
 xmas_genres = ["Drama", "History", "Global"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-in-vigala/"

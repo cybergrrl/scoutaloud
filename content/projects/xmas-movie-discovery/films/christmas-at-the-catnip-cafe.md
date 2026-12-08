@@ -5,6 +5,7 @@ description = "When a marketing executive learns she’s short on the down payme
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Comedy", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-at-the-catnip-cafe/"

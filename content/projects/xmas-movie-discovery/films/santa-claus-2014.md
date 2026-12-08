@@ -5,6 +5,7 @@ description = "One night, a burglar in a Santa Claus costume is surprised by Vic
 
 [taxonomies]
 xmas_genres = ["Comedy", "Global"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/santa-claus-2014/"

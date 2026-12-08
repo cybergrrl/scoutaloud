@@ -5,6 +5,7 @@ description = "Follows Ralphie, now adult, who returns to the house on Cleveland
 
 [taxonomies]
 xmas_genres = ["Comedy", "Family"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-christmas-story-christmas/"

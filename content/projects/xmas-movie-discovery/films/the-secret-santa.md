@@ -5,6 +5,7 @@ description = "A journalist intrigued by some unexplained events during Christma
 
 [taxonomies]
 xmas_genres = []
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-secret-santa/"

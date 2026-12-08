@@ -5,6 +5,7 @@ description = "Determined to win the neighborhood's annual Christmas decorating 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Fantasy", "Family"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/candy-cane-lane/"

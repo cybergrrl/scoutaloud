@@ -5,6 +5,7 @@ description = "An intriguing peddler comes to Hope Valley selling the townspeopl
 
 [taxonomies]
 xmas_genres = ["Drama", "History", "Romance", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/when-calls-the-heart-christmas/"

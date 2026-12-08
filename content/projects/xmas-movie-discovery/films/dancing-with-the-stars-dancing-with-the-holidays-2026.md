@@ -5,6 +5,7 @@ description = "The ballroom comes alive with holiday magic as \"Dancing With the
 
 [taxonomies]
 xmas_genres = []
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/dancing-with-the-stars-dancing-with-the-holidays-2026/"

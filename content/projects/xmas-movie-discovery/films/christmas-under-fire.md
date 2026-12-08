@@ -5,6 +5,7 @@ description = "How Britain coped with a Christmas during the war."
 
 [taxonomies]
 xmas_genres = ["Documentary", "War"]
+xmas_decades = ["1940s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-under-fire/"

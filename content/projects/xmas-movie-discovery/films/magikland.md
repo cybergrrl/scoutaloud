@@ -5,6 +5,7 @@ description = "On Christmas eve, four lonely kids are chosen to save Magikland, 
 
 [taxonomies]
 xmas_genres = ["Action", "Adventure", "Family", "Global"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/magikland/"

@@ -5,6 +5,7 @@ description = "A year in the life of a turn-of-the-century middle class family, 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Drama", "Romance", "Family", "Musical", "Oldies"]
+xmas_decades = ["1940s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/meet-me-in-st-louis/"

@@ -5,6 +5,7 @@ description = "Four mini-movie escapades starring the Minions, with various spec
 
 [taxonomies]
 xmas_genres = ["Family", "Animation", "Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/minions-holiday-special/"

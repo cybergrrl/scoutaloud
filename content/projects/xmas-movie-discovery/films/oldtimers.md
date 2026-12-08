@@ -5,6 +5,7 @@ description = "Two associates finally get together during the holiday season to 
 
 [taxonomies]
 xmas_genres = ["Horror", "Comedy", "Mystery"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/oldtimers/"

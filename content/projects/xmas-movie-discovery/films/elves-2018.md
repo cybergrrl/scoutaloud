@@ -5,6 +5,7 @@ description = "After a freak accident kills one of her friends, Clover discovers
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/elves-2018/"

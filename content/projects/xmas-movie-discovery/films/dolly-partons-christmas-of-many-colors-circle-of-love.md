@@ -5,6 +5,7 @@ description = "An unexpected blizzard threatens the Parton family, while at the 
 
 [taxonomies]
 xmas_genres = ["Drama", "Family", "TV Movie"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/dolly-partons-christmas-of-many-colors-circle-of-love/"

@@ -5,6 +5,7 @@ description = "A young woman develops a taste for human blood after experimental
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/rabid/"

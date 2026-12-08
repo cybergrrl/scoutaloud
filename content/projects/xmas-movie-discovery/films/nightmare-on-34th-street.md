@@ -5,6 +5,7 @@ description = "A mysterious and psychopathic Santa Claus visits a small, rural t
 
 [taxonomies]
 xmas_genres = ["Horror", "Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/nightmare-on-34th-street/"

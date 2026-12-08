@@ -5,6 +5,7 @@ description = "Set on a stormy night on Christmas Eve, a small town female sheri
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/night-of-the-missing/"

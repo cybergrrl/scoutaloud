@@ -5,6 +5,7 @@ description = "After a magical night sharing hopes, dreams, and a perfect kiss, 
 
 [taxonomies]
 xmas_genres = ["Romance", "Drama", "TV Movie", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/we-met-in-december/"

@@ -5,6 +5,7 @@ description = "After losing her job because she got a little too carried away wi
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/merry-christmas-ms-christmas/"

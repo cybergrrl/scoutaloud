@@ -5,6 +5,7 @@ description = "Emily misses her daughter Heather, who is attending college in Bo
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Family", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/trading-christmas/"

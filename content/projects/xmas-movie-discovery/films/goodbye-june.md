@@ -5,6 +5,7 @@ description = "Four siblings' lives change drastically when their ailing mother 
 
 [taxonomies]
 xmas_genres = ["Drama"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/goodbye-june/"

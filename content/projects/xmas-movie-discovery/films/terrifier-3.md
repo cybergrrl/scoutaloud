@@ -5,6 +5,7 @@ description = "Five years after surviving Art the Clown's Halloween massacre, Si
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/terrifier-3/"

@@ -5,6 +5,7 @@ description = "Christmas has a dark side and this year your name is on the Naugh
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/down-the-chimney-with-a-shotgun/"

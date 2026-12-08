@@ -5,6 +5,7 @@ description = "Secret-service agent Vic Davis is on his way to pick up his estra
 
 [taxonomies]
 xmas_genres = ["Action"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-2nd/"

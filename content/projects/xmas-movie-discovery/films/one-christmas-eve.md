@@ -5,6 +5,7 @@ description = "A series of mishaps threaten a recently divorced mom's attempts t
 
 [taxonomies]
 xmas_genres = ["Comedy", "Drama", "Family", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/one-christmas-eve/"

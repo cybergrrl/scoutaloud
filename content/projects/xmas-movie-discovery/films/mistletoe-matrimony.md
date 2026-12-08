@@ -5,6 +5,7 @@ description = "Olivia Morris, a detail-oriented wedding planner faces a whirlwin
 
 [taxonomies]
 xmas_genres = ["Drama", "TV Movie", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/mistletoe-matrimony/"

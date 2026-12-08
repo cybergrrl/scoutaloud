@@ -5,6 +5,7 @@ description = "After inexplicably surviving a plane crash, TV station worker Den
 
 [taxonomies]
 xmas_genres = ["Horror", "Thriller"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/sole-survivor-1984/"

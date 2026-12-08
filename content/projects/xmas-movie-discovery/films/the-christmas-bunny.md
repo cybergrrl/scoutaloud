@@ -5,6 +5,7 @@ description = "The story of a lonely foster child who finds a lost, injured rabb
 
 [taxonomies]
 xmas_genres = ["Drama", "Family"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-bunny/"

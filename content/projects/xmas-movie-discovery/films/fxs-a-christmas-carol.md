@@ -5,6 +5,7 @@ description = "London, 1843. Ebenezer Scrooge, a bitter old man, despises the Ch
 
 [taxonomies]
 xmas_genres = ["Drama", "Fantasy", "A Christmas Carol"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/fxs-a-christmas-carol/"

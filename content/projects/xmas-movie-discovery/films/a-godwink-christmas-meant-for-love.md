@@ -5,6 +5,7 @@ description = "Multiple coincidences and a chance meeting bring together Alice a
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-godwink-christmas-meant-for-love/"

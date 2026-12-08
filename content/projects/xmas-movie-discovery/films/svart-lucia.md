@@ -5,6 +5,7 @@ description = "High school student Mikaela is attracted by her Swedish teacher G
 
 [taxonomies]
 xmas_genres = ["Mystery", "Drama", "Thriller"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/svart-lucia/"

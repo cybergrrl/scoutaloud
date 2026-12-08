@@ -5,6 +5,7 @@ description = "Good-natured Reverend Henry Biggs finds that his marriage to choi
 
 [taxonomies]
 xmas_genres = ["Family", "Fantasy", "Drama", "Comedy", "Romance"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-preachers-wife/"

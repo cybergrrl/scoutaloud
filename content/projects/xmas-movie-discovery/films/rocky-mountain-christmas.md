@@ -5,6 +5,7 @@ description = "Sarah Davis heads to her uncle’s struggling ranch to escape New
 
 [taxonomies]
 xmas_genres = ["Drama", "TV Movie", "Romance", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/rocky-mountain-christmas/"

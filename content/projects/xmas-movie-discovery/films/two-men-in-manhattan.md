@@ -5,6 +5,7 @@ description = "Two French journalists become embroiled in a criminal plot in New
 
 [taxonomies]
 xmas_genres = ["Crime", "Drama", "Thriller"]
+xmas_decades = ["1950s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/two-men-in-manhattan/"

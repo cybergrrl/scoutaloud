@@ -5,6 +5,7 @@ description = "Jack Green inherited a southern Californian horse ranch and an al
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Family", "Drama", "Hallmark"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-three-gifts/"

@@ -5,6 +5,7 @@ description = "Princess Odette, Prince Derek and their trusted woodland friends 
 
 [taxonomies]
 xmas_genres = ["Family", "Animation", "Fantasy"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-swan-princess-christmas/"

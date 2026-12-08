@@ -5,6 +5,7 @@ description = "When Santa Claus decides to retire and pass on his magic bag of C
 
 [taxonomies]
 xmas_genres = ["Comedy", "Family"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/ernest-saves-christmas/"

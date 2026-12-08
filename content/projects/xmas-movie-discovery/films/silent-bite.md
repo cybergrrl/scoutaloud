@@ -5,6 +5,7 @@ description = "A gang of bank robbers take shelter in a motel after a Christmas 
 
 [taxonomies]
 xmas_genres = ["Horror", "Action", "Fantasy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/silent-bite/"

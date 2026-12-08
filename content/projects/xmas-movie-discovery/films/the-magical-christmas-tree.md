@@ -5,6 +5,7 @@ description = "After an employee’s cruel boss sends them up to a forest to cho
 
 [taxonomies]
 xmas_genres = ["Fantasy", "Romance", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-magical-christmas-tree/"

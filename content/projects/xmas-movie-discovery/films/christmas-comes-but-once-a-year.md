@@ -5,6 +5,7 @@ description = "At an orphanage, the children are sad because they received used 
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "Comedy"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-comes-but-once-a-year/"

@@ -5,6 +5,7 @@ description = "Kibosh, supreme ruler of all ghosts, decrees that casper must sca
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "Fantasy"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/caspers-haunted-christmas/"

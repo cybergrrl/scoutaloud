@@ -5,6 +5,7 @@ description = "This tale of Santa's 3 sons seeks the true meaning of Christmas. 
 
 [taxonomies]
 xmas_genres = ["Family", "Animation", "Fantasy"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-santa-claus-brothers/"

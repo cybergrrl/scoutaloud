@@ -5,6 +5,7 @@ description = "Sergeant Cody Cullen is deeply touched by a homemade Christmas ca
 
 [taxonomies]
 xmas_genres = ["Drama", "Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-card/"

@@ -5,6 +5,7 @@ description = "When Duchess Margaret unexpectedly inherits the throne & hits a r
 
 [taxonomies]
 xmas_genres = ["Family", "Romance", "Comedy", "TV Movie", "Royal Christmas"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-princess-switch-switched-again/"

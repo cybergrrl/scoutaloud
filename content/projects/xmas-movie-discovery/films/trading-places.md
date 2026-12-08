@@ -5,6 +5,7 @@ description = "A snobbish investor and a wily street con-artist find their posit
 
 [taxonomies]
 xmas_genres = ["Comedy"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/trading-places/"

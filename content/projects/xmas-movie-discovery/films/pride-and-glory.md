@@ -5,6 +5,7 @@ description = "A saga centered on the Tierneys, a multi-generational family of N
 
 [taxonomies]
 xmas_genres = ["Crime", "Drama", "Mystery", "Thriller"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/pride-and-glory/"

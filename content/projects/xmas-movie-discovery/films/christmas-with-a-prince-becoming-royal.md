@@ -5,6 +5,7 @@ description = "One year after Dr. Tasha and Prince Alec met and fell in love, Ta
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Royal Christmas"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-with-a-prince-becoming-royal/"

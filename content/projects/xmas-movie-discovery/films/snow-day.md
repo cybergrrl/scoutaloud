@@ -5,6 +5,7 @@ description = "When an entire town in upstate New York is closed down by an unex
 
 [taxonomies]
 xmas_genres = ["Comedy", "Family", "Adventure"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/snow-day/"

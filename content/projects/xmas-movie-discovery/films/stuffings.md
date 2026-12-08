@@ -5,6 +5,7 @@ description = "A self obsessed social media celebrity couple camp out in the Ade
 
 [taxonomies]
 xmas_genres = ["Comedy", "Horror"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/stuffings/"

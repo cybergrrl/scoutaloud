@@ -5,6 +5,7 @@ description = "Nearly a decade after appearing on Broadway, Isaiah visits his fa
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Comedy", "Drama", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-snow-must-go-on/"

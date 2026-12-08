@@ -5,6 +5,7 @@ description = "Maddie, a reporter for a Norfolk newspaper, embarks on a Tiger Cr
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Mystery", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/uss-christmas/"

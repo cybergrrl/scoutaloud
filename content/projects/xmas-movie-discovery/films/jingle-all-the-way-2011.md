@@ -5,6 +5,7 @@ description = "A spirited Husky puppy looking for a home at a Christmas tree far
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/jingle-all-the-way-2011/"

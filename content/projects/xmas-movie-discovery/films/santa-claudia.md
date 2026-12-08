@@ -5,6 +5,7 @@ description = ""
 
 [taxonomies]
 xmas_genres = ["Family", "Comedy", "Romance", "Global"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/santa-claudia/"

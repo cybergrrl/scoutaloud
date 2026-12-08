@@ -5,6 +5,7 @@ description = "On the night before Christmas, a serial killer dressed in a Santa
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/satan-claus/"

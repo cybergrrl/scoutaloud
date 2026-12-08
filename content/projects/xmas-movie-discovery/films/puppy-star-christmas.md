@@ -5,6 +5,7 @@ description = "The Pup Star family just got bigger! And the new pups: Cindy, Ros
 
 [taxonomies]
 xmas_genres = ["Family", "Comedy", "Music", "Fantasy"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/puppy-star-christmas/"

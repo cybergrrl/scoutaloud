@@ -5,6 +5,7 @@ description = "With Christmas approaching, a handsome fireman afraid of commitme
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Drama", "Comedy", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-nine-lives-of-christmas/"

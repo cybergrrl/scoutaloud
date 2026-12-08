@@ -5,6 +5,7 @@ description = "This year, Santa’s daughter takes her first trip away from the 
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Family", "Fantasy", "Comedy", "Romance", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/annie-claus-is-coming-to-town/"

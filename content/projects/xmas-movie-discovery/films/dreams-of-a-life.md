@@ -5,6 +5,7 @@ description = "A filmmaker sets out to discover the life of Joyce Vincent, who d
 
 [taxonomies]
 xmas_genres = ["Drama", "Documentary"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/dreams-of-a-life/"

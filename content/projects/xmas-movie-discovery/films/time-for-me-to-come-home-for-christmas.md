@@ -5,6 +5,7 @@ description = "Famous musician Heath and small-town girl Cara are each traveling
 
 [taxonomies]
 xmas_genres = ["Romance", "Drama", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/time-for-me-to-come-home-for-christmas/"

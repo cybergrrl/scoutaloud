@@ -5,6 +5,7 @@ description = "Ben and Ashley come together 20 years after the murder of their p
 
 [taxonomies]
 xmas_genres = ["Horror", "Thriller", "Drama"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-rake-2018/"

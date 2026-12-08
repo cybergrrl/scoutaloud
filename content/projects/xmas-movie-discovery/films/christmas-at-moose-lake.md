@@ -5,6 +5,7 @@ description = "When successful New Yorker Alyssa Dawson retreats to her family's
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "TV Movie"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-at-moose-lake/"

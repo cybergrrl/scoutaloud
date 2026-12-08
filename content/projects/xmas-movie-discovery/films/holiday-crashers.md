@@ -5,6 +5,7 @@ description = "Best friends Toni and Bri, working at a card print shop, decide t
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/holiday-crashers/"

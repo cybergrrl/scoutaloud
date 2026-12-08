@@ -5,6 +5,7 @@ description = "Kaj, Lennart and Robert are 30-somethings who go out to dance eve
 
 [taxonomies]
 xmas_genres = ["Drama", "Music", "Global"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/blackjack/"

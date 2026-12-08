@@ -5,6 +5,7 @@ description = "It’s Christmas time and the family has gathered. Everything goe
 
 [taxonomies]
 xmas_genres = ["Drama", "Comedy", "Global"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/family-time-2023/"

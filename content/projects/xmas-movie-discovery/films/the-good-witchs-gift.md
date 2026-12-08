@@ -5,6 +5,7 @@ description = "Almost as soon as Jake and Cassie decide to get married on Christ
 
 [taxonomies]
 xmas_genres = ["Drama", "Family", "Fantasy", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-good-witchs-gift/"

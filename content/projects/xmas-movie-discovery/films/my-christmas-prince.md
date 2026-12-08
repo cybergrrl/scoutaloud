@@ -5,6 +5,7 @@ description = "Samantha, a dedicated teacher in Manhattan, returns to her home t
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Drama", "Family", "Romance", "Royal Christmas"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/my-christmas-prince/"

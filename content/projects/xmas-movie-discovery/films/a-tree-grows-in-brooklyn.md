@@ -5,6 +5,7 @@ description = "In Brooklyn circa 1900, the Nolans manage to enjoy life on pennie
 
 [taxonomies]
 xmas_genres = ["Drama"]
+xmas_decades = ["1940s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-tree-grows-in-brooklyn/"

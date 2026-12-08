@@ -5,6 +5,7 @@ description = "Gina and Seth have been pen pals for 13 years and now will have t
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Drama", "Romance"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-in-boston/"

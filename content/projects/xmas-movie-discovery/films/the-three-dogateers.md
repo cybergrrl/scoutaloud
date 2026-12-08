@@ -5,6 +5,7 @@ description = "When a couple of burglars make off with their family's presents a
 
 [taxonomies]
 xmas_genres = ["Family", "Adventure", "Comedy"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-three-dogateers/"

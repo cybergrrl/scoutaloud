@@ -5,6 +5,7 @@ description = "When Polly receives a mysterious box, it comes with one rule: pla
 
 [taxonomies]
 xmas_genres = ["Horror", "Thriller"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/vicious-2025/"

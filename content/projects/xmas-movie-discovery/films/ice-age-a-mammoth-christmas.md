@@ -5,6 +5,7 @@ description = "When Sid accidentally destroys Manny's heirloom Christmas rock an
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "TV Movie"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/ice-age-a-mammoth-christmas/"

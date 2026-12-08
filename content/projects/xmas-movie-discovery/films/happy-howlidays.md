@@ -5,6 +5,7 @@ description = "A webpage editor spending the holidays alone is drawn into an unu
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/happy-howlidays/"

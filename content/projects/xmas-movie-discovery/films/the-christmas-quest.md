@@ -5,6 +5,7 @@ description = "An archaeologist, her ex-husband who is a Norse language expert, 
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-quest/"

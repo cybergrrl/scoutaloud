@@ -5,6 +5,7 @@ description = "After receiving an exciting new job opportunity at a cutting edge
 
 [taxonomies]
 xmas_genres = ["Family", "Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/pups-alone/"

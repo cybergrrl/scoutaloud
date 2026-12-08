@@ -5,6 +5,7 @@ description = "A French playboy and an American former nightclub singer fall in 
 
 [taxonomies]
 xmas_genres = ["Drama", "Romance", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/love-affair-1939/"

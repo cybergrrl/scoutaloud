@@ -5,6 +5,7 @@ description = "Chelsea inherits a house in Vail. She meets Owen and gets a much 
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Comedy", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/winter-in-vail/"

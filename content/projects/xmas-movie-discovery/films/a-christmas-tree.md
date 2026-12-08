@@ -5,6 +5,7 @@ description = "With the help of Charles Dickens, two young children attempt to s
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "Fantasy"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-christmas-tree/"

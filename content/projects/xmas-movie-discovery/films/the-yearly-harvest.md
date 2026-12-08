@@ -5,6 +5,7 @@ description = "A young journalist named Jin Maddison has traced the origin of ma
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-yearly-harvest/"

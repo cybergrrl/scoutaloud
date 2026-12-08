@@ -5,6 +5,7 @@ description = "In Ireland, Major Adair’s older daughter Eileen is about to mar
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/paddy-the-next-best-thing/"

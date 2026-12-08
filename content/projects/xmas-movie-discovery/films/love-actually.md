@@ -5,6 +5,7 @@ description = "Eight very different London couples deal with their romantic live
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance", "Drama"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/love-actually/"

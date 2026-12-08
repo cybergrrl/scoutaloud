@@ -5,6 +5,7 @@ description = "Set right before Christmas, young reindeer Niko must deal with hi
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "Adventure", "Comedy", "Global"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/niko-2-little-brother-big-trouble/"

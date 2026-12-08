@@ -5,6 +5,7 @@ description = "Undead cop Matt Cordell rises from the grave, and is after the cr
 
 [taxonomies]
 xmas_genres = ["Action", "Horror", "Mystery", "Thriller"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/maniac-cop-2/"

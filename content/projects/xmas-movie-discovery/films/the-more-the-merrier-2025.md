@@ -5,6 +5,7 @@ description = "An overwhelmed doctor is left to look after and care for three ve
 
 [taxonomies]
 xmas_genres = ["Romance", "Drama", "TV Movie", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-more-the-merrier-2025/"

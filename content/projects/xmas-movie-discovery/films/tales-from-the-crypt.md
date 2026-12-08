@@ -5,6 +5,7 @@ description = "When a tourist group become lost within ancient catacombs, they m
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/tales-from-the-crypt/"

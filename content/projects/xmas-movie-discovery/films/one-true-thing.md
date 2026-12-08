@@ -5,6 +5,7 @@ description = "A career woman reassesses her parents' lives after she is forced 
 
 [taxonomies]
 xmas_genres = ["Drama", "Romance"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/one-true-thing/"

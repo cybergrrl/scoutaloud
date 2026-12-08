@@ -5,6 +5,7 @@ description = "As Darcy and Aiden prepare to celebrate their second Christmas to
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/cherished-memories-a-gift-to-remember-2/"

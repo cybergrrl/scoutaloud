@@ -5,6 +5,7 @@ description = "In their pursuit of perfect Christmas well - known characters acc
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance", "Global"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/letters-to-santa-2/"

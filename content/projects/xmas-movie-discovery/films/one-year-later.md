@@ -5,6 +5,7 @@ description = "A man is convicted of killing his boss, whom he suspected of havi
 
 [taxonomies]
 xmas_genres = ["Crime", "Drama", "Romance", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/one-year-later/"

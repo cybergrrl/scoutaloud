@@ -5,6 +5,7 @@ description = "When Melody’s neighbor, Nina, learns that her illness has retur
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/holly-ivy/"

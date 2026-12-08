@@ -5,6 +5,7 @@ description = "A 1913 British black and white silent film based on the 1843 nove
 
 [taxonomies]
 xmas_genres = ["Drama", "Fantasy", "A Christmas Carol"]
+xmas_decades = ["Before 1930"]
 
 [extra]
 film_url = "https://letterboxd.com/film/scrooge/"

@@ -5,6 +5,7 @@ description = "A successful New York book editor is chosen to run a bookstore in
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-novel-noel/"

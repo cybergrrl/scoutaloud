@@ -5,6 +5,7 @@ description = "On Christmas vacation,a cynical college student is magically tran
 
 [taxonomies]
 xmas_genres = ["Comedy", "Family"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-bulldog-for-christmas/"

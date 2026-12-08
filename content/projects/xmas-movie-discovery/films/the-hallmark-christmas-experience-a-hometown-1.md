@@ -5,6 +5,7 @@ description = "Embrace the magic of the 2026 Hallmark Christmas Experience, and 
 
 [taxonomies]
 xmas_genres = []
+xmas_decades = []
 
 [extra]
 film_url = "https://letterboxd.com/film/the-hallmark-christmas-experience-a-hometown-1/"

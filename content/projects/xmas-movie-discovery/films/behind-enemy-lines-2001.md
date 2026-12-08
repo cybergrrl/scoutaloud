@@ -5,6 +5,7 @@ description = "While flying a routine reconnaissance mission over Bosnia, fighte
 
 [taxonomies]
 xmas_genres = ["Action", "Drama", "Thriller", "War"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/behind-enemy-lines-2001/"

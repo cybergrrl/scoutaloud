@@ -5,6 +5,7 @@ description = "All Rerun wants from Santa is a dog, but his mother won't let him
 
 [taxonomies]
 xmas_genres = ["Animation", "Comedy", "Family", "TV Movie"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/i-want-a-dog-for-christmas-charlie-brown/"

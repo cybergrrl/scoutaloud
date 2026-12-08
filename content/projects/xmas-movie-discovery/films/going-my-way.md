@@ -5,6 +5,7 @@ description = "Youthful Father Chuck O'Malley led a colorful life of sports, son
 
 [taxonomies]
 xmas_genres = ["Drama", "Comedy", "Music"]
+xmas_decades = ["1940s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/going-my-way/"

@@ -5,6 +5,7 @@ description = "A Christmas elf accidentally takes off in Santa's sleigh, crash l
 
 [taxonomies]
 xmas_genres = ["Family", "Comedy", "Fantasy"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/beethovens-christmas-adventure/"

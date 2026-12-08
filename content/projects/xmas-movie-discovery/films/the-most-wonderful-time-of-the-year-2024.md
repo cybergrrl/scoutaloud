@@ -5,6 +5,7 @@ description = "Sideshow Bob teams up with the most infamous villains of Disney+ 
 
 [taxonomies]
 xmas_genres = ["Animation", "Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-most-wonderful-time-of-the-year-2024/"

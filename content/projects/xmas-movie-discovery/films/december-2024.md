@@ -5,6 +5,7 @@ description = "Fragments of a trans woman's life shortly before winter."
 
 [taxonomies]
 xmas_genres = ["Drama"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/december-2024/"

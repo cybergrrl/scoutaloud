@@ -5,6 +5,7 @@ description = "Sinister things begin happening to kidnappers who are holding a y
 
 [taxonomies]
 xmas_genres = ["Horror", "Thriller"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/whisper/"

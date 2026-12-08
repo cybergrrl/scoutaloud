@@ -5,6 +5,7 @@ description = "On Christmas Eve, a little girl falls asleep after a party at her
 
 [taxonomies]
 xmas_genres = ["Adventure", "Family", "Fantasy", "Global"]
+xmas_decades = ["1960s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-nutcracker-1967/"

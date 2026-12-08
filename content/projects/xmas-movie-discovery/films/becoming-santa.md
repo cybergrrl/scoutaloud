@@ -5,6 +5,7 @@ description = "The story of one man entering the culture and character of Santa 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Documentary"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/becoming-santa/"

@@ -5,6 +5,7 @@ description = "After taking a very nasty fall on Christmas Eve, grinchy Jorge bl
 
 [taxonomies]
 xmas_genres = ["Comedy", "Drama", "Fantasy", "Family", "Global"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/just-another-christmas/"

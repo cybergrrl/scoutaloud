@@ -5,6 +5,7 @@ description = "A young Peruvian bear travels to London in search of a home. Find
 
 [taxonomies]
 xmas_genres = ["Comedy", "Adventure", "Family"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/paddington/"

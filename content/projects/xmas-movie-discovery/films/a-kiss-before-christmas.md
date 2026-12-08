@@ -5,6 +5,7 @@ description = "Ethan, always the nice guy, wakes up in a new reality at Christma
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Comedy", "Drama", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-kiss-before-christmas/"

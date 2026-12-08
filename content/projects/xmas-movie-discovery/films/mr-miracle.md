@@ -5,6 +5,7 @@ description = "Heavenly angel Harry Mills is sent to Earth on a trial assignment
 
 [taxonomies]
 xmas_genres = ["Drama", "Family", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/mr-miracle/"

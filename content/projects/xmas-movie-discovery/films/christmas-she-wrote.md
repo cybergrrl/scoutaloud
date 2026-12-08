@@ -5,6 +5,7 @@ description = "When Kayleigh, a romance writer, has her column cancelled right b
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-she-wrote/"

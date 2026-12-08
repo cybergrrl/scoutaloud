@@ -5,6 +5,7 @@ description = "This coarse bedroom farce takes place at the St. Moritz ski resor
 
 [taxonomies]
 xmas_genres = ["Comedy"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-vacation-91/"

@@ -5,6 +5,7 @@ description = "Christmas is approaching and Jack Whitehall is racing to get home
 
 [taxonomies]
 xmas_genres = ["Comedy", "Adventure", "TV Movie"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/jack-in-time-for-christmas/"

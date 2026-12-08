@@ -5,6 +5,7 @@ description = "Just before Christmas, bestselling author Rachel Kennedy returns 
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Drama", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-joyous-christmas/"

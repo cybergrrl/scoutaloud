@@ -5,6 +5,7 @@ description = "With the Christmas season fast approaching, department store wind
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/window-wonderland/"

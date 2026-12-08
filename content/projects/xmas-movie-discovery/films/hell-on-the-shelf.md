@@ -5,6 +5,7 @@ description = "An antique Christmas Elf decoration holds the key to decades of p
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/hell-on-the-shelf/"

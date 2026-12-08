@@ -5,6 +5,7 @@ description = "A ballet version of the famous Dickens classic."
 
 [taxonomies]
 xmas_genres = ["Drama", "Fantasy", "Music", "A Christmas Carol"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-christmas-carol-1994-1/"

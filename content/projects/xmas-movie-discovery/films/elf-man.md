@@ -5,6 +5,7 @@ description = "An Elf is left behind by Santa to help rescue the Harper family f
 
 [taxonomies]
 xmas_genres = ["Family", "Comedy"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/elf-man/"

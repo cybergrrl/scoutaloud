@@ -5,6 +5,7 @@ description = "When Clara’s mother leaves her a mysterious gift, she embarks o
 
 [taxonomies]
 xmas_genres = ["Family", "Fantasy", "Adventure"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-nutcracker-and-the-four-realms/"

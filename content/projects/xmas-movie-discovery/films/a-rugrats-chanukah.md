@@ -5,6 +5,7 @@ description = "The story of the Jewish holiday Chanukah through the eyes of the 
 
 [taxonomies]
 xmas_genres = ["Family", "Animation", "Comedy", "Hanukkah"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-rugrats-chanukah/"

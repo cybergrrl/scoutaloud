@@ -5,6 +5,7 @@ description = "A magical performance in the circus on the eve of the New Year mi
 
 [taxonomies]
 xmas_genres = ["Comedy", "Family"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-mystery-of-candy-land/"

@@ -5,6 +5,7 @@ description = "When overworked chiropractor Charlotte Hope receives an exquisite
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-sweetest-christmas-date/"

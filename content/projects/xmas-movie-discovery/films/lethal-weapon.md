@@ -5,6 +5,7 @@ description = "A veteran cop and an unstable detective become partners who must 
 
 [taxonomies]
 xmas_genres = ["Action", "Thriller", "Crime"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/lethal-weapon/"

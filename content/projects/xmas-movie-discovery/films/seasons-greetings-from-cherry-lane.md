@@ -5,6 +5,7 @@ description = "In 1951, a doctor wants to make the holiday special for his worri
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance", "Hallmark", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/seasons-greetings-from-cherry-lane/"

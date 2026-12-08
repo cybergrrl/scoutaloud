@@ -5,6 +5,7 @@ description = "All roads lead to magical, merry Toyland as Mary Contrary and Tom
 
 [taxonomies]
 xmas_genres = ["Comedy", "Fantasy", "Family", "Music", "Musical"]
+xmas_decades = ["1960s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/babes-in-toyland/"

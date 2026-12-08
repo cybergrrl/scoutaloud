@@ -5,6 +5,7 @@ description = "The film's protagonists get an opportunity to make a wish. Conseq
 
 [taxonomies]
 xmas_genres = ["Romance", "Global"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/wings-of-christmas/"

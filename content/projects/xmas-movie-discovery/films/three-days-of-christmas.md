@@ -5,6 +5,7 @@ description = "Four sisters celebrate Christmas in their family home at 3 differ
 
 [taxonomies]
 xmas_genres = ["Drama", "Queer"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/three-days-of-christmas/"

@@ -5,6 +5,7 @@ description = "Begoña is a thirty something consultant who has rebelled against
 
 [taxonomies]
 xmas_genres = ["Drama", "Global"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-naked-eye-1998/"

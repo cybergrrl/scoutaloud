@@ -5,6 +5,7 @@ description = "Told she would have less than a few months to live without a live
 
 [taxonomies]
 xmas_genres = ["Romance", "Drama", "TV Movie", "Comedy", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/once-upon-a-christmas-miracle/"

@@ -5,6 +5,7 @@ description = "Two strangers who both happen to be in marketing, share a room at
 
 [taxonomies]
 xmas_genres = ["Comedy", "Drama", "TV Movie"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-flight-before-christmas-2015/"

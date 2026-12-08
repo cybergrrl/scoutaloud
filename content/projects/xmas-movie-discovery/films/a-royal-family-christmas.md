@@ -5,6 +5,7 @@ description = "In the sequel to \"A Royal Family Holiday\", the children Phillip
 
 [taxonomies]
 xmas_genres = ["Comedy", "TV Movie", "Royal Christmas"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-royal-family-christmas/"

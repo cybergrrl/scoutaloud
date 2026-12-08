@@ -5,6 +5,7 @@ description = "The miserly Scrooge changes his ways after being haunted by ghost
 
 [taxonomies]
 xmas_genres = ["Drama", "Fantasy", "A Christmas Carol"]
+xmas_decades = ["Before 1930"]
 
 [extra]
 film_url = "https://letterboxd.com/film/scrooge-1928/"

@@ -5,6 +5,7 @@ description = "A bubbly bride-to-be’s Christmas plans take an unexpected turn 
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-christmas-detour/"

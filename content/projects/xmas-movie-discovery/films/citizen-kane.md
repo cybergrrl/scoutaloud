@@ -5,6 +5,7 @@ description = "Newspaper magnate Charles Foster Kane is taken from his mother as
 
 [taxonomies]
 xmas_genres = ["Mystery", "Drama", "Oldies"]
+xmas_decades = ["1940s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/citizen-kane/"

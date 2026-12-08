@@ -5,6 +5,7 @@ description = "Abby inherits her aunt's tree farm under the condition she spends
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-very-evergreen-christmas/"

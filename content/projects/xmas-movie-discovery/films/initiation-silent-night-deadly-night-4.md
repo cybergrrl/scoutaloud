@@ -5,6 +5,7 @@ description = "A reporter investigating the bizarre death of a woman who leaped 
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/initiation-silent-night-deadly-night-4/"

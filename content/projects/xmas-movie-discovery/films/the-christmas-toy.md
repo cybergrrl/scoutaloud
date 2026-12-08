@@ -5,6 +5,7 @@ description = "It's Christmas Eve and the playroom is alive with excitement for 
 
 [taxonomies]
 xmas_genres = ["Family", "Comedy", "Fantasy", "Music", "TV Movie"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-toy/"

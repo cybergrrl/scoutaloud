@@ -5,6 +5,7 @@ description = "When college coach Herb Brooks is hired to helm the 1980 U.S. men
 
 [taxonomies]
 xmas_genres = ["Drama", "History"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/miracle/"

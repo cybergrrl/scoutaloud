@@ -5,6 +5,7 @@ description = "Sir Alfred Terminus reigns supreme in the tiny outback town of Ya
 
 [taxonomies]
 xmas_genres = ["Horror", "Comedy", "TV Movie"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-wicked-1988/"

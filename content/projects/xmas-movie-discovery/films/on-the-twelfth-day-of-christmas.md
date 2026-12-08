@@ -5,6 +5,7 @@ description = "Maggie Chalke is torn between her journalistic integrity and help
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/on-the-twelfth-day-of-christmas/"

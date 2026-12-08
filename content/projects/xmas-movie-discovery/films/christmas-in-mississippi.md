@@ -5,6 +5,7 @@ description = "Photographer Holly Logan returns to her hometown of Gulfport, Mis
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-in-mississippi/"

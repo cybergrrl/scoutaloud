@@ -5,6 +5,7 @@ description = "A struggling actress is cast in her last off (off) Broadway show 
 
 [taxonomies]
 xmas_genres = ["Romance", "Drama", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-encore/"

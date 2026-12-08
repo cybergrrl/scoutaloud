@@ -5,6 +5,7 @@ description = "A single mother finds unexpected romance while helping her daught
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "TV Movie", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/adopting-st-nick/"

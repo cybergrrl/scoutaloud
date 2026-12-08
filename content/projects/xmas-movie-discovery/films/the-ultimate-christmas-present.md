@@ -5,6 +5,7 @@ description = "When 13-year-old Allie Thompson and her best friend Sam happen up
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Family", "Comedy"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-ultimate-christmas-present/"

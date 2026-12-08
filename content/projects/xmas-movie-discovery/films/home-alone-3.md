@@ -5,6 +5,7 @@ description = "9-year-old Alex Pruitt is home alone with the chicken pox. Turns 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Family"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/home-alone-3/"

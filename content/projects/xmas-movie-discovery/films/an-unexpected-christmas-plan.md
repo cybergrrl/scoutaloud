@@ -5,6 +5,7 @@ description = "When Christmas-averse business executive Jen is reluctantly taske
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/an-unexpected-christmas-plan/"

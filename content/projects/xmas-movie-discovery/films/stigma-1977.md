@@ -5,6 +5,7 @@ description = "A young couple move into a remote country house in the middle of 
 
 [taxonomies]
 xmas_genres = ["Horror", "Drama", "Mystery", "TV Movie"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/stigma-1977/"

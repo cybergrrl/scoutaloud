@@ -5,6 +5,7 @@ description = "New York City painter Audrey Moss returns to her small hometown i
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/five-gold-rings/"

@@ -5,6 +5,7 @@ description = "It all began so innocently for two children growing up in the dee
 
 [taxonomies]
 xmas_genres = ["Horror", "Thriller"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-toybox/"

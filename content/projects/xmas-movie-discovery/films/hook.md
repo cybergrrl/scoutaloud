@@ -5,6 +5,7 @@ description = "The boy who wasn't supposed to grow up—Peter Pan—does just th
 
 [taxonomies]
 xmas_genres = ["Adventure", "Fantasy", "Comedy", "Family"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/hook/"

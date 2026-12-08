@@ -5,6 +5,7 @@ description = "The discovery of a massive river of ectoplasm and a resurgence of
 
 [taxonomies]
 xmas_genres = ["Comedy", "Fantasy"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/ghostbusters-ii/"

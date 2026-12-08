@@ -5,6 +5,7 @@ description = "All the world's dogs are lost in space. It's up to the Clark kids
 
 [taxonomies]
 xmas_genres = ["Animation"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/dogstar-christmas-in-space/"

@@ -5,6 +5,7 @@ description = "Two best friends travel to Christmasland, a place filled with hop
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Comedy", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/believe-in-christmas-2024/"

@@ -5,6 +5,7 @@ description = "Anthology of famous, scary urban legends done with a modern twist
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/campfire-tales/"

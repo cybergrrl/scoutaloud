@@ -5,6 +5,7 @@ description = "Filmmaker José Mojica Marins travels to spend Christmas with fri
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-bloody-exorcism-of-coffin-joe/"

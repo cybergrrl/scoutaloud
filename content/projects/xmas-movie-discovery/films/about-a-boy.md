@@ -5,6 +5,7 @@ description = "Will Freeman is a good-looking, smooth-talking bachelor whose pri
 
 [taxonomies]
 xmas_genres = ["Drama", "Comedy", "Romance"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/about-a-boy/"

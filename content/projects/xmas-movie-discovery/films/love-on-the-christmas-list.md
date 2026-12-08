@@ -5,6 +5,7 @@ description = "An ambitious assistant teams up with a widowed father to track do
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/love-on-the-christmas-list/"

@@ -5,6 +5,7 @@ description = "While visiting her grandmother in Canada for Christmas, Kimberly 
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "TV Movie", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-delivered/"

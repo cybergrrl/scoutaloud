@@ -5,6 +5,7 @@ description = "Dateless for the Christmas ball, 39-year-old bachelor, King Charl
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Royal Christmas"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-royal-christmas-ball/"

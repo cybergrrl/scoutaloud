@@ -5,6 +5,7 @@ description = "Anya follows her father's footsteps in sled dog racing. In Finlan
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Adventure", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-finnish-line/"

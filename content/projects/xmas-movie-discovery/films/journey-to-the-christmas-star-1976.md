@@ -5,6 +5,7 @@ description = "Once upon a time a little girl went out to find the Christmas Sta
 
 [taxonomies]
 xmas_genres = ["Adventure", "Fantasy", "Family", "Global"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/journey-to-the-christmas-star-1976/"

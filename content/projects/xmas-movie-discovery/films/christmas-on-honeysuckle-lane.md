@@ -5,6 +5,7 @@ description = "Emma Reynolds returns to Oliver's Well to celebrate Christmas for
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-on-honeysuckle-lane/"

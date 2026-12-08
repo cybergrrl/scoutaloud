@@ -5,6 +5,7 @@ description = "Zoe tries to escape the horrors of the first film by fleeing to a
 
 [taxonomies]
 xmas_genres = ["Horror", "Comedy", "Romance"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/adult-swim-yule-log-2-branchin-out/"

@@ -5,6 +5,7 @@ description = "As the Cosgrove family gather for a traditional Irish Christmas, 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Thriller"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/youll-never-believe-whos-dead/"

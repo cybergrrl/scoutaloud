@@ -5,6 +5,7 @@ description = "Religion, alcohol and politics are three things best avoided at h
 
 [taxonomies]
 xmas_genres = []
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/ornaments/"

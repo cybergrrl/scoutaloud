@@ -5,6 +5,7 @@ description = "Charlotte Hart, a distinguished journalist, is spending time with
 
 [taxonomies]
 xmas_genres = ["Comedy", "Drama", "Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-spirit/"

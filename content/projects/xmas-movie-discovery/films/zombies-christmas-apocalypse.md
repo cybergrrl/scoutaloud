@@ -5,6 +5,7 @@ description = "As winter rolls into a small Midwestern town, the locals get more
 
 [taxonomies]
 xmas_genres = ["Horror", "Action", "Thriller"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/zombies-christmas-apocalypse/"

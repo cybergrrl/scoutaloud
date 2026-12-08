@@ -5,6 +5,7 @@ description = "A British explorer brings an Eskimo hunter to London, where he mi
 
 [taxonomies]
 xmas_genres = ["Drama", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/man-of-two-worlds/"

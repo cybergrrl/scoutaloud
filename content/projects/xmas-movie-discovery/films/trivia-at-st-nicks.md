@@ -5,6 +5,7 @@ description = "When students leave an elite university for winter break, a tight
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/trivia-at-st-nicks/"

@@ -5,6 +5,7 @@ description = "Hard-working bakery owner Kate Holiday, has more cookie orders th
 
 [taxonomies]
 xmas_genres = ["Family", "TV Movie"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-very-nutty-christmas/"

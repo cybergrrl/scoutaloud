@@ -5,6 +5,7 @@ description = "Set in the future, the story follows a nurse who tries to bring h
 
 [taxonomies]
 xmas_genres = ["Thriller", "Crime", "Science Fiction", "Horror", "Global"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/murder-in-a-blue-world/"

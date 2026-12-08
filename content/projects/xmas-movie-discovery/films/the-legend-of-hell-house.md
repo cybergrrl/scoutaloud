@@ -5,6 +5,7 @@ description = "A team consisting of a physicist, his wife, a young female psychi
 
 [taxonomies]
 xmas_genres = ["Horror", "Mystery"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-legend-of-hell-house/"

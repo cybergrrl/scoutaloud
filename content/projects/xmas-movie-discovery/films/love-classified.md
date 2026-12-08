@@ -5,6 +5,7 @@ description = "Romance novelist Emilia is a whirlwind who blows back into the li
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance", "Drama", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/love-classified/"

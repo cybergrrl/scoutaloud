@@ -5,6 +5,7 @@ description = "Jesus Christ and Gautama Buddha, the founders of Christianity and
 
 [taxonomies]
 xmas_genres = ["Animation", "Comedy"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/saintyoung-men/"

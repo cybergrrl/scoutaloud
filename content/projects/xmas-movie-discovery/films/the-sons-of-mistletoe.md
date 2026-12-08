@@ -5,6 +5,7 @@ description = "A foster home for boys is in danger of being closed when its bene
 
 [taxonomies]
 xmas_genres = ["Drama", "Family", "TV Movie", "Hallmark"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-sons-of-mistletoe/"

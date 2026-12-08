@@ -5,6 +5,7 @@ description = "An office clerk loves entering contests in the hopes of someday w
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance", "Oldies"]
+xmas_decades = ["1940s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-in-july/"

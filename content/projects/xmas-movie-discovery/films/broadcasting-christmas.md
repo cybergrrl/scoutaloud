@@ -5,6 +5,7 @@ description = "When the opportunity to co-host a talk show with the fabulous tal
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Drama", "Comedy", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/broadcasting-christmas/"

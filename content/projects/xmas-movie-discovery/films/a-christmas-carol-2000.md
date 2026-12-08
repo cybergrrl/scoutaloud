@@ -5,6 +5,7 @@ description = "Loan shark Eddie Scrooge is awakened on Christmas Eve by spirits 
 
 [taxonomies]
 xmas_genres = ["Drama", "Family", "Fantasy", "TV Movie", "A Christmas Carol"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-christmas-carol-2000/"

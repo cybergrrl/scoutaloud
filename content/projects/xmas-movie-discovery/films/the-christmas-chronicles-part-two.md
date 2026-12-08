@@ -5,6 +5,7 @@ description = "Kate Pierce is reluctantly spending Christmas with her mom’s ne
 
 [taxonomies]
 xmas_genres = ["Family", "Fantasy", "Adventure", "Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-chronicles-part-two/"

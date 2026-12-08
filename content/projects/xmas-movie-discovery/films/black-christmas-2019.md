@@ -5,6 +5,7 @@ description = "A group of sorority pledges are stalked by a stranger during thei
 
 [taxonomies]
 xmas_genres = ["Horror", "Mystery"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/black-christmas-2019/"

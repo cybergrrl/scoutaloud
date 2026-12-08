@@ -5,6 +5,7 @@ description = "A young Eskimo and his animal friends build a snow man, only for 
 
 [taxonomies]
 xmas_genres = ["Animation", "Fantasy", "Horror", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-snowman-1932/"

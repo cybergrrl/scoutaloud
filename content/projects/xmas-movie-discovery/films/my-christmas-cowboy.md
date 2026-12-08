@@ -5,6 +5,7 @@ description = "When a disgraced TV host returns to his Texas hometown for Christ
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/my-christmas-cowboy/"

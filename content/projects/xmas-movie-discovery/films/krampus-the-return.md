@@ -5,6 +5,7 @@ description = "After Lisa's brother mysteriously dies, she and her college frien
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/krampus-the-return/"

@@ -5,6 +5,7 @@ description = "In 1895, Elizabeth meets Michael, a teen trespasser at Biltmore H
 
 [taxonomies]
 xmas_genres = ["Romance", "Fantasy", "TV Movie", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-grand-biltmore-christmas/"

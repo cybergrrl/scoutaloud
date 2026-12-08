@@ -5,6 +5,7 @@ description = "As the Christmas holidays begin, a group of 10 war-obsessed kids 
 
 [taxonomies]
 xmas_genres = ["Adventure", "Drama", "Comedy", "Family", "Global"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-dog-who-stopped-the-war/"

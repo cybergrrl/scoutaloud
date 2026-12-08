@@ -5,6 +5,7 @@ description = "Oscar the Grouch is visited by three ghosts in an attempt to teac
 
 [taxonomies]
 xmas_genres = ["Family", "Fantasy", "A Christmas Carol"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-sesame-street-christmas-carol/"

@@ -5,6 +5,7 @@ description = "Out-of-work weatherman Troy Tipton has one Christmas mission: ret
 
 [taxonomies]
 xmas_genres = ["Comedy", "Family"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/unbearable-christmas/"

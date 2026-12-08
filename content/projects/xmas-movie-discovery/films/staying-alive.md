@@ -5,6 +5,7 @@ description = "Five years later, Tony Manero's Saturday Night Fever still burns.
 
 [taxonomies]
 xmas_genres = ["Drama", "Music", "Romance"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/staying-alive/"

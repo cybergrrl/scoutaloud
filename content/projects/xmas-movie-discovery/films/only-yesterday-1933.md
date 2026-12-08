@@ -5,6 +5,7 @@ description = "On the back of the Wall Street Crash of 1929, a young businessman
 
 [taxonomies]
 xmas_genres = ["Drama", "Romance", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/only-yesterday-1933/"

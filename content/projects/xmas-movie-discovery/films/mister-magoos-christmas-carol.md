@@ -5,6 +5,7 @@ description = "In this animated musical version of Charles Dickens' \"A Christma
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "TV Movie", "Comedy", "A Christmas Carol", "Musical"]
+xmas_decades = ["1960s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/mister-magoos-christmas-carol/"

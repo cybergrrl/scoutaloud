@@ -5,6 +5,7 @@ description = "A New York gangster and his girlfriend attempt to turn street beg
 
 [taxonomies]
 xmas_genres = ["Comedy", "Drama", "Oldies"]
+xmas_decades = ["1960s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/pocketful-of-miracles/"

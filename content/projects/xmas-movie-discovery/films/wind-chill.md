@@ -5,6 +5,7 @@ description = "Two college students share a ride home for the holidays. When the
 
 [taxonomies]
 xmas_genres = ["Drama", "Horror", "Thriller"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/wind-chill/"

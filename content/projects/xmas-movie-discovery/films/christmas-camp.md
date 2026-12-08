@@ -5,6 +5,7 @@ description = "To get a big promotion, Hayley, an advertising executive who spec
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-camp/"

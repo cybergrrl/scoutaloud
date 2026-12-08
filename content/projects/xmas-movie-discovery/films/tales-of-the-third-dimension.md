@@ -5,6 +5,7 @@ description = "This movie is made-up of three tales, the first one is, \"Young B
 
 [taxonomies]
 xmas_genres = ["Comedy", "Horror"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/tales-of-the-third-dimension/"

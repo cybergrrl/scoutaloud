@@ -5,6 +5,7 @@ description = "Darcy has always worked hard to prove herself and be successful o
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/pride-prejudice-and-mistletoe/"

@@ -5,6 +5,7 @@ description = "After leaving Hollywood to run a veterinary clinic in Blue Dog Va
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Comedy", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-in-blue-dog-valley/"

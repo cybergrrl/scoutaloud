@@ -5,6 +5,7 @@ description = "Strangeville's famous stoners set out to help Santa finish his Ch
 
 [taxonomies]
 xmas_genres = ["Comedy", "Horror"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/nixon-and-hogan-smoke-christmas/"

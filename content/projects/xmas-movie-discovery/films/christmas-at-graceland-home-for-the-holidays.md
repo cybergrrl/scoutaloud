@@ -5,6 +5,7 @@ description = "World-traveler Harper returns to Memphis and meets wealthy widowe
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-at-graceland-home-for-the-holidays/"

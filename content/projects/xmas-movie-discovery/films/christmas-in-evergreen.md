@@ -5,6 +5,7 @@ description = "Allie, a veterinarian in Evergreen, reluctantly will spend Christ
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Drama", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-in-evergreen/"

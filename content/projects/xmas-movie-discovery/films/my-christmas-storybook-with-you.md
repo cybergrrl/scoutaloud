@@ -5,6 +5,7 @@ description = "An unexpected Christmas romance sparks when a beloved children's 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/my-christmas-storybook-with-you/"

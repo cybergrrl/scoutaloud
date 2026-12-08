@@ -5,6 +5,7 @@ description = "Set between Christmas and New Year, the film told the story of si
 
 [taxonomies]
 xmas_genres = ["Crime", "Comedy", "Global"]
+xmas_decades = ["1960s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/que-personne-ne-sorte/"

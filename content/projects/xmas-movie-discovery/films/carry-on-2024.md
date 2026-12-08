@@ -5,6 +5,7 @@ description = "An airport security officer races to outsmart a mysterious travel
 
 [taxonomies]
 xmas_genres = ["Thriller", "Action"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/carry-on-2024/"

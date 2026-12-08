@@ -5,6 +5,7 @@ description = "A 10-year old girl's Christmas plans take an unexpected turn afte
 
 [taxonomies]
 xmas_genres = ["Family", "Global"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/phantom-owl-forest/"

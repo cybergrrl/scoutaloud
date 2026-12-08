@@ -5,6 +5,7 @@ description = "A wealthy New York socialite falls for and marries a cowboy while
 
 [taxonomies]
 xmas_genres = ["Romance", "Drama", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/i-take-this-woman-1931/"

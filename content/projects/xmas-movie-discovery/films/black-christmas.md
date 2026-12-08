@@ -5,6 +5,7 @@ description = "As the residents of the Pi Kappa Sigma sorority house prepare for
 
 [taxonomies]
 xmas_genres = ["Horror", "Mystery", "Crime"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/black-christmas/"

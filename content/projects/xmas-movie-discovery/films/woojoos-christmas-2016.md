@@ -5,6 +5,7 @@ description = "The movie tells a story of whimsical and beautiful experiences th
 
 [taxonomies]
 xmas_genres = ["Fantasy", "Drama", "Global"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/woojoos-christmas-2016/"

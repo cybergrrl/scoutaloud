@@ -5,6 +5,7 @@ description = "Serial killing cookie, Gingerdead Man, tracks down the lone survi
 
 [taxonomies]
 xmas_genres = ["Comedy", "Horror"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/gingerdead-man-vs-evil-bong/"

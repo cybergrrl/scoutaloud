@@ -5,6 +5,7 @@ description = "Esteemed astrophysicist Kat, scheduled for her first trip into sp
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Drama", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/under-the-christmas-sky/"

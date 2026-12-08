@@ -5,6 +5,7 @@ description = "A few days before Christmas, traveling entertainer Marc Stevens i
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/calvaire/"

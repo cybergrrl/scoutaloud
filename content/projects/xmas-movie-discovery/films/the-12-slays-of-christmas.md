@@ -5,6 +5,7 @@ description = "A Christmas horror anthology. Twelve of the world's leading indie
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-12-slays-of-christmas/"

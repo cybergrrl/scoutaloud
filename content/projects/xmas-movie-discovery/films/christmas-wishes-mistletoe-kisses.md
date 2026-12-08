@@ -5,6 +5,7 @@ description = "Single mom Abbey takes a leap of faith to pursue her passion for 
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-wishes-mistletoe-kisses/"

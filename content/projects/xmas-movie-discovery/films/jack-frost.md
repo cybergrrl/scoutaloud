@@ -5,6 +5,7 @@ description = "A father who can't keep his promises dies in a car accident. One 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Family", "Drama", "Fantasy"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/jack-frost/"

@@ -5,6 +5,7 @@ description = "Luke Skywalker and Han Solo battle evil Imperial forces to help C
 
 [taxonomies]
 xmas_genres = ["Adventure", "Science Fiction", "Family", "TV Movie"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-star-wars-holiday-special/"

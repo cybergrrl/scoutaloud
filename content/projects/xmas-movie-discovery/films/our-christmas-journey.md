@@ -5,6 +5,7 @@ description = "As a single mom and her teenaged son with autism come to a crossr
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/our-christmas-journey/"

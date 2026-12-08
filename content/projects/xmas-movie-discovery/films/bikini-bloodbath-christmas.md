@@ -5,6 +5,7 @@ description = "Jenny and Sharon are stalked by a killer chef ... again? This tim
 
 [taxonomies]
 xmas_genres = ["Comedy", "Horror"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/bikini-bloodbath-christmas/"

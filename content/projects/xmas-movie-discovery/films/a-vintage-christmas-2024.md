@@ -5,6 +5,7 @@ description = "Tessa is a dedicated historian and preservationist in her hometow
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance", "Drama", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-vintage-christmas-2024/"

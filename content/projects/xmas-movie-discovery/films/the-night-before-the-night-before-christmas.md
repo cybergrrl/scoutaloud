@@ -5,6 +5,7 @@ description = "When Santa sets off on his Christmas duties a day early, crashes 
 
 [taxonomies]
 xmas_genres = ["Family", "Fantasy", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-night-before-the-night-before-christmas/"

@@ -5,6 +5,7 @@ description = "Christmas is just around the corner but suburban workaholics Maya
 
 [taxonomies]
 xmas_genres = ["Comedy", "TV Movie"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-consultant/"

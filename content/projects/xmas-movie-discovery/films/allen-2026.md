@@ -5,6 +5,7 @@ description = "20 years after his encounter with an alien, Petey never moved on.
 
 [taxonomies]
 xmas_genres = ["Science Fiction", "Adventure", "Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/allen-2026/"

@@ -5,6 +5,7 @@ description = "Carley is determined to get through her list of abandoned resolut
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance", "Drama", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/sealed-with-a-list/"

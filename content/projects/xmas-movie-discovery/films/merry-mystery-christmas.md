@@ -5,6 +5,7 @@ description = "When Leslie, a rising star reporter inadvertently botches her inv
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Drama", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/merry-mystery-christmas/"

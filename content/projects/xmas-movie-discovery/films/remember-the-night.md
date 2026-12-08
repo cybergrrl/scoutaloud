@@ -5,6 +5,7 @@ description = "Unexpected love blossoms when an assistant district attorney agre
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance", "Drama", "Oldies"]
+xmas_decades = ["1940s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/remember-the-night/"

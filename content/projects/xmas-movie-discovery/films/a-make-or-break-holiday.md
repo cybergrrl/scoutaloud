@@ -5,6 +5,7 @@ description = "Despite recently going on a break, couple Liv and Daniel had plan
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-make-or-break-holiday/"

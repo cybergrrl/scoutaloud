@@ -5,6 +5,7 @@ description = "Caesar and Otto are employed with Xmas Enterprises and have run i
 
 [taxonomies]
 xmas_genres = ["Comedy", "Horror"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/caesar-and-ottos-deadly-xmas/"

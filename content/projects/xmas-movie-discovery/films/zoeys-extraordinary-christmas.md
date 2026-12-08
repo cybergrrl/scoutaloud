@@ -5,6 +5,7 @@ description = "On her first holiday without her father, Zoey attempts to create 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Drama", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/zoeys-extraordinary-christmas/"

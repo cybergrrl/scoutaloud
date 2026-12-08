@@ -5,6 +5,7 @@ description = "An irritable marketing executive, Neal Page, is heading home to C
 
 [taxonomies]
 xmas_genres = ["Comedy"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/planes-trains-and-automobiles/"

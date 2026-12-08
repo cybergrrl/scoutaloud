@@ -5,6 +5,7 @@ description = "An independent-minded American tour guide is fired from her job i
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-in-rome/"

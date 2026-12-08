@@ -5,6 +5,7 @@ description = "Two lawyers dueling over a proposal to turn a quaint mountain tow
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance", "TV Movie"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-christmas-proposal/"

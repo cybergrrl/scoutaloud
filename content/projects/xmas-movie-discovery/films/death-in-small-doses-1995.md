@@ -5,6 +5,7 @@ description = "One night Nancy Lyon awakes in pain and dies shortly after - pois
 
 [taxonomies]
 xmas_genres = ["Crime", "Drama", "Thriller", "TV Movie"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/death-in-small-doses-1995/"

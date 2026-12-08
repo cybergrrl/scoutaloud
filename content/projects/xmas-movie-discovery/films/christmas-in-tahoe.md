@@ -5,6 +5,7 @@ description = "To save her family hotel's Christmas show, talent booker Claire m
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Drama", "Comedy", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-in-tahoe/"

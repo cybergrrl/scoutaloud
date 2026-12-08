@@ -5,6 +5,7 @@ description = "To keep their annual Holiday Heist-tacular afloat, Mr. Wolf and h
 
 [taxonomies]
 xmas_genres = ["Animation", "Comedy", "Family", "Action"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-bad-guys-a-very-bad-holiday/"

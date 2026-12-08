@@ -5,6 +5,7 @@ description = "When eccentric candy man Willy Wonka promises a lifetime supply o
 
 [taxonomies]
 xmas_genres = ["Family", "Fantasy", "Comedy"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/willy-wonka-the-chocolate-factory/"

@@ -5,6 +5,7 @@ description = "Just as Mike is on the heels of closing the biggest deal of his c
 
 [taxonomies]
 xmas_genres = ["Drama", "Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/nutcrackers/"

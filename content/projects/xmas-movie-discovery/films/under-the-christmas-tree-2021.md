@@ -5,6 +5,7 @@ description = "Marketing whiz Alma Beltran and Christmas tree whisperer Charlie 
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/under-the-christmas-tree-2021/"

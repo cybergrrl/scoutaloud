@@ -5,6 +5,7 @@ description = "12 years ago during a scientific expedition 3 animal biologists s
 
 [taxonomies]
 xmas_genres = ["Science Fiction", "Horror"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/snow-shark-ancient-snow-beast/"

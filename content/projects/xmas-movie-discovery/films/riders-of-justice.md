@@ -5,6 +5,7 @@ description = "Markus returns home to care for his daughter when his wife dies i
 
 [taxonomies]
 xmas_genres = ["Action", "Comedy", "Drama", "Thriller"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/riders-of-justice/"

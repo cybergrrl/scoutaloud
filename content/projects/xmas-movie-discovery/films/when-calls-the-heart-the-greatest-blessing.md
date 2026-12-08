@@ -5,6 +5,7 @@ description = "From celebrated author Janette Oke comes a rigorous and romantic 
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Drama", "Romance", "Comedy", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/when-calls-the-heart-the-greatest-blessing/"

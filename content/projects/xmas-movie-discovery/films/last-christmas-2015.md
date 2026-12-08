@@ -5,6 +5,7 @@ description = "Six people celebrate Christmas together close to the Swedish-Norw
 
 [taxonomies]
 xmas_genres = ["Comedy", "Drama", "Horror"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/last-christmas-2015/"

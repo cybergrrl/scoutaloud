@@ -5,6 +5,7 @@ description = "In New York City, a cynical and commitment-phobic podcaster unexp
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/bros/"

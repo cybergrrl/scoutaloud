@@ -5,6 +5,7 @@ description = "After stepping down as CEO of her dream job, Maddie heads home fo
 
 [taxonomies]
 xmas_genres = ["Drama", "TV Movie", "Romance", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/homegrown-christmas/"

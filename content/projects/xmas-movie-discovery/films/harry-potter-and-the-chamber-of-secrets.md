@@ -5,6 +5,7 @@ description = "Cars fly, trees fight back, and a mysterious house-elf comes to w
 
 [taxonomies]
 xmas_genres = ["Adventure", "Fantasy"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/harry-potter-and-the-chamber-of-secrets/"

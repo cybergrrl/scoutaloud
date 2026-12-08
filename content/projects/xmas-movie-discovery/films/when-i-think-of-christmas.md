@@ -5,6 +5,7 @@ description = "Sara Thompson returns to her hometown to help her mother move and
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance", "Drama", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/when-i-think-of-christmas/"

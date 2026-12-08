@@ -5,6 +5,7 @@ description = "Byung-ki is a clumsy village policeman who helps out with trivial
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "Global"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/happy_ero_christmas/"

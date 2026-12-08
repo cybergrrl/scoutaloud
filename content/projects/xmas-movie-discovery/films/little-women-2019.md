@@ -5,6 +5,7 @@ description = "Four sisters come of age in America in the aftermath of the Civil
 
 [taxonomies]
 xmas_genres = ["Drama", "Romance", "Queer"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/little-women-2019/"

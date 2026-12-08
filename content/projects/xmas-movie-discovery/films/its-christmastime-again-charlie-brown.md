@@ -5,6 +5,7 @@ description = "As the holiday season rolls around and all the Peanuts gang are g
 
 [taxonomies]
 xmas_genres = ["Animation", "TV Movie", "Family", "Comedy"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/its-christmastime-again-charlie-brown/"

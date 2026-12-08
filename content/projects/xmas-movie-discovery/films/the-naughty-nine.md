@@ -5,6 +5,7 @@ description = "Fifth-grader Andy finds himself without a present from Santa on C
 
 [taxonomies]
 xmas_genres = ["Family", "Adventure", "Comedy", "TV Movie", "Crime"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-naughty-nine/"

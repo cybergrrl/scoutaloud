@@ -5,6 +5,7 @@ description = "Christmas, family, and infidelity. Yvette's husband has died, and
 
 [taxonomies]
 xmas_genres = ["Drama", "Comedy", "Global"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/seasons-beatings/"

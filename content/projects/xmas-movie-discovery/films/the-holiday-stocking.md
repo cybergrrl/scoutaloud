@@ -5,6 +5,7 @@ description = "RJ is a new angel, who is given the chance to address his one reg
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Drama", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-holiday-stocking/"

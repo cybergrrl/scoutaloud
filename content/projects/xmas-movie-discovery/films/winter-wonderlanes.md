@@ -5,6 +5,7 @@ description = "Restaurateur Audrey returns home for Thanksgiving to news that he
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/winter-wonderlanes/"

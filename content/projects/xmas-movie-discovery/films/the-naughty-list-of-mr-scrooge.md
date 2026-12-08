@@ -5,6 +5,7 @@ description = "A group of former college friends gather for a reunion at a winte
 
 [taxonomies]
 xmas_genres = ["Horror", "Comedy", "A Christmas Carol"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-naughty-list-of-mr-scrooge/"

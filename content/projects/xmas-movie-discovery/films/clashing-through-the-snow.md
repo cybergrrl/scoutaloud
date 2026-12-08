@@ -5,6 +5,7 @@ description = "Rival publishing editors Ryan Mitchell and Hannah Hendricks are s
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/clashing-through-the-snow/"

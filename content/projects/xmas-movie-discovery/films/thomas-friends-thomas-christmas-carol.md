@@ -5,6 +5,7 @@ description = "It's a winter wonderland on Sodor! Diesel gets a visit from some 
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "A Christmas Carol"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/thomas-friends-thomas-christmas-carol/"

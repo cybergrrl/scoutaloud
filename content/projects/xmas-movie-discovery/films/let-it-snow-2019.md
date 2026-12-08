@@ -5,6 +5,7 @@ description = "In a small town on Christmas Eve, a snowstorm brings together a g
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "Queer"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/let-it-snow-2019/"

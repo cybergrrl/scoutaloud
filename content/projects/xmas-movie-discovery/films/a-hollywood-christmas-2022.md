@@ -5,6 +5,7 @@ description = "Jessica, a young, up-and-coming filmmaker in Hollywood has made a
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-hollywood-christmas-2022/"

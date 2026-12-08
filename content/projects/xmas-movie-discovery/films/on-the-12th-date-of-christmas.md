@@ -5,6 +5,7 @@ description = "Two seemingly incompatible game designers team up to create a rom
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/on-the-12th-date-of-christmas/"

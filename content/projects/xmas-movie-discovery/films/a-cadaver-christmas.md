@@ -5,6 +5,7 @@ description = "When a dark force takes over the morgue during the Christmas holi
 
 [taxonomies]
 xmas_genres = ["Comedy", "Horror"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-cadaver-christmas/"

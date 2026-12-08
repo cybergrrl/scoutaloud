@@ -5,6 +5,7 @@ description = "When architect and Christmas amateur Steven finds himself hosting
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-made-to-order/"

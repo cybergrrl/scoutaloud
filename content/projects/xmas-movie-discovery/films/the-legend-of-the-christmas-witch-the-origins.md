@@ -5,6 +5,7 @@ description = "18th century. Paola, a young, reckless street urchin inadvertentl
 
 [taxonomies]
 xmas_genres = ["Family", "Fantasy", "Comedy", "Global"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-legend-of-the-christmas-witch-the-origins/"

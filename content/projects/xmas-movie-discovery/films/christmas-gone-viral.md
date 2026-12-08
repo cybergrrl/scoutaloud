@@ -5,6 +5,7 @@ description = "Two billion people celebrate that a Child was born in a manger 2,
 
 [taxonomies]
 xmas_genres = ["Documentary"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-gone-viral/"

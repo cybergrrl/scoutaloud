@@ -5,6 +5,7 @@ description = "Aspiring reporter Hope Jensen uncovers the remarkable secret behi
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Drama", "Romance", "Comedy"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-jars/"

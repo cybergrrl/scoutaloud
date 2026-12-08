@@ -5,6 +5,7 @@ description = "In WWI London, out-of-work American chorus girl Myra makes ends m
 
 [taxonomies]
 xmas_genres = ["Drama", "Romance", "War", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/waterloo-bridge-1931/"

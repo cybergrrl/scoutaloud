@@ -5,6 +5,7 @@ description = "The story that happened on the farm near Dikanka on the night bef
 
 [taxonomies]
 xmas_genres = ["Comedy", "Fantasy", "Romance", "Global"]
+xmas_decades = ["1960s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/evenings-on-a-farm-near-dikanka/"

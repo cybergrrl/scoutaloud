@@ -5,6 +5,7 @@ description = "After years of estrangement, trans woman Davina Savage returns ho
 
 [taxonomies]
 xmas_genres = ["Comedy", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-savage-christmas/"

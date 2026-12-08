@@ -5,6 +5,7 @@ description = "Madea dispenses her unique form of holiday spirit on rural town w
 
 [taxonomies]
 xmas_genres = ["Comedy", "Drama"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-madea-christmas/"

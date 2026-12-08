@@ -5,6 +5,7 @@ description = "In the tradition of such classic films as \"Miracle On 34th Stree
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Drama", "Family"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/deck-the-halls-2005/"

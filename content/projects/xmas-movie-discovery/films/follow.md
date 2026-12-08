@@ -5,6 +5,7 @@ description = "When he blacks out after receiving a strange Christmas gift from 
 
 [taxonomies]
 xmas_genres = ["Horror", "Thriller"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/follow/"

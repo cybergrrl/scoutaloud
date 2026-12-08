@@ -5,6 +5,7 @@ description = "Christmas horror movie."
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = []
 
 [extra]
 film_url = "https://letterboxd.com/film/the-krampus-carol/"

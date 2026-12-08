@@ -5,6 +5,7 @@ description = "The chilling story of Dr Rant, whose wicked streak continues from
 
 [taxonomies]
 xmas_genres = ["Thriller", "Mystery", "Horror", "TV Movie"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-tractate-middoth/"

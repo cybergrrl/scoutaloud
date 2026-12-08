@@ -5,6 +5,7 @@ description = "An aspiring hairdresser becomes the infatuation of a tricophilic 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Horror", "Mystery", "Thriller"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/exte-hair-extensions/"

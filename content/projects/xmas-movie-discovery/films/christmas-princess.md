@@ -5,6 +5,7 @@ description = "Against the backdrop of Christmas in Southern California comes Ch
 
 [taxonomies]
 xmas_genres = ["Drama", "TV Movie", "Royal Christmas"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-princess/"

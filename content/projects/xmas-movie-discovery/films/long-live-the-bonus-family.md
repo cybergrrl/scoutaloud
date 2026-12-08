@@ -5,6 +5,7 @@ description = "Lisa and Patrik have patched up their marriage after Patrik's inf
 
 [taxonomies]
 xmas_genres = ["Comedy", "Drama", "Romance", "Global"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/long-live-the-bonus-family/"

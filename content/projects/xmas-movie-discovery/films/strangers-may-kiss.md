@@ -5,6 +5,7 @@ description = "After years of fighting off the advances of her old flame Steve, 
 
 [taxonomies]
 xmas_genres = ["Drama", "Romance", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/strangers-may-kiss/"

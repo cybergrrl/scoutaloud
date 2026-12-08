@@ -5,6 +5,7 @@ description = "When a rogue priest discovers the exact date the Antichrist will 
 
 [taxonomies]
 xmas_genres = ["Horror", "Comedy", "Action"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-day-of-the-beast/"

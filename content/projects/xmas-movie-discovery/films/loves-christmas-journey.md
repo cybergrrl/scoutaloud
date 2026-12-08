@@ -5,6 +5,7 @@ description = "While still mourning the loss of her husband and daughter, recent
 
 [taxonomies]
 xmas_genres = ["Drama", "Romance", "Western", "Family", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/loves-christmas-journey/"

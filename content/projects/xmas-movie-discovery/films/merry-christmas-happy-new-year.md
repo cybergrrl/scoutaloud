@@ -5,6 +5,7 @@ description = "In this romantic story, a couple (Michel Serrault and Virna Lisi)
 
 [taxonomies]
 xmas_genres = ["Comedy", "Drama", "Global"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/merry-christmas-happy-new-year/"

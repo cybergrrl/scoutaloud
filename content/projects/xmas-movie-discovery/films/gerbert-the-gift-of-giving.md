@@ -5,6 +5,7 @@ description = "Puppets, songs and stories encourage personal development while c
 
 [taxonomies]
 xmas_genres = []
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/gerbert-the-gift-of-giving/"

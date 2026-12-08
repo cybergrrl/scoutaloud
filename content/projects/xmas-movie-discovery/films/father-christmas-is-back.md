@@ -5,6 +5,7 @@ description = "Four sisters – Caroline, Joanna, Paulina, and Vicky – reunite
 
 [taxonomies]
 xmas_genres = ["Comedy", "Family"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/father-christmas-is-back/"

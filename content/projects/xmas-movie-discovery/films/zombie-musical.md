@@ -5,6 +5,7 @@ description = "Being a teenager gets a whole lot more complicated for Anna when 
 
 [taxonomies]
 xmas_genres = ["Music", "Comedy", "Horror", "Action"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/zombie-musical/"

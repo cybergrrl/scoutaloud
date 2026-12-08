@@ -5,6 +5,7 @@ description = "Two musicians with clashing styles join forces to create music th
 
 [taxonomies]
 xmas_genres = ["Romance", "Music", "Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-chaos/"

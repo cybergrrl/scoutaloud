@@ -5,6 +5,7 @@ description = "Experienced Green Beret sergeant Johnny Gallagher is escorting a 
 
 [taxonomies]
 xmas_genres = ["Thriller", "Action"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-package/"

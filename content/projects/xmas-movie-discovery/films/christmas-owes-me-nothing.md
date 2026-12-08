@@ -5,6 +5,7 @@ description = "From Fruit Bearing Studios comes a heartfelt holiday story about 
 
 [taxonomies]
 xmas_genres = ["Drama", "Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-owes-me-nothing/"

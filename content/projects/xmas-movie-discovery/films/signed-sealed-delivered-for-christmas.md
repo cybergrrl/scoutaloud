@@ -5,6 +5,7 @@ description = "With a duty to deliver every last letter before Christmas, the be
 
 [taxonomies]
 xmas_genres = ["Family", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/signed-sealed-delivered-for-christmas/"

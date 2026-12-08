@@ -5,6 +5,7 @@ description = "At a hotel in the middle of the Sahara, an old man and his daught
 
 [taxonomies]
 xmas_genres = ["Romance", "Drama", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-unholy-garden/"

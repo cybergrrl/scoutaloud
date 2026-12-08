@@ -5,6 +5,7 @@ description = "It's holiday time, and while New York City bustles with yuletide 
 
 [taxonomies]
 xmas_genres = ["Animation"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-pink-christmas/"

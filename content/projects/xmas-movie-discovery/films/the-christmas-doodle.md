@@ -5,6 +5,7 @@ description = "A lonely woman receives a golden doodle as a gift for Christmas. 
 
 [taxonomies]
 xmas_genres = ["Family"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-doodle/"

@@ -5,6 +5,7 @@ description = "When Claire lands her dream job in the city, she thinks she’s f
 
 [taxonomies]
 xmas_genres = ["Mystery", "Thriller", "TV Movie"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/do-you-fear-what-i-fear/"

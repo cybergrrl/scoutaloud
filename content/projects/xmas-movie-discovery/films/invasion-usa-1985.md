@@ -5,6 +5,7 @@ description = "A one-man army comes to the rescue of the United States when a sp
 
 [taxonomies]
 xmas_genres = ["Action", "Thriller"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/invasion-usa-1985/"

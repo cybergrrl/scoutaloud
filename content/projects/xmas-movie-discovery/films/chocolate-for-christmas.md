@@ -5,6 +5,7 @@ description = "When a woman returns home to save her family’s beloved chocolat
 
 [taxonomies]
 xmas_genres = ["Romance"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/chocolate-for-christmas/"

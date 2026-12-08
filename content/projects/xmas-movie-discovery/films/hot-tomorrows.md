@@ -5,6 +5,7 @@ description = "A portrait of Michael, a man 'intrigued' by death and drawn to it
 
 [taxonomies]
 xmas_genres = ["Drama", "Music", "Comedy"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/hot-tomorrows/"

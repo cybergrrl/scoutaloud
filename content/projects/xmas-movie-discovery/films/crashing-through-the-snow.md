@@ -5,6 +5,7 @@ description = "Maggie and Sam are crashing Christmas. When he proposes they team
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Family", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/crashing-through-the-snow/"

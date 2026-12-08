@@ -5,6 +5,7 @@ description = "Author Nell Phillips’ first book has become a surprise best-sel
 
 [taxonomies]
 xmas_genres = ["Drama", "Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/small-town-christmas/"

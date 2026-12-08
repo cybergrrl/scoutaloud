@@ -5,6 +5,7 @@ description = "The entire extended family is happily on its way to a nostalgic C
 
 [taxonomies]
 xmas_genres = ["Drama", "Global"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/cabin-fever-2000/"

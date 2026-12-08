@@ -5,6 +5,7 @@ description = "Fred Claus and Santa Claus have been estranged brothers for many 
 
 [taxonomies]
 xmas_genres = ["Action", "Comedy", "Drama"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/fred-claus/"

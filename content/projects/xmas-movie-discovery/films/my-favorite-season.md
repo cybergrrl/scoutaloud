@@ -5,6 +5,7 @@ description = "Elderly woman Berthe leaves her house to live with her daughter E
 
 [taxonomies]
 xmas_genres = ["Drama", "Global"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/my-favorite-season/"

@@ -5,6 +5,7 @@ description = "Reporter John Klein is plunged into a world of impossible terror 
 
 [taxonomies]
 xmas_genres = ["Drama", "Horror", "Mystery"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-mothman-prophecies/"

@@ -5,6 +5,7 @@ description = "Podcaster Winona is forced to test love online by a holiday datin
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/all-for-christmas/"

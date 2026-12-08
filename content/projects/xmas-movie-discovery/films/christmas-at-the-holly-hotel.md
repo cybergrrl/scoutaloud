@@ -5,6 +5,7 @@ description = "It follows Kathy, a food critic in New York City. Her parents ask
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "Drama"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-at-the-holly-hotel/"

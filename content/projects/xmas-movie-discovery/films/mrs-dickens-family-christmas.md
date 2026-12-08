@@ -5,6 +5,7 @@ description = "Looking at the marriage of Charles Dickens through the eyes of hi
 
 [taxonomies]
 xmas_genres = ["Documentary", "History"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/mrs-dickens-family-christmas/"

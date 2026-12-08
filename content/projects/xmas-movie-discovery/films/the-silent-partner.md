@@ -5,6 +5,7 @@ description = "Toronto, Canada. A few days before Christmas, Miles Cullen, a bor
 
 [taxonomies]
 xmas_genres = ["Drama", "Thriller"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-silent-partner/"

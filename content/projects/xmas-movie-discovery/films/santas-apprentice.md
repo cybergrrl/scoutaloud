@@ -5,6 +5,7 @@ description = "Santa doesn't want to retire, but rules are rules and he must tra
 
 [taxonomies]
 xmas_genres = ["Family", "Animation", "Fantasy", "Adventure", "Global"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/santas-apprentice/"

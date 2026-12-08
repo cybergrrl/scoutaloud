@@ -5,6 +5,7 @@ description = "They say the cobbler's children go barefoot, but must the matchma
 
 [taxonomies]
 xmas_genres = ["Romance", "Family", "TV Movie", "Hallmark"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-kiss-at-midnight/"

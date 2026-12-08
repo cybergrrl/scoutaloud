@@ -5,6 +5,7 @@ description = "A TV personality has an on-air snafu and admits she hates Christm
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Drama", "Comedy", "Romance", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/every-christmas-has-a-story/"

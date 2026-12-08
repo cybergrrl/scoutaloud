@@ -5,6 +5,7 @@ description = "While Rachel is stuck in a time loop, reliving the night of her p
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Family", "Comedy", "Hallmark", "Hanukkah", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/round-and-round-2023/"

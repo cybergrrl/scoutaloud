@@ -5,6 +5,7 @@ description = "In the grim Alaskan winter, a naturalist hunts for wolves blamed 
 
 [taxonomies]
 xmas_genres = ["Thriller", "Mystery", "Crime"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/hold-the-dark/"

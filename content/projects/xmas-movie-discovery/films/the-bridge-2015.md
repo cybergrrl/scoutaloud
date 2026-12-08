@@ -5,6 +5,7 @@ description = "The sweeping tale of Molly Callens and Ryan Kelly, two young stud
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Drama", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-bridge-2015/"

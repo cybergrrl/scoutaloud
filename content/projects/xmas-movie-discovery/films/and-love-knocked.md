@@ -5,6 +5,7 @@ description = "When a driven Wall Street executive and a down-to-earth Christmas
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/and-love-knocked/"

@@ -5,6 +5,7 @@ description = "A woman's love for and devotion to a married man results in her b
 
 [taxonomies]
 xmas_genres = ["Drama", "Romance", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/back-street-1932/"

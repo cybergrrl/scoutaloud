@@ -5,6 +5,7 @@ description = "During Christmas and Hanukkah, Rebecca and Hank must go through t
 
 [taxonomies]
 xmas_genres = ["Comedy", "TV Movie", "Hanukkah"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/will-you-merry-me/"

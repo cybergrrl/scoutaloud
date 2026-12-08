@@ -5,6 +5,7 @@ description = "Hundreds of years ago in Lapland, a little boy named Nikolas lose
 
 [taxonomies]
 xmas_genres = ["Fantasy", "Family", "Global"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-story/"

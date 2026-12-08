@@ -5,6 +5,7 @@ description = "In this holiday romantic comedy, a mysterious woman who works at 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Family", "TV Movie"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-mail/"

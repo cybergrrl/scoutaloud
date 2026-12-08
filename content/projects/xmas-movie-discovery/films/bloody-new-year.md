@@ -5,6 +5,7 @@ description = "A group of friends take refuge in an island hotel decorated for N
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/bloody-new-year/"

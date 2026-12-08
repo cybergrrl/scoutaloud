@@ -5,6 +5,7 @@ description = "Mrs Rosie Forrest, aka 'Auntie Roo', has a holiday tradition of i
 
 [taxonomies]
 xmas_genres = ["Horror", "Thriller"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/whoever-slew-auntie-roo/"

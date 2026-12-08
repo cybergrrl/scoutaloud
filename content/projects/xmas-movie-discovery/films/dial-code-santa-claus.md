@@ -5,6 +5,7 @@ description = "Thomas de Frémont, a precocious child obsessed with action films
 
 [taxonomies]
 xmas_genres = ["Thriller", "Horror", "Action", "Adventure", "Global"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/dial-code-santa-claus/"

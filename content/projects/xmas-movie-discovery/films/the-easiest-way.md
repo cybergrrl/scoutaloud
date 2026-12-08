@@ -5,6 +5,7 @@ description = "A virtuous and innocent young woman uneasily gives in to the lavi
 
 [taxonomies]
 xmas_genres = ["Drama", "Romance", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-easiest-way/"

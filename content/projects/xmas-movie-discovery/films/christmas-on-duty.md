@@ -5,6 +5,7 @@ description = "Longtime rivals who trained together at the Basic School in Quant
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "TV Movie", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-on-duty/"

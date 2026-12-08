@@ -5,6 +5,7 @@ description = "On Christmas Eve, Greg, a solitary and taciturn police officer, d
 
 [taxonomies]
 xmas_genres = ["Comedy", "Adventure", "Action", "Global"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/dealing-with-christmas/"

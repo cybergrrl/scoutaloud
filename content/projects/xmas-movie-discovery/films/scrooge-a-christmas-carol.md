@@ -5,6 +5,7 @@ description = "On a cold Christmas Eve, selfish miser Ebenezer Scrooge has one n
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "Fantasy", "A Christmas Carol", "Musical"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/scrooge-a-christmas-carol/"

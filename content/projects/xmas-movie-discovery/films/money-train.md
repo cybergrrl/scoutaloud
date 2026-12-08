@@ -5,6 +5,7 @@ description = "When a vengeful New York transit cop decides to steal a trainload
 
 [taxonomies]
 xmas_genres = ["Action", "Comedy", "Crime"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/money-train/"

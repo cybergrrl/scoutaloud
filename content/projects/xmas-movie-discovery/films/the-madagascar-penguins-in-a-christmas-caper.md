@@ -5,6 +5,7 @@ description = "During the holiday season, when the animals of the Central Park Z
 
 [taxonomies]
 xmas_genres = ["Animation", "Comedy", "Family"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-madagascar-penguins-in-a-christmas-caper/"

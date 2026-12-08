@@ -5,6 +5,7 @@ description = "After moving to a quiet suburban neighborhood, the Seversons meet
 
 [taxonomies]
 xmas_genres = ["Action", "Horror", "Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-at-the-kringles/"

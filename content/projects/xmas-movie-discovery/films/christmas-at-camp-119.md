@@ -5,6 +5,7 @@ description = "Second World War . Field 119 in California (USA ) . War is long o
 
 [taxonomies]
 xmas_genres = ["Drama", "Comedy", "Global"]
+xmas_decades = ["1940s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-at-camp-119/"

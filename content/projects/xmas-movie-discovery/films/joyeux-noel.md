@@ -5,6 +5,7 @@ description = "France, 1914, during World War I. On Christmas Eve, an extraordin
 
 [taxonomies]
 xmas_genres = ["Drama", "War", "Romance", "History", "Global"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/joyeux-noel/"

@@ -5,6 +5,7 @@ description = "Two women, one American and one British, swap homes at Christmast
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-holiday/"

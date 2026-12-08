@@ -5,6 +5,7 @@ description = "Private eye Phillip Marlowe wants to get out of the detective rac
 
 [taxonomies]
 xmas_genres = ["Mystery", "Thriller", "Crime"]
+xmas_decades = ["1940s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/lady-in-the-lake/"

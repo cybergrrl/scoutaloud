@@ -5,6 +5,7 @@ description = "On a flight transporting dangerous convicts, murderer Ryan Weaver
 
 [taxonomies]
 xmas_genres = ["Action", "Thriller", "Crime"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/turbulence/"

@@ -5,6 +5,7 @@ description = "An anonymous donor leaves a donation box in a town every December
 
 [taxonomies]
 xmas_genres = ["Drama", "Global"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/finding-angel/"

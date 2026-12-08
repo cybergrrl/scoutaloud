@@ -5,6 +5,7 @@ description = "In hot water with the mob over an unpaid debt, a con man poses as
 
 [taxonomies]
 xmas_genres = ["Comedy"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/houseguest/"

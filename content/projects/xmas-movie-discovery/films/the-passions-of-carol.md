@@ -5,6 +5,7 @@ description = "Carol Scrooge runs Biva, the most popular erotic magazine for lad
 
 [taxonomies]
 xmas_genres = ["Comedy", "Fantasy", "Horror"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-passions-of-carol/"

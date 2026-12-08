@@ -5,6 +5,7 @@ description = "A fairy tale love-story about pre-med student Paige who falls in 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance", "Royal Christmas"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-prince-me/"

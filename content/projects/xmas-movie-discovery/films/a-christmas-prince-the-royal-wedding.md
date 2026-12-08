@@ -5,6 +5,7 @@ description = "A year after Amber helped Richard secure the crown. The two are s
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "TV Movie", "Royal Christmas"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-christmas-prince-the-royal-wedding/"

@@ -5,6 +5,7 @@ description = "A bloodthirsty maniac in a Santa Claus costume is on the loose!"
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/yule-die/"

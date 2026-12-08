@@ -5,6 +5,7 @@ description = "Business executive Jazmin Carter is known for two things: turning
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-holiday-in-harlem/"

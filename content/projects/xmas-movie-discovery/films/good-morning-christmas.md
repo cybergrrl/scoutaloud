@@ -5,6 +5,7 @@ description = "Two competing TV hosts are sent to a festive small town over Chri
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/good-morning-christmas/"

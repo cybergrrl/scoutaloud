@@ -5,6 +5,7 @@ description = "After ruining her blind date with Miles on Christmas Eve in an at
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "Fantasy", "TV Movie"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/12-dates-of-christmas/"

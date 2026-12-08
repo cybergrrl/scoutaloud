@@ -5,6 +5,7 @@ description = "When a litter of dalmatian puppies are abducted by the minions of
 
 [taxonomies]
 xmas_genres = ["Adventure", "Animation", "Comedy", "Family"]
+xmas_decades = ["1960s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/one-hundred-and-one-dalmatians/"

@@ -5,6 +5,7 @@ description = "Ellie Hartman is an aspiring crafter working in her small town’
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Family", "Comedy", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-in-love-2018/"

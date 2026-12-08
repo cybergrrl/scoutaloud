@@ -5,6 +5,7 @@ description = "When the evil Krad steals Santa's toy bag, he crushes the holiday
 
 [taxonomies]
 xmas_genres = ["Animation", "Comedy", "Family"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-is-here-again/"

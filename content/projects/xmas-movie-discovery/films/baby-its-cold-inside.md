@@ -5,6 +5,7 @@ description = "When a travel agent up for a promotion is directed to forgo her t
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/baby-its-cold-inside/"

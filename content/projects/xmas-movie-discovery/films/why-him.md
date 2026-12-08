@@ -5,6 +5,7 @@ description = "A dad forms a bitter rivalry with his daughter's young rich boyfr
 
 [taxonomies]
 xmas_genres = ["Comedy"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/why-him/"

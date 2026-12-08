@@ -5,6 +5,7 @@ description = "Mr Corbett is a cruel employer to Ben Partridge. One night on New
 
 [taxonomies]
 xmas_genres = ["Fantasy", "Drama"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/mister-corbetts-ghost/"

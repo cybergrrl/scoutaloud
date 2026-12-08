@@ -5,6 +5,7 @@ description = "A postman, S.D. Kluger, decides to answer some of the most common
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "Fantasy", "TV Movie", "Musical"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/santa-claus-is-comin-to-town/"

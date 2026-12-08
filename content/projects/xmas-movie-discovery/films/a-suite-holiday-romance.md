@@ -5,6 +5,7 @@ description = "During Christmas week, Sabrina jumps at the opportunity to ghostw
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Comedy", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-suite-holiday-romance/"

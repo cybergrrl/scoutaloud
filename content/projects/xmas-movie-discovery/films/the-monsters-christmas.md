@@ -5,6 +5,7 @@ description = "On Christmas Eve, a nameless little girl reads 'The Monster's Chr
 
 [taxonomies]
 xmas_genres = ["Family", "Fantasy", "TV Movie", "Adventure"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-monsters-christmas/"

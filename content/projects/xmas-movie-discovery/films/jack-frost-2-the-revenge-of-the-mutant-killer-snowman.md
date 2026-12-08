@@ -5,6 +5,7 @@ description = "The sheriff and his deputies from the first movie decide to take 
 
 [taxonomies]
 xmas_genres = ["Fantasy", "Comedy", "Horror"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/jack-frost-2-the-revenge-of-the-mutant-killer-snowman/"

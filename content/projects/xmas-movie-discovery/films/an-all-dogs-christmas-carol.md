@@ -5,6 +5,7 @@ description = "Charlie, Itchy and Sasha itch and scratch their way through every
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "Comedy", "A Christmas Carol"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/an-all-dogs-christmas-carol/"

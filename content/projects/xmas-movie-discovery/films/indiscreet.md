@@ -5,6 +5,7 @@ description = "A young woman jeopardizes the relationship with the man she loves
 
 [taxonomies]
 xmas_genres = ["Drama", "Romance", "Comedy", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/indiscreet/"

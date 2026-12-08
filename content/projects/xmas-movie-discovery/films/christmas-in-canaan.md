@@ -5,6 +5,7 @@ description = "Set in the 1960s, Christmas in Canaan is a drama about a black fa
 
 [taxonomies]
 xmas_genres = ["Family", "Drama", "TV Movie", "Hallmark"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-in-canaan/"

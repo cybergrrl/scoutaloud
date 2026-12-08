@@ -5,6 +5,7 @@ description = "Island of Java, 1942, during World War II. British Major Jack Cel
 
 [taxonomies]
 xmas_genres = ["Drama", "History", "War"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/merry-christmas-mr-lawrence/"

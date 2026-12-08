@@ -5,6 +5,7 @@ description = "'Tis the season for love, laughter, and one of the most cherished
 
 [taxonomies]
 xmas_genres = ["Music", "Comedy", "Family", "Fantasy", "Drama", "A Christmas Carol", "Musical"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-muppet-christmas-carol/"

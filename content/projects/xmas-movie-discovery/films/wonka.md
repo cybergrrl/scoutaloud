@@ -5,6 +5,7 @@ description = "Willy Wonka – chock-full of ideas and determined to change the 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Family", "Fantasy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/wonka/"

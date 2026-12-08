@@ -5,6 +5,7 @@ description = "Lauren and her best friend Colleen think they have landed their d
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-cheerful-christmas/"

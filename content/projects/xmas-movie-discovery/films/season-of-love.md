@@ -5,6 +5,7 @@ description = "A queer lady holiday movie that follows the lives of three very d
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "Queer"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/season-of-love/"

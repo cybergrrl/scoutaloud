@@ -5,6 +5,7 @@ description = "On Christmas Eve, the Little King sneaks two tramps into the cast
 
 [taxonomies]
 xmas_genres = ["Animation", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-night/"

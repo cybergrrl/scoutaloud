@@ -5,6 +5,7 @@ description = "A snowman comes to life in this charming and playful stop motion 
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "Global"]
+xmas_decades = ["1960s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-snowman-1966/"

@@ -5,6 +5,7 @@ description = "When Wyatt returns home for the holidays to try to convince his m
 
 [taxonomies]
 xmas_genres = ["Drama", "TV Movie", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/dashing-in-december/"

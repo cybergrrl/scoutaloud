@@ -5,6 +5,7 @@ description = "A holiday fable that tells the story of an elderly man discoverin
 
 [taxonomies]
 xmas_genres = ["Drama", "Romance"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/lovely-still/"

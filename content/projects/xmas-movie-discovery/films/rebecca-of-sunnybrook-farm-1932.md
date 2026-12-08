@@ -5,6 +5,7 @@ description = "A young girl from Sunnybrook goes to live with her wealthy relati
 
 [taxonomies]
 xmas_genres = ["Drama", "Romance", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/rebecca-of-sunnybrook-farm-1932/"

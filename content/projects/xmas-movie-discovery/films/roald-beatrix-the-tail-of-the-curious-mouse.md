@@ -5,6 +5,7 @@ description = "Roald & Beatrix, the tail of the curious mouse, a heart-warming C
 
 [taxonomies]
 xmas_genres = ["Family", "Drama"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/roald-beatrix-the-tail-of-the-curious-mouse/"

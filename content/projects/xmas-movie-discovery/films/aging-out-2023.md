@@ -5,6 +5,7 @@ description = "Just months before Jenn's 30th birthday she is dumped by her long
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/aging-out-2023/"

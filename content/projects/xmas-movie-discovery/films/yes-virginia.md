@@ -5,6 +5,7 @@ description = "New York City, 1897. A little girl named Virginia O'Hanlon loves 
 
 [taxonomies]
 xmas_genres = ["Animation", "Family"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/yes-virginia/"

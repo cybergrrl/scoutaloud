@@ -5,6 +5,7 @@ description = "Two rival toy shop owners reluctantly join forces when an unscrup
 
 [taxonomies]
 xmas_genres = ["Family", "Romance", "TV Movie"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-very-merry-toy-store/"

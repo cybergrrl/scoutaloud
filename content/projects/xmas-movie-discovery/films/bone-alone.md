@@ -5,6 +5,7 @@ description = "When a family visits Grandma's house on Christmas Eve, they leave
 
 [taxonomies]
 xmas_genres = ["Comedy", "Family"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/bone-alone/"

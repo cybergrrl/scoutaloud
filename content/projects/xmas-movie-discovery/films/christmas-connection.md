@@ -5,6 +5,7 @@ description = "Adventurous flight attendant Sydney’s plans for a tropical Chri
 
 [taxonomies]
 xmas_genres = ["Drama", "TV Movie", "Mystery", "Romance", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-connection/"

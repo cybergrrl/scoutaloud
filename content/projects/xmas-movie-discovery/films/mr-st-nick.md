@@ -5,6 +5,7 @@ description = "King Nicholas XX is ready to retire and pass the throne to his so
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Fantasy"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/mr-st-nick/"

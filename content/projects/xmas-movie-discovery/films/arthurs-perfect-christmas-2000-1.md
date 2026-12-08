@@ -5,6 +5,7 @@ description = "Arthur, D.W., and their family and friends prepare to make the be
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "Comedy", "TV Movie", "Drama"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/arthurs-perfect-christmas-2000-1/"

@@ -5,6 +5,7 @@ description = "Tired of scaring humans every October 31 with the same old bag of
 
 [taxonomies]
 xmas_genres = ["Fantasy", "Animation", "Family", "Musical"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-nightmare-before-christmas/"

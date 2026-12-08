@@ -5,6 +5,7 @@ description = "Santa narrates the story of Buddy's travels to New York City to m
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "Fantasy", "TV Movie", "Comedy", "Musical"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/elf-buddys-musical-christmas/"

@@ -5,6 +5,7 @@ description = "Rocky Balboa holds the world heavyweight championship, but a new 
 
 [taxonomies]
 xmas_genres = ["Drama"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/rocky-iv/"

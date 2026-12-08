@@ -5,6 +5,7 @@ description = "Sara Shaw is the type of woman who prefers to sit on the sideline
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Drama", "Fantasy", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-wish-for-christmas/"

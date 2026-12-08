@@ -5,6 +5,7 @@ description = "An Afro-Latino family is challenged by seeing their youngest chil
 
 [taxonomies]
 xmas_genres = []
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/another-xmas-dinner/"

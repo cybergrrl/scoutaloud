@@ -5,6 +5,7 @@ description = "Zeus, a Labrador Retriever and a former police dog, has lost his 
 
 [taxonomies]
 xmas_genres = ["Family", "Comedy", "TV Movie"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-dog-who-saved-christmas/"

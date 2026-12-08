@@ -5,6 +5,7 @@ description = "A group of students at a liberal arts college in Minneapolis are 
 
 [taxonomies]
 xmas_genres = ["Horror", "Comedy", "Fantasy", "Mystery", "Adventure"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/potpourri/"

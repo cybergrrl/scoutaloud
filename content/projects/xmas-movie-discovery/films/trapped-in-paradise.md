@@ -5,6 +5,7 @@ description = "Residents of a friendly Pennsylvania town foil three brothers' pl
 
 [taxonomies]
 xmas_genres = ["Comedy", "Crime", "Adventure", "Romance"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/trapped-in-paradise/"

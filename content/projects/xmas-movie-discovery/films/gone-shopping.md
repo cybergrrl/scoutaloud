@@ -5,6 +5,7 @@ description = "A satirical drama about how a nation's obsession with shopping ch
 
 [taxonomies]
 xmas_genres = ["Drama", "Comedy", "Global"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/gone-shopping/"

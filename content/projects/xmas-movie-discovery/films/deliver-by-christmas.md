@@ -5,6 +5,7 @@ description = "Bakery owner Molly meets Josh, a widower who recently moved to to
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/deliver-by-christmas/"

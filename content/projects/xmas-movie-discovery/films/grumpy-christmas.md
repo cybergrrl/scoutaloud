@@ -5,6 +5,7 @@ description = "Bitter, grumpy patriarch Don Servando and his family travel to sp
 
 [taxonomies]
 xmas_genres = ["Comedy", "Global"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/grumpy-christmas/"

@@ -5,6 +5,7 @@ description = "A struggling actor gets a holiday season job as a Christmas chara
 
 [taxonomies]
 xmas_genres = ["Horror", "Thriller", "TV Movie"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/pooka/"

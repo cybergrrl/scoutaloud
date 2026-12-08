@@ -5,6 +5,7 @@ description = "Two music managers must put their history aside to oversee the te
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance", "Family", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/one-december-night/"

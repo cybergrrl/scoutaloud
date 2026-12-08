@@ -5,6 +5,7 @@ description = "In a world where Santa is real and wants to drum up some holiday 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/rescuing-christmas/"

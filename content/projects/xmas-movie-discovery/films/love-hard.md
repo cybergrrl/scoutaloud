@@ -5,6 +5,7 @@ description = "An LA girl, unlucky in love, falls for an East Coast guy on a dat
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/love-hard/"

@@ -5,6 +5,7 @@ description = "Father and stepfather Dusty and Brad join forces to make Christma
 
 [taxonomies]
 xmas_genres = ["Comedy"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/daddys-home-2/"

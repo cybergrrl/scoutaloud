@@ -5,6 +5,7 @@ description = "Gillian Holroyd, a modern-day witch, becomes smitten with her han
 
 [taxonomies]
 xmas_genres = ["Comedy", "Fantasy", "Romance"]
+xmas_decades = ["1950s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/bell-book-and-candle/"

@@ -5,6 +5,7 @@ description = "When an overworked social media manager returns home for Christma
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/pining-for-douglas/"

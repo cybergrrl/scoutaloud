@@ -5,6 +5,7 @@ description = "When their only daughter Blair leaves the family nest, Luther and
 
 [taxonomies]
 xmas_genres = ["Comedy", "Family"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-with-the-kranks/"

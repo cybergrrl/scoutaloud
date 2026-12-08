@@ -5,6 +5,7 @@ description = "The assistant manager of a seaside hotel is left to run the build
 
 [taxonomies]
 xmas_genres = ["Comedy", "Family"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-at-the-riviera/"

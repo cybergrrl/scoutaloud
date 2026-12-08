@@ -5,6 +5,7 @@ description = "During a bitter 1964 Massachusetts winter, young secretary Eileen
 
 [taxonomies]
 xmas_genres = ["Thriller", "Crime", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/eileen-2023/"

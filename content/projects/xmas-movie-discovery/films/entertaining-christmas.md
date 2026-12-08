@@ -5,6 +5,7 @@ description = "Candace, daughter of lifestyle mogul Liz Livingstone, has never l
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Family", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/entertaining-christmas/"

@@ -5,6 +5,7 @@ description = "It is Christmas Eve, and a clumsy elf accidentally shrinks down t
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Family", "Adventure", "Comedy"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/tiny-christmas/"

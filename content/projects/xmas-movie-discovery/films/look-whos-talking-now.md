@@ -5,6 +5,7 @@ description = "When high-powered executive Samantha LeBon hatches a scheme to sp
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "Family"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/look-whos-talking-now/"

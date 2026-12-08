@@ -5,6 +5,7 @@ description = "A spectacular sled race through the village. Frankie-Four-Eyes an
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "Comedy", "Adventure"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/racetime/"

@@ -5,6 +5,7 @@ description = "An oil company is exploring two Arctic sites for oil. The needed 
 
 [taxonomies]
 xmas_genres = ["Drama", "Family"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-night-they-saved-christmas/"

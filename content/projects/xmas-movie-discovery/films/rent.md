@@ -5,6 +5,7 @@ description = "In New York City's gritty East Village, a group of bohemians stri
 
 [taxonomies]
 xmas_genres = ["Drama", "Romance", "Musical", "Queer"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/rent/"

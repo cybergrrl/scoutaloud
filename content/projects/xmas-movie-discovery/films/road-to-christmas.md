@@ -5,6 +5,7 @@ description = "Los Angeles television producer Maggie Baker unwittingly falls fo
 
 [taxonomies]
 xmas_genres = ["Family", "Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/road-to-christmas/"

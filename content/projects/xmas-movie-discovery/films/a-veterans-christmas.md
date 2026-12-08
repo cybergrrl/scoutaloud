@@ -5,6 +5,7 @@ description = "Captain Grace Garland, a decorated U.S. veteran, returns home aft
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Family", "Drama", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-veterans-christmas/"

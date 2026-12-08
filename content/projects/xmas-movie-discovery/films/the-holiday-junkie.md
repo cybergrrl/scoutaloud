@@ -5,6 +5,7 @@ description = "Follows Andie, who runs a decorating company with her mother. Aft
 
 [taxonomies]
 xmas_genres = ["Drama", "TV Movie", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-holiday-junkie/"

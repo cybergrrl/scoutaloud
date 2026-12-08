@@ -5,6 +5,7 @@ description = "Ginny Grainger, a young mother, rediscovers the joy and beauty of
 
 [taxonomies]
 xmas_genres = ["Family", "Fantasy"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/one-magic-christmas/"

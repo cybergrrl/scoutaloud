@@ -5,6 +5,7 @@ description = "Griff Rhys Jones reveals how Dickens created the idea of a tradit
 
 [taxonomies]
 xmas_genres = ["Documentary"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/charles-dickens-and-the-invention-of-christmas/"

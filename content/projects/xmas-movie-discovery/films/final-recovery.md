@@ -5,6 +5,7 @@ description = "When Rodney winds up in the Sage Treatment Facility and in the ca
 
 [taxonomies]
 xmas_genres = ["Horror", "Mystery", "Thriller"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/final-recovery/"

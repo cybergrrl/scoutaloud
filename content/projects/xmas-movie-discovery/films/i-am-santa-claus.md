@@ -5,6 +5,7 @@ description = "Everyone thinks of Santa Claus as a magical figure without flaws,
 
 [taxonomies]
 xmas_genres = ["Drama", "Documentary", "Comedy"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/i-am-santa-claus/"

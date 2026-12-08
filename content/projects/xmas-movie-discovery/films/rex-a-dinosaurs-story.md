@@ -5,6 +5,7 @@ description = "A young girl befriends an infant T-rex after her paleontologist f
 
 [taxonomies]
 xmas_genres = ["Family", "Adventure"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/rex-a-dinosaurs-story/"

@@ -5,6 +5,7 @@ description = "Born under the Christmas Star, Noelle believes she has the gift t
 
 [taxonomies]
 xmas_genres = ["Family", "Comedy"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-christmas-star/"

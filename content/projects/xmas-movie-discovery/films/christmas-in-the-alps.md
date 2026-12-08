@@ -5,6 +5,7 @@ description = "Two estranged sisters reunite as their grandmother’s last wish 
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-in-the-alps/"

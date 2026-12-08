@@ -5,6 +5,7 @@ description = "Hosted by Jiminy Cricket along with Mickey Mouse and Tinker Bell,
 
 [taxonomies]
 xmas_genres = ["Animation", "Comedy", "Family", "TV Movie"]
+xmas_decades = ["1950s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/from-all-of-us-to-all-of-you/"

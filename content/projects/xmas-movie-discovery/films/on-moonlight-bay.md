@@ -5,6 +5,7 @@ description = "The Winfield family moves into a new house in a small town in Ind
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance", "Music", "Musical"]
+xmas_decades = ["1950s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/on-moonlight-bay/"

@@ -5,6 +5,7 @@ description = "A darkly satirical yet heartfelt story set in contemporary Dublin
 
 [taxonomies]
 xmas_genres = []
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/murphy-vs-christmas/"

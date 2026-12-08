@@ -5,6 +5,7 @@ description = "It’s St Nick’s turn for an adventure down the rabbit hole. Th
 
 [taxonomies]
 xmas_genres = ["Animation", "Adventure", "Fantasy", "Family"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-night-before-christmas-in-wonderland/"

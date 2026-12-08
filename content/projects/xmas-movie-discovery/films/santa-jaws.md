@@ -5,6 +5,7 @@ description = "Trying to survive the family Christmas, Cody makes a wish to be a
 
 [taxonomies]
 xmas_genres = ["Action", "Fantasy", "Horror"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/santa-jaws/"

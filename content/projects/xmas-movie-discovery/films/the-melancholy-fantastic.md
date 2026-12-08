@@ -5,6 +5,7 @@ description = "Suffering from her mother's recent suicide, a delusional young gi
 
 [taxonomies]
 xmas_genres = ["Drama", "Fantasy", "Horror", "Romance", "Thriller"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-melancholy-fantastic/"

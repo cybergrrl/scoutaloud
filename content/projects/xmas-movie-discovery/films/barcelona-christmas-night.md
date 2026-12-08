@@ -5,6 +5,7 @@ description = "Multiple love stories unfold in Barcelona during Christmas's Eve.
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "Drama", "Global"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/barcelona-christmas-night/"

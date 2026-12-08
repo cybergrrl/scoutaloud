@@ -5,6 +5,7 @@ description = "Kindhearted Samantha Parkington's world starts to change the day 
 
 [taxonomies]
 xmas_genres = ["Drama", "Family", "TV Movie"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/samantha-an-american-girl-holiday/"

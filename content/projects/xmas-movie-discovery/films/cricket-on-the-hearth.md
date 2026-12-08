@@ -5,6 +5,7 @@ description = "A delightful, animated musical version of Charles Dickens' classi
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "TV Movie"]
+xmas_decades = ["1960s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/cricket-on-the-hearth/"

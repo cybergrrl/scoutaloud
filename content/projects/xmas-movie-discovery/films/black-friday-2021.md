@@ -5,6 +5,7 @@ description = "A group of toy store employees must protect each other from a hor
 
 [taxonomies]
 xmas_genres = ["Horror", "Comedy", "Science Fiction"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/black-friday-2021/"

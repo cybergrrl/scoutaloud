@@ -5,6 +5,7 @@ description = "A tale of a boy from a wealthy family who during his work at the 
 
 [taxonomies]
 xmas_genres = ["Family", "Drama", "Comedy", "Global"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-christmas-tale-2021/"

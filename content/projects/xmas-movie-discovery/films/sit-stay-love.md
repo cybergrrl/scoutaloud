@@ -5,6 +5,7 @@ description = "As Dylan and Annie work together to save an animal rescue and get
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/sit-stay-love/"

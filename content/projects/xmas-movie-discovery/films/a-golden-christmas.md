@@ -5,6 +5,7 @@ description = "After a magical summer together, a nine-year-old boy whispers his
 
 [taxonomies]
 xmas_genres = ["Family", "Romance", "Comedy"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-golden-christmas/"

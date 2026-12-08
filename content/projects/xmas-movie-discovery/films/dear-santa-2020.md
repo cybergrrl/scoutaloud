@@ -5,6 +5,7 @@ description = "An elixir to our current state, \"Dear Santa\" takes us on the fa
 
 [taxonomies]
 xmas_genres = ["Documentary"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/dear-santa-2020/"

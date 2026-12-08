@@ -5,6 +5,7 @@ description = "After failing to get the coveted role of the Sugar Plum Fairy in 
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance", "Drama", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/sugar-plum-twist/"

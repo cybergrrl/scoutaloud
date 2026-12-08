@@ -5,6 +5,7 @@ description = "Mallory Dearborn is one of the best-selling mystery writers in th
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Mystery"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/silent-night-fatal-night/"

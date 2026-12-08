@@ -5,6 +5,7 @@ description = "A man foils an attempted murder, then flees the crew of would-be 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Crime", "Thriller", "Global"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-crossfire/"

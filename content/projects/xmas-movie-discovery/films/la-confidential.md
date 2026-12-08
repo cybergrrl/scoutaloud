@@ -5,6 +5,7 @@ description = "Three detectives in the corrupt and brutal L.A. police force of t
 
 [taxonomies]
 xmas_genres = ["Crime", "Mystery", "Thriller"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/la-confidential/"

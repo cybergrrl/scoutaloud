@@ -5,6 +5,7 @@ description = "This Christmas is different than any other Christmas thus far. Tr
 
 [taxonomies]
 xmas_genres = ["Family", "Queer"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/we-need-a-little-christmas/"

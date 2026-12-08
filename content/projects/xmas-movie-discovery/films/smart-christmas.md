@@ -5,6 +5,7 @@ description = "A tech-savvy nine-year-old ends up in Santa’s workshop on Chris
 
 [taxonomies]
 xmas_genres = ["Comedy", "Family", "Global"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/smart-christmas/"

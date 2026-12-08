@@ -5,6 +5,7 @@ description = "Academy Award-Winning Actress and \"The View\" Co-Host Whoopi Gol
 
 [taxonomies]
 xmas_genres = ["Documentary", "Music"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/decorating-disney-holiday-magic/"

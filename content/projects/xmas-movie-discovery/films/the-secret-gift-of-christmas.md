@@ -5,6 +5,7 @@ description = "Bonnie is a personal shopper who helps her new, widowed client Pa
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-secret-gift-of-christmas/"

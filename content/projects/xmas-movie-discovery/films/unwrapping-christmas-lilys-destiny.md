@@ -5,6 +5,7 @@ description = "Lily, the marketing guru of All Wrapped Up, believes the universe
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Family", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/unwrapping-christmas-lilys-destiny/"

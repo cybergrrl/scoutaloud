@@ -5,6 +5,7 @@ description = "One woman's life is forever changed by an engagement ring meant f
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "Drama", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/something-from-tiffanys/"

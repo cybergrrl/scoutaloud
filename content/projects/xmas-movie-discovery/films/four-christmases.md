@@ -5,6 +5,7 @@ description = "Brad and Kate have made something of an art form out of avoiding 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance", "Drama"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/four-christmases/"

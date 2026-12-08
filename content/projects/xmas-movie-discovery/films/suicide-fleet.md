@@ -5,6 +5,7 @@ description = "Three US sailors aboard a decoy ship fight German U-boats in Worl
 
 [taxonomies]
 xmas_genres = ["Comedy", "Drama", "War", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/suicide-fleet/"

@@ -5,6 +5,7 @@ description = "It's the day before Christmas, the day before John's 21st birthda
 
 [taxonomies]
 xmas_genres = ["Drama", "Romance"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/johns/"

@@ -5,6 +5,7 @@ description = "Aphrodite was made famous back in the day for performing THE time
 
 [taxonomies]
 xmas_genres = ["Music", "Fantasy", "TV Movie", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-new-divas-christmas-carol/"

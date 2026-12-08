@@ -5,6 +5,7 @@ description = "A country-western singer on a trip through the Tennessee mountain
 
 [taxonomies]
 xmas_genres = ["Music", "Fantasy", "TV Movie"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-smoky-mountain-christmas/"

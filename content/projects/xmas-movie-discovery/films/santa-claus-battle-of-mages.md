@@ -5,6 +5,7 @@ description = "Young girl Masha accidentally discovers the organization of snow 
 
 [taxonomies]
 xmas_genres = ["Fantasy", "Action", "Adventure", "Global"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/santa-claus-battle-of-mages/"

@@ -5,6 +5,7 @@ description = "A week before Christmas, Kyon wakes up in a world where the SOS B
 
 [taxonomies]
 xmas_genres = ["Animation", "Science Fiction", "Mystery", "Drama", "Global"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-disappearance-of-haruhi-suzumiya/"

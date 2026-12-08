@@ -5,6 +5,7 @@ description = "A young boy wins a tour through the most magnificent chocolate fa
 
 [taxonomies]
 xmas_genres = ["Adventure", "Comedy", "Family", "Fantasy"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/charlie-and-the-chocolate-factory/"

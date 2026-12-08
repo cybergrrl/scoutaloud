@@ -5,6 +5,7 @@ description = "After witnessing his parents' brutal murder on Christmas Eve, Bil
 
 [taxonomies]
 xmas_genres = ["Horror", "Thriller"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/silent-night-deadly-night-2025/"

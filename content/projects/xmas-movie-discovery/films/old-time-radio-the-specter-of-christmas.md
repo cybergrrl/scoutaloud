@@ -5,6 +5,7 @@ description = "Join the gang as they settle in for a holiday adventure loosely b
 
 [taxonomies]
 xmas_genres = ["Horror", "Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/old-time-radio-the-specter-of-christmas/"

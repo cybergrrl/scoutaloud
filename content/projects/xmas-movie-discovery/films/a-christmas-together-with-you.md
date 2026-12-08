@@ -5,6 +5,7 @@ description = "During the Christmas season, Megan and her father-figure Frank he
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Drama", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-christmas-together-with-you/"

@@ -5,6 +5,7 @@ description = "In the year 3000, Cookie, the rude and obnoxiously funny elf, has
 
 [taxonomies]
 xmas_genres = ["Comedy", "Horror"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-with-cookie-locked-away/"

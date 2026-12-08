@@ -5,6 +5,7 @@ description = "As a parting shot, fired reporter Ann Mitchell prints a fake lett
 
 [taxonomies]
 xmas_genres = ["Drama", "Comedy", "Romance", "Oldies"]
+xmas_decades = ["1940s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/meet-john-doe/"

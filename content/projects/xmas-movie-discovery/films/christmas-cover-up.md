@@ -5,6 +5,7 @@ description = "Best friends Tori, Gwen, and Sam are stuck in entry-level jobs at
 
 [taxonomies]
 xmas_genres = ["Comedy", "Crime", "Drama"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-cover-up/"

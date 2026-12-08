@@ -5,6 +5,7 @@ description = "A trio of unemployed silent film actors are mistaken for real her
 
 [taxonomies]
 xmas_genres = ["Comedy", "Western"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/three-amigos/"

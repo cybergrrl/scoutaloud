@@ -5,6 +5,7 @@ description = "When Santa and his new best friend, Paws, discover that the boys 
 
 [taxonomies]
 xmas_genres = ["Family", "Adventure", "Fantasy"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-search-for-santa-paws/"

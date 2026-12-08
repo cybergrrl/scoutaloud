@@ -5,6 +5,7 @@ description = "It is the New Year's Eve and the employees of an Economics Instit
 
 [taxonomies]
 xmas_genres = ["Music", "Comedy", "Romance", "Global"]
+xmas_decades = ["1950s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/carnival-night/"

@@ -5,6 +5,7 @@ description = "Show dancer Claire finds herself in the New York hotel-suite with
 
 [taxonomies]
 xmas_genres = ["Drama", "Music", "Romance", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/peacock-alley/"

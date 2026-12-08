@@ -5,6 +5,7 @@ description = "Take a unique behind-the-scenes journey (made especially for the 
 
 [taxonomies]
 xmas_genres = ["Documentary"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/gremlins-a-puppet-story/"

@@ -5,6 +5,7 @@ description = "Did you know that the quaint custom of Christmas caroling actuall
 
 [taxonomies]
 xmas_genres = ["Documentary"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-real-story-of-christmas/"

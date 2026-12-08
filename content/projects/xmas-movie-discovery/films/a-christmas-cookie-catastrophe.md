@@ -5,6 +5,7 @@ description = "Annie Cooper has big shoes to fill when she takes over as CEO of 
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Drama", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-christmas-cookie-catastrophe/"

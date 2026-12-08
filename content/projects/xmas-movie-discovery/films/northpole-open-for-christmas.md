@@ -5,6 +5,7 @@ description = "A successful businesswoman, Mackenzie, inherits her beloved aunt'
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Family", "Fantasy", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/northpole-open-for-christmas/"

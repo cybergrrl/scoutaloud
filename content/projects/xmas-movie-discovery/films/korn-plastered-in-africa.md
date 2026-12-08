@@ -5,6 +5,7 @@ description = "Rustic personality Trader Korn recounts his surreal adventures in
 
 [taxonomies]
 xmas_genres = ["Animation", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/korn-plastered-in-africa/"

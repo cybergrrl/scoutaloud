@@ -5,6 +5,7 @@ description = "When Gerda befriends penniless Kay their growing friendship is cu
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Fantasy", "Science Fiction", "Family"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-snow-queen/"

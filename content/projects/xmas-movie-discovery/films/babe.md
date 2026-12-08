@@ -5,6 +5,7 @@ description = "Babe is a little pig who doesn't quite know his place in the worl
 
 [taxonomies]
 xmas_genres = ["Fantasy", "Drama", "Comedy", "Family"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/babe/"

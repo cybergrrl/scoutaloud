@@ -5,6 +5,7 @@ description = "When the ambitious of a beloved toy company faces a looming corpo
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-toymakers-christmas-romance/"

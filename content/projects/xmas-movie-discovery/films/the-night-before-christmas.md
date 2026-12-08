@@ -5,6 +5,7 @@ description = "A narrator sings the opening stanzas of the classic poem while we
 
 [taxonomies]
 xmas_genres = ["Animation", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-night-before-christmas/"

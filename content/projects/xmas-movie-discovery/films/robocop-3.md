@@ -5,6 +5,7 @@ description = "The mega corporation Omni Consumer Products is still bent on crea
 
 [taxonomies]
 xmas_genres = ["Action", "Science Fiction", "Thriller"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/robocop-3/"

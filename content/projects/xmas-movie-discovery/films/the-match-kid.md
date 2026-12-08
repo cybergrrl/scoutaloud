@@ -5,6 +5,7 @@ description = "Twisted take on \"The Little Match Girl\". Cartoon child abuse at
 
 [taxonomies]
 xmas_genres = ["Animation", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-match-kid/"

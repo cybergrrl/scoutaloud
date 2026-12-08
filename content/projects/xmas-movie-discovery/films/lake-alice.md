@@ -5,6 +5,7 @@ description = "The Thomas family goes out to their forest cabin to celebrate Chr
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/lake-alice/"

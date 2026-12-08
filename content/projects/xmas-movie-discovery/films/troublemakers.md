@@ -5,6 +5,7 @@ description = "Two brothers who hate themselves are going to spend Christmas wit
 
 [taxonomies]
 xmas_genres = ["Western", "Comedy", "Romance", "Global"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/troublemakers/"

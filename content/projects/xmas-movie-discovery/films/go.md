@@ -5,6 +5,7 @@ description = "A supermarket clerk decides to step in for an absent drug dealer,
 
 [taxonomies]
 xmas_genres = ["Crime", "Comedy", "Thriller", "Queer"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/go/"

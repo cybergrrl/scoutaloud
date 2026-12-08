@@ -5,6 +5,7 @@ description = "In early 1960s Northern England, Frank Machin is mean, tough and 
 
 [taxonomies]
 xmas_genres = ["Drama"]
+xmas_decades = ["1960s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/this-sporting-life/"

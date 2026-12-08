@@ -5,6 +5,7 @@ description = "When Ava wishes her parents would go away for winter break, the n
 
 [taxonomies]
 xmas_genres = ["Family", "Global"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/hotel-sinestra/"

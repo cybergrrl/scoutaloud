@@ -5,6 +5,7 @@ description = "Isabella takes her granddaughter to Ireland to stay with a famous
 
 [taxonomies]
 xmas_genres = ["Drama", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/an-old-fashioned-christmas/"

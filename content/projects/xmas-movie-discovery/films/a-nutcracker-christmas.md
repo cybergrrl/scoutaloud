@@ -5,6 +5,7 @@ description = "When her niece is cast in The Philadelphia Ballet’s production 
 
 [taxonomies]
 xmas_genres = ["Drama", "Family", "TV Movie", "Romance", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-nutcracker-christmas/"

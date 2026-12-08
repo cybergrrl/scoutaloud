@@ -5,6 +5,7 @@ description = "Inspired by the true story of University of Virginia basketball s
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Family", "Hanukkah"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/full-court-miracle/"

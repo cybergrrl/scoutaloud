@@ -5,6 +5,7 @@ description = "When Summer’s mother Vivian moves in with her and her young dau
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-magical-christmas-village/"

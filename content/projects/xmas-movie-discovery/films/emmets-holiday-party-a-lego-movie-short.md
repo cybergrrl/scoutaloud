@@ -5,6 +5,7 @@ description = "There’s nothing like the holidays in Apocalypseburg!"
 
 [taxonomies]
 xmas_genres = ["Animation", "Comedy", "Family", "Fantasy"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/emmets-holiday-party-a-lego-movie-short/"

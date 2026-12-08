@@ -5,6 +5,7 @@ description = "Led by Woody, Andy's toys live happily in his room until Andy's b
 
 [taxonomies]
 xmas_genres = ["Family", "Comedy", "Animation", "Adventure"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/toy-story/"

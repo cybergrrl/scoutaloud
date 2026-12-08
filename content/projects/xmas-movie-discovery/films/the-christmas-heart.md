@@ -5,6 +5,7 @@ description = "The tight-knit neighbors on Arthur Avenue have proudly lit Christ
 
 [taxonomies]
 xmas_genres = ["Drama", "Family", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-heart/"

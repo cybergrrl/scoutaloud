@@ -5,6 +5,7 @@ description = "When an actual, honest-to-goodness royal princess runs off from h
 
 [taxonomies]
 xmas_genres = ["Family", "Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/once-upon-a-holiday/"

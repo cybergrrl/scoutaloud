@@ -5,6 +5,7 @@ description = "Riley Thomas is sent by her profit-obsessed boss to shut down one
 
 [taxonomies]
 xmas_genres = ["Comedy", "TV Movie"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-christmas-in-vermont/"

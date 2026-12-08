@@ -5,6 +5,7 @@ description = "Young siblings use a magic pen from Santa to wish for their paren
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/letters-to-santa-2023/"

@@ -5,6 +5,7 @@ description = "The Christmas Board of Directors has decided to cancel Christmas 
 
 [taxonomies]
 xmas_genres = ["Family", "Fantasy", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/cancel-christmas/"

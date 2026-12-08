@@ -5,6 +5,7 @@ description = "This isn't just a Christmas miracle... It's Christmas magic! In t
 
 [taxonomies]
 xmas_genres = ["Family"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/shelby-the-dog-who-saved-christmas/"

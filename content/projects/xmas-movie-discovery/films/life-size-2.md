@@ -5,6 +5,7 @@ description = "Grace Manning is in the middle of her quarter-life crisis, realiz
 
 [taxonomies]
 xmas_genres = ["Family", "Fantasy", "Queer"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/life-size-2/"

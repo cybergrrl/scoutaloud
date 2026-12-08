@@ -5,6 +5,7 @@ description = "When a psychotic Santa tries to destroy Chanukah by hypnotizing J
 
 [taxonomies]
 xmas_genres = ["Action", "Comedy", "Hanukkah"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-hebrew-hammer/"

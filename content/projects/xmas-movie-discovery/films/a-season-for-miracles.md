@@ -5,6 +5,7 @@ description = "A miracle occurs for a homeless family consisting of two wayward 
 
 [taxonomies]
 xmas_genres = ["Drama", "Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-season-for-miracles/"

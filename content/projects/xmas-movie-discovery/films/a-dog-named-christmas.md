@@ -5,6 +5,7 @@ description = "A developmentally challenged young man with a penchant for caring
 
 [taxonomies]
 xmas_genres = ["Family", "Drama", "TV Movie", "Hallmark"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-dog-named-christmas/"

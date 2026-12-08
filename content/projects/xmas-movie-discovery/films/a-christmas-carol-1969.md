@@ -5,6 +5,7 @@ description = "On Christmas Eve, an old miser named Ebenezer Scrooge is visited 
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "A Christmas Carol"]
+xmas_decades = ["1960s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-christmas-carol-1969/"

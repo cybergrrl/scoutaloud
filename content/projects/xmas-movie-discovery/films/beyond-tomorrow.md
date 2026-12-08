@@ -5,6 +5,7 @@ description = "The ghosts of three elderly industrialists killed in an airplane 
 
 [taxonomies]
 xmas_genres = ["Drama", "Fantasy", "Romance"]
+xmas_decades = ["1940s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/beyond-tomorrow/"

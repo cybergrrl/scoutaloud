@@ -5,6 +5,7 @@ description = "Reunited for the holidays, a group of friends raised together in 
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/dead-by-christmas/"

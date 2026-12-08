@@ -5,6 +5,7 @@ description = "Twenty years after the modern world's most notorious child murder
 
 [taxonomies]
 xmas_genres = ["Documentary", "Crime", "Drama"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/casting-jonbenet/"

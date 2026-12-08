@@ -5,6 +5,7 @@ description = "Julie is adjusting to being a single mother to a grieving child w
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Drama", "Romance", "Hallmark", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/we-need-a-little-christmas-2022/"

@@ -5,6 +5,7 @@ description = "Mark 13 is a government-built killing machine programmed with art
 
 [taxonomies]
 xmas_genres = ["Horror", "Science Fiction", "Thriller"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/hardware/"

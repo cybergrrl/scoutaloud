@@ -5,6 +5,7 @@ description = "Jules Claus has embraced Christmas again and is getting ready for
 
 [taxonomies]
 xmas_genres = ["Family", "Comedy", "Fantasy", "Global"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-claus-family-2/"

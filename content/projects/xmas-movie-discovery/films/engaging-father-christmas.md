@@ -5,6 +5,7 @@ description = "It's Christmas and Miranda leaves Seattle with a suitcase full of
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Drama", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/engaging-father-christmas/"

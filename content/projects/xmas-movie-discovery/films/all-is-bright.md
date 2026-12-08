@@ -5,6 +5,7 @@ description = "Two ne’er-do-wells from Quebec travel to New York City with a s
 
 [taxonomies]
 xmas_genres = ["Comedy", "Drama"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/all-is-bright/"

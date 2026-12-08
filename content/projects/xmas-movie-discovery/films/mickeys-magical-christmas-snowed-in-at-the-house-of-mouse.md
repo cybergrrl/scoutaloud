@@ -5,6 +5,7 @@ description = "When a huge snowstorm leaves everyone stranded, Mickey and all of
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "Comedy"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/mickeys-magical-christmas-snowed-in-at-the-house-of-mouse/"

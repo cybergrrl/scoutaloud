@@ -5,6 +5,7 @@ description = "Just before the holidays Jessica Lew is ending her tenure as the 
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-with-the-darlings/"

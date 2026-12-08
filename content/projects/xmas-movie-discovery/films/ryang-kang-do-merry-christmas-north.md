@@ -5,6 +5,7 @@ description = "When a boy from North Korea finds a unique Christmas gift sent up
 
 [taxonomies]
 xmas_genres = ["Family", "Comedy", "Drama", "Global"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/ryang-kang-do-merry-christmas-north/"

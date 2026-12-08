@@ -5,6 +5,7 @@ description = "Ray and Ken, two hit men, are in Bruges, Belgium, waiting for the
 
 [taxonomies]
 xmas_genres = ["Comedy", "Drama", "Crime"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/in-bruges/"

@@ -5,6 +5,7 @@ description = "A group of old friends have a tradition of going to a public bath
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance", "Global"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-irony-of-fate-or-enjoy-your-bath/"

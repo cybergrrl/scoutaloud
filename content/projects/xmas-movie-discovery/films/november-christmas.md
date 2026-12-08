@@ -5,6 +5,7 @@ description = "A young father asks for pumpkins at the local farm stand. \"In Au
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Drama", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/november-christmas/"

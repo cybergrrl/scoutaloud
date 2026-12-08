@@ -5,6 +5,7 @@ description = "On Christmas Eve in the Spanish quarter of L.A. police try to arr
 
 [taxonomies]
 xmas_genres = ["Drama"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/miracle-on-main-street/"

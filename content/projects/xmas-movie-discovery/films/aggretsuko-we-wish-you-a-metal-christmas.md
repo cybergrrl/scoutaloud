@@ -5,6 +5,7 @@ description = "Red panda Retsuko, worked to the bone, unleashes her frustration 
 
 [taxonomies]
 xmas_genres = ["Animation", "Comedy"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/aggretsuko-we-wish-you-a-metal-christmas/"

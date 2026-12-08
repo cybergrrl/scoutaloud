@@ -5,6 +5,7 @@ description = "A killer in a Santa Claus suit returns to the quiet town that bur
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/psycho-santa-2/"

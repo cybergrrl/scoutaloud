@@ -5,6 +5,7 @@ description = "After a twist of fate brings their families together for Christma
 
 [taxonomies]
 xmas_genres = ["Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/best-christmas-ever-2023/"

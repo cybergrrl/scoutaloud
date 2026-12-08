@@ -5,6 +5,7 @@ description = "From the dark and twisted imaginations of Jay Byrne and Michael W
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/you-better-watch-out/"

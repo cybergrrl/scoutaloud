@@ -5,6 +5,7 @@ description = "Nestor the donkey is a bit of an oddity--his long ears are enough
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "Drama"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/nestor-the-long-eared-christmas-donkey/"

@@ -5,6 +5,7 @@ description = "As Christmas approaches, a department store worker whose life lac
 
 [taxonomies]
 xmas_genres = ["Romance", "Drama", "TV Movie", "Fantasy", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-shoe-addicts-christmas/"

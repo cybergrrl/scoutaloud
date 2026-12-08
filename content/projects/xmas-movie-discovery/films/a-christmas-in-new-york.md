@@ -5,6 +5,7 @@ description = "Six romantic stories unfold in a New York hotel during the week l
 
 [taxonomies]
 xmas_genres = ["Romance", "Drama", "Queer"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-christmas-in-new-york/"

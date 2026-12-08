@@ -5,6 +5,7 @@ description = "After a man dressed as Santa Claus brutally murders Billy Chapman
 
 [taxonomies]
 xmas_genres = ["Thriller", "Horror"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/silent-night-deadly-night/"

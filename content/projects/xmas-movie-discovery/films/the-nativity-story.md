@@ -5,6 +5,7 @@ description = "Mary and Joseph make the hard journey to Bethlehem for a blessed 
 
 [taxonomies]
 xmas_genres = ["Drama"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-nativity-story/"

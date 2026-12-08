@@ -5,6 +5,7 @@ description = "Two lifelong friends embark on a hometown holiday walking tour th
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/an-inseparable-christmas/"

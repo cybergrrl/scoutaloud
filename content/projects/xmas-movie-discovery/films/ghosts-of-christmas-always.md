@@ -5,6 +5,7 @@ description = "Katherine is a Ghost of Christmas Present and she must help one s
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Drama", "Romance", "A Christmas Carol", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/ghosts-of-christmas-always/"

@@ -5,6 +5,7 @@ description = "When Graham decides to surprise his family by traveling home for 
 
 [taxonomies]
 xmas_genres = ["Romance", "Comedy", "TV Movie", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/exmas-2023/"

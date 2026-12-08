@@ -5,6 +5,7 @@ description = "Christmas is approaching, and Paul's adopted sister Alana is comi
 
 [taxonomies]
 xmas_genres = ["Comedy", "Queer"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-perfect-wedding/"

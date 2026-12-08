@@ -5,6 +5,7 @@ description = "Adapted from a series of short stories by Norwegian author Levi H
 
 [taxonomies]
 xmas_genres = ["Drama", "Comedy", "Global"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/home-for-christmas-2011/"

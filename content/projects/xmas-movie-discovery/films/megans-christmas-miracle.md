@@ -5,6 +5,7 @@ description = "Christmas story about a teenage girl that finds hope in a magical
 
 [taxonomies]
 xmas_genres = ["Family"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/megans-christmas-miracle/"

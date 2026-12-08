@@ -5,6 +5,7 @@ description = "Set in cold rural Quebec at Christmas time, we follow the coming 
 
 [taxonomies]
 xmas_genres = ["Drama", "Global"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/mon-oncle-antoine/"

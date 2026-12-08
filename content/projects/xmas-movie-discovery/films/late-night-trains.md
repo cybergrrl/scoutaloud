@@ -5,6 +5,7 @@ description = "Two young women, Margaret and Lisa, are set to take the overnight
 
 [taxonomies]
 xmas_genres = ["Thriller", "Horror"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/late-night-trains/"

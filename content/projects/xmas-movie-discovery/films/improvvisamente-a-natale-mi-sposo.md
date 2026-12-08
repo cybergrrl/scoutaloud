@@ -5,6 +5,7 @@ description = ""
 
 [taxonomies]
 xmas_genres = ["Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/improvvisamente-a-natale-mi-sposo/"

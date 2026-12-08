@@ -5,6 +5,7 @@ description = "An entrepreneur brokering a sponsorship to build the city zoo's n
 
 [taxonomies]
 xmas_genres = ["Drama", "Romance"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-at-the-zoo/"

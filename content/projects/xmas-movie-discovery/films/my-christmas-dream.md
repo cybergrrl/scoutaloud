@@ -5,6 +5,7 @@ description = "A department store manager sets out to create an amazing holiday 
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Comedy", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/my-christmas-dream/"

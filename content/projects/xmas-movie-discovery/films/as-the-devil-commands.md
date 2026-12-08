@@ -5,6 +5,7 @@ description = "Slowly dying of a terminal  illness, wealthy invalid John Duncan 
 
 [taxonomies]
 xmas_genres = ["Mystery", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/as-the-devil-commands/"

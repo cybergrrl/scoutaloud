@@ -5,6 +5,7 @@ description = "Yuko dreams of being a best selling children's author, but as an 
 
 [taxonomies]
 xmas_genres = ["Romance", "Drama", "Global"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/future-memories-last-christmas/"

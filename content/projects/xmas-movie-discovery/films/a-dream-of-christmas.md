@@ -5,6 +5,7 @@ description = "When a restless young married woman is granted a wish by a Christ
 
 [taxonomies]
 xmas_genres = ["Drama", "Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-dream-of-christmas/"

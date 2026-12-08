@@ -5,6 +5,7 @@ description = "A musical adaptation of Charles Dickens' classic ghost tale starr
 
 [taxonomies]
 xmas_genres = ["Fantasy", "Drama", "Family", "A Christmas Carol", "Musical"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/scrooge-1970/"

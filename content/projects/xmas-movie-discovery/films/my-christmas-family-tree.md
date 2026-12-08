@@ -5,6 +5,7 @@ description = "When Vanessa receives the results from her Family Tree DNA test, 
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance", "Drama", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/my-christmas-family-tree/"

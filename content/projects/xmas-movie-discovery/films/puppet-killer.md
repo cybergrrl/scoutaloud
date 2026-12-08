@@ -5,6 +5,7 @@ description = "While celebrating Christmas at a cabin in the woods, a group of h
 
 [taxonomies]
 xmas_genres = ["Comedy", "Horror"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/puppet-killer/"

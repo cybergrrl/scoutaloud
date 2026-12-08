@@ -5,6 +5,7 @@ description = "Billie is a workaholic realtor who heads home for Christmas but h
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Comedy", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/barking-all-the-way/"

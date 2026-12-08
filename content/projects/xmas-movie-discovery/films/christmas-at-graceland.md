@@ -5,6 +5,7 @@ description = "Laurel, a Chicago-based business executive, travels to Memphis to
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Family", "Romance", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-at-graceland/"

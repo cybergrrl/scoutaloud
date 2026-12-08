@@ -5,6 +5,7 @@ description = "Kaley, a young Au Pair, finds herself unable to return home for t
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance", "Family"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/snowed-in-for-christmas/"

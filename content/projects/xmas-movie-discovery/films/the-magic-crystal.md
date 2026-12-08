@@ -5,6 +5,7 @@ description = "A magic crystal causes double the number of gifts Santa can deliv
 
 [taxonomies]
 xmas_genres = ["Animation", "Adventure", "Family"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-magic-crystal/"

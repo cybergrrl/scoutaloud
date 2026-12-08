@@ -5,6 +5,7 @@ description = "A dysfunctional family awake on Christmas morning to discover the
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/await-further-instructions/"

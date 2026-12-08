@@ -5,6 +5,7 @@ description = "The Winter Feast is Po's favorite holiday. Every year he and his 
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "TV Movie", "Comedy", "Fantasy"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/kung-fu-panda-holiday/"

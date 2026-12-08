@@ -5,6 +5,7 @@ description = "A charming but ruthless criminal holds the family of a bank manag
 
 [taxonomies]
 xmas_genres = ["Crime", "Drama", "Thriller"]
+xmas_decades = ["1960s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/cash-on-demand/"

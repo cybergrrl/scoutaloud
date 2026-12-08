@@ -5,6 +5,7 @@ description = "Mr. Angel goes winter sporting and at the same time investigates 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Global"]
+xmas_decades = ["1950s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/angel-in-the-mountains/"

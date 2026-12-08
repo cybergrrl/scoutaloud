@@ -5,6 +5,7 @@ description = "A comedy about the new alternative family and how different famil
 
 [taxonomies]
 xmas_genres = ["Comedy", "Drama", "Global", "Queer"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-holy-mess/"

@@ -5,6 +5,7 @@ description = "Talia and her childhood best friend Anderson unexpectedly reunite
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Drama", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-fabled-holiday/"

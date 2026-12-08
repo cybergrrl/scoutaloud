@@ -5,6 +5,7 @@ description = "After a variety of mysterious gifts and good deeds pop up around 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Romance"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/honeys-christmas-wish/"

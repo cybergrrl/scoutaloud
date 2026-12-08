@@ -5,6 +5,7 @@ description = "After opening a 100-year-old time capsule and finding her grandfa
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-christmas-treasure/"

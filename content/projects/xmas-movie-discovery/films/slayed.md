@@ -5,6 +5,7 @@ description = "Five years after a Christmas Eve massacre in Harris County, AZ, w
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/slayed/"

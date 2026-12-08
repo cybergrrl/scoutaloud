@@ -5,6 +5,7 @@ description = "Sportswriter Andy Farmer moves with his schoolteacher wife Elizab
 
 [taxonomies]
 xmas_genres = ["Comedy"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/funny-farm/"

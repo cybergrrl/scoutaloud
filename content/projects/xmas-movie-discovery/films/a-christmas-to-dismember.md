@@ -5,6 +5,7 @@ description = "Cameron is part of the most popular clique at school...and most h
 
 [taxonomies]
 xmas_genres = []
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-christmas-to-dismember/"

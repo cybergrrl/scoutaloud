@@ -5,6 +5,7 @@ description = "At the height of her career, investigative journalist Hannah Dunb
 
 [taxonomies]
 xmas_genres = ["Family", "Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/family-for-christmas/"

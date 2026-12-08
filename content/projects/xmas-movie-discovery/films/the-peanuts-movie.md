@@ -5,6 +5,7 @@ description = "Born loser Charlie Brown’s ordinary winter is turned upside dow
 
 [taxonomies]
 xmas_genres = ["Animation", "Comedy", "Family"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-peanuts-movie/"

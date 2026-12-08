@@ -5,6 +5,7 @@ description = "A Christmas wish gives Renee the successful life she’d always d
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/take-me-back-for-christmas/"

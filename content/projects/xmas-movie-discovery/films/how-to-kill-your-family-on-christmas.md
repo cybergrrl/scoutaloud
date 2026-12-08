@@ -5,6 +5,7 @@ description = "A pair off their rocker grandparents kidnap a 8th grader to prese
 
 [taxonomies]
 xmas_genres = ["Horror", "Mystery", "Family", "Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/how-to-kill-your-family-on-christmas/"

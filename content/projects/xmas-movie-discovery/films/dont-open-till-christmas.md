@@ -5,6 +5,7 @@ description = "It's just days before Christmas in London, but not everyone is fu
 
 [taxonomies]
 xmas_genres = ["Thriller", "Horror", "Mystery"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/dont-open-till-christmas/"

@@ -5,6 +5,7 @@ description = "Tower Sky, a luxurious building complex, has organised a lavish C
 
 [taxonomies]
 xmas_genres = ["Action", "Drama", "Global"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-tower-2012/"

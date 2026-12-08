@@ -5,6 +5,7 @@ description = ""
 
 [taxonomies]
 xmas_genres = ["Animation"]
+xmas_decades = ["1950s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-jollities/"

@@ -5,6 +5,7 @@ description = "When aspiring romance novelist Kim Rossi is unceremoniously dumpe
 
 [taxonomies]
 xmas_genres = ["Drama", "TV Movie", "Romance", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-mistletoe-inn/"

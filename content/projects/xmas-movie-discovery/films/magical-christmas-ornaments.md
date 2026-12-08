@@ -5,6 +5,7 @@ description = "When Marie begins receiving ornaments from her mother, a new coin
 
 [taxonomies]
 xmas_genres = ["Romance", "Drama", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/magical-christmas-ornaments/"

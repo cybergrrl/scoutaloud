@@ -5,6 +5,7 @@ description = "In 1950s New York, a department-store clerk who dreams of a bette
 
 [taxonomies]
 xmas_genres = ["Romance", "Drama", "Queer"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/carol-2015/"

@@ -5,6 +5,7 @@ description = "A comedy about a married couple -- he's a sports lawyer, she's a 
 
 [taxonomies]
 xmas_genres = ["Comedy"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/scenes-from-a-mall/"

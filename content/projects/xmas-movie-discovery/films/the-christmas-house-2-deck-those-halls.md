@@ -5,6 +5,7 @@ description = "The Mitchell brothers compete to see who can create the best Chri
 
 [taxonomies]
 xmas_genres = ["Romance", "Drama", "TV Movie", "Hallmark", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-house-2-deck-those-halls/"

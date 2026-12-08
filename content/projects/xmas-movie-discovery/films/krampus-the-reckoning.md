@@ -5,6 +5,7 @@ description = "Zoe, a strange child has a not so imaginary friend the Krampus wh
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/krampus-the-reckoning/"

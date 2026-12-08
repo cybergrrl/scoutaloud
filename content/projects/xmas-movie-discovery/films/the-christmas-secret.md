@@ -5,6 +5,7 @@ description = "In this magical story, a scientist sets out to prove that reindee
 
 [taxonomies]
 xmas_genres = ["Family", "Fantasy", "Drama", "TV Movie", "Hallmark"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-secret/"

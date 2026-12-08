@@ -5,6 +5,7 @@ description = "Terrorists led by an android take over a nuclear plant and threat
 
 [taxonomies]
 xmas_genres = ["Science Fiction", "Action"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/project-shadowchaser-ii/"

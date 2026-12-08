@@ -5,6 +5,7 @@ description = "After breaking up with her long-term boyfriend just before the ho
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-sweetest-christmas/"

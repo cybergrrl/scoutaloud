@@ -5,6 +5,7 @@ description = "At Christmastime in Bikini Bottom, everyone's excited except Plan
 
 [taxonomies]
 xmas_genres = ["Family", "Animation", "Comedy", "TV Movie"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/its-a-spongebob-christmas/"

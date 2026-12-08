@@ -5,6 +5,7 @@ description = "It's Christmas eve. An inebriated dad brings home to his adolesce
 
 [taxonomies]
 xmas_genres = ["Comedy", "Horror"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/scary-little-fuckers-a-christmas-movie/"

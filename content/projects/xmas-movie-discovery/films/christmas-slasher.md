@@ -5,6 +5,7 @@ description = "When a couple of college kids decide to go on a hunting trip for 
 
 [taxonomies]
 xmas_genres = ["Horror", "Drama", "Crime", "Thriller", "Fantasy", "Mystery"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-slasher/"

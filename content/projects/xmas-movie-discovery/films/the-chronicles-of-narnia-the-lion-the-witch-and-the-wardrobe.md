@@ -5,6 +5,7 @@ description = "Four kids travel through a wardrobe to the land of Narnia and lea
 
 [taxonomies]
 xmas_genres = ["Adventure", "Family", "Fantasy"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-chronicles-of-narnia-the-lion-the-witch-and-the-wardrobe/"

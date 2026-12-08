@@ -5,6 +5,7 @@ description = "When a scandal upends a famous TV mother’s life ahead of the ho
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/following-yonder-star/"

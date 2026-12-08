@@ -5,6 +5,7 @@ description = "Lady, a golden cocker spaniel, meets up with a mongrel dog who ca
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "Romance", "Adventure", "Comedy"]
+xmas_decades = ["1950s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/lady-and-the-tramp/"

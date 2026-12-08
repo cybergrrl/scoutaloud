@@ -5,6 +5,7 @@ description = "In the small town of Rockwell, Maine in October 1957, a giant met
 
 [taxonomies]
 xmas_genres = ["Animation", "Drama", "Family", "Science Fiction", "Adventure"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-iron-giant/"

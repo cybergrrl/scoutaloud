@@ -5,6 +5,7 @@ description = "An aspiring fashion designer falls in love with her socialite cli
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Comedy", "Drama", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/royal-new-years-eve/"

@@ -5,6 +5,7 @@ description = "Martians fear their children have become lazy and joyless due to 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Fantasy", "Science Fiction"]
+xmas_decades = ["1960s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/santa-claus-conquers-the-martians/"

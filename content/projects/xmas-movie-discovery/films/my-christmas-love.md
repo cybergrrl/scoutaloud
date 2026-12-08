@@ -5,6 +5,7 @@ description = "A hopeless romantic who can’t ever seem to give a guy a real ch
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Comedy", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/my-christmas-love/"

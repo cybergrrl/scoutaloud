@@ -5,6 +5,7 @@ description = "A lifetime of taking shots has ended Rocky’s career, and a croo
 
 [taxonomies]
 xmas_genres = ["Drama"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/rocky-v/"

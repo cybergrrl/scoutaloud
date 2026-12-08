@@ -5,6 +5,7 @@ description = "An innocent girl is mistaken for one of the loose women at a Chri
 
 [taxonomies]
 xmas_genres = ["Music", "Romance", "Comedy", "Global", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/un-soir-de-reveillon/"

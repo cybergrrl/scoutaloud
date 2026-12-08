@@ -5,6 +5,7 @@ description = "On Christmas Eve, a little boy named Timmy was read a Christmas s
 
 [taxonomies]
 xmas_genres = ["Comedy", "Family", "Animation"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-christmas-story/"

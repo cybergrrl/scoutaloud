@@ -5,6 +5,7 @@ description = "Three kids and their Dad move from L.A to Edmonton. When they go 
 
 [taxonomies]
 xmas_genres = ["Comedy"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-in-wonderland/"

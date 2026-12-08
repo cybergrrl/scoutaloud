@@ -5,6 +5,7 @@ description = "Sparks fly between a romance novelist and a blacksmith as they tr
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-at-maple-creek/"

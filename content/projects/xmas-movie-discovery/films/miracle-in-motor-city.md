@@ -5,6 +5,7 @@ description = "Amber Dupont bites off more than she can chew when she takes char
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Drama", "Romance"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/miracle-in-motor-city/"

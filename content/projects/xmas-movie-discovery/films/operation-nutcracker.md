@@ -5,6 +5,7 @@ description = "When an antique nutcracker set to be auctioned at the Warby famil
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Comedy", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/operation-nutcracker/"

@@ -5,6 +5,7 @@ description = "Eddie Garrick is a good-hearted man who has lost his belief in th
 
 [taxonomies]
 xmas_genres = ["Fantasy", "Family", "Comedy"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/dashing-through-the-snow-2023/"

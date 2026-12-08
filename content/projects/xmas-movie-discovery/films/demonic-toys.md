@@ -5,6 +5,7 @@ description = "While on a stakeout, Judith Gray, a beautiful, tough cop, is trap
 
 [taxonomies]
 xmas_genres = ["Horror", "Comedy"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/demonic-toys/"

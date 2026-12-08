@@ -5,6 +5,7 @@ description = "NATURE presents Christmas in Yellowstone, a breathtaking look at 
 
 [taxonomies]
 xmas_genres = ["Documentary"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-in-yellowstone/"

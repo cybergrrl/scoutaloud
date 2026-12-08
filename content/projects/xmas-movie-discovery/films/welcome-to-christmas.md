@@ -5,6 +5,7 @@ description = "Resort developer Madison Lane is tasked with finding a location f
 
 [taxonomies]
 xmas_genres = ["Romance", "Drama", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/welcome-to-christmas/"

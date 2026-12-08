@@ -5,6 +5,7 @@ description = "A gangster's son is accidentally killed during a drunken dispute 
 
 [taxonomies]
 xmas_genres = ["Crime", "Drama", "Thriller", "Global"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/one-nite-in-mongkok/"

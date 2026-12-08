@@ -5,6 +5,7 @@ description = "The events of a crisis hotline business on one crazy night during
 
 [taxonomies]
 xmas_genres = ["Comedy", "Drama", "Romance"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/mixed-nuts/"

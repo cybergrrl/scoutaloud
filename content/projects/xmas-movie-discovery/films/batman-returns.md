@@ -5,6 +5,7 @@ description = "The monstrous Penguin, who dwells in the sewers beneath Gotham, j
 
 [taxonomies]
 xmas_genres = ["Action", "Fantasy"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/batman-returns/"

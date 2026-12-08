@@ -5,6 +5,7 @@ description = "The Mouse King casts an evil spell over Clara that causes her to 
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "Musical"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/barbie-in-the-nutcracker/"

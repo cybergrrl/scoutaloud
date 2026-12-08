@@ -5,6 +5,7 @@ description = "Orphaned at a young age at Christmas, Miranda finds a clue that c
 
 [taxonomies]
 xmas_genres = ["Drama", "TV Movie", "Romance", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/finding-father-christmas/"

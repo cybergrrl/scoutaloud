@@ -5,6 +5,7 @@ description = "A mysterious shopkeeper narrates four horror tales, each set duri
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/holiday-hell/"

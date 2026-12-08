@@ -5,6 +5,7 @@ description = "When a pair of feuding colleagues, Kyle and Jenna are thrown toge
 
 [taxonomies]
 xmas_genres = ["Romance", "Drama", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/babys-first-christmas/"

@@ -5,6 +5,7 @@ description = "The Whitmore family's cozy home life is disrupted one dark evenin
 
 [taxonomies]
 xmas_genres = ["Comedy", "Thriller", "Horror"]
+xmas_decades = ["1980s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/night-visitors-1987/"

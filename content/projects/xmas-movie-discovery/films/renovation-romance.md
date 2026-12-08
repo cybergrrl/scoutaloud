@@ -5,6 +5,7 @@ description = "When Chelsea is forced to go to New Hampshire during Christmas to
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Romance", "Comedy", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/renovation-romance/"

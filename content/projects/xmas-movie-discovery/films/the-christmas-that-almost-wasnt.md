@@ -5,6 +5,7 @@ description = "Sam Whipple, an attorney in once-upon-a-time-land, is startled to
 
 [taxonomies]
 xmas_genres = ["Fantasy", "Family", "Global"]
+xmas_decades = ["1960s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-christmas-that-almost-wasnt/"

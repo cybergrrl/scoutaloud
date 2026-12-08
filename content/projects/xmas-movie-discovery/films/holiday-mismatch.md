@@ -5,6 +5,7 @@ description = "New retiree Barb joins a Holiday Committee but clashes with long 
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance", "Family", "Hallmark"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/holiday-mismatch/"

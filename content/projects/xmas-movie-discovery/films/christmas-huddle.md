@@ -5,6 +5,7 @@ description = "The story of Cīrulīši -  a tight-knit family down on their luc
 
 [taxonomies]
 xmas_genres = ["Family", "Global"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-huddle/"

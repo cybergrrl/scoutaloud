@@ -5,6 +5,7 @@ description = "An estranged family are brought together for a final reunion at t
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/granny-krampus/"

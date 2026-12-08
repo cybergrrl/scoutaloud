@@ -5,6 +5,7 @@ description = "The inquisitive Mr Wraxhall discovers that a long-dead Swedish no
 
 [taxonomies]
 xmas_genres = ["Horror", "Mystery"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-ghost-story-for-christmas-count-magnus/"

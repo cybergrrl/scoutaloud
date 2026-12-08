@@ -5,6 +5,7 @@ description = "A pair of losers working at department store plan to rob the plac
 
 [taxonomies]
 xmas_genres = ["Comedy", "Fantasy", "Adventure", "Global"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/the-new-adventures-of-aladdin/"

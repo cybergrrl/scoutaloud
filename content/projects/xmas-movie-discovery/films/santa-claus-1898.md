@@ -5,6 +5,7 @@ description = "Santa arrives at a house on Christmas Eve to deliver his presents
 
 [taxonomies]
 xmas_genres = ["Family", "Fantasy"]
+xmas_decades = ["Before 1930"]
 
 [extra]
 film_url = "https://letterboxd.com/film/santa-claus-1898/"

@@ -5,6 +5,7 @@ description = "A woman returns home to deliver a 15-year-old love letter, discov
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Romance"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-second-chance-christmas-letter/"

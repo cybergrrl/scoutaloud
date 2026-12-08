@@ -5,6 +5,7 @@ description = "A bandleader tries to romance a dancer by sending her boyfriend, 
 
 [taxonomies]
 xmas_genres = ["Drama", "Oldies"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/dancers-in-the-dark/"

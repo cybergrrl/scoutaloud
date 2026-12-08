@@ -5,6 +5,7 @@ description = "A supernatural creature will stop at nothing in order to turn a f
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/jack-frost-2022/"

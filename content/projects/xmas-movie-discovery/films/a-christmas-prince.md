@@ -5,6 +5,7 @@ description = "When a reporter goes undercover as a nanny to get the inside scoo
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Royal Christmas"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-christmas-prince/"

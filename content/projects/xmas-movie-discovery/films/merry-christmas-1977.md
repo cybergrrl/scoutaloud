@@ -5,6 +5,7 @@ description = "Two men go to Warsaw to sell Christmas trees and meet old friends
 
 [taxonomies]
 xmas_genres = ["TV Movie", "Comedy", "Global"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/merry-christmas-1977/"

@@ -5,6 +5,7 @@ description = "After mis-hearing a radio broadcast about Santa canceling his Chr
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "Comedy", "TV Movie"]
+xmas_decades = ["1990s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/olive-the-other-reindeer/"

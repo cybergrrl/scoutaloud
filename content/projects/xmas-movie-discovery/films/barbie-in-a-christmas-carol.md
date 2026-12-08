@@ -5,6 +5,7 @@ description = "On Christmas Eve, Kelly is reluctant to go to a Christmas Eve bal
 
 [taxonomies]
 xmas_genres = ["Animation", "Family", "A Christmas Carol"]
+xmas_decades = ["2000s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/barbie-in-a-christmas-carol/"

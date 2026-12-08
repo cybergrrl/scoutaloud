@@ -5,6 +5,7 @@ description = "As Christmas approaches, Elizabeth Bennett, a New York event plan
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Hallmark"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/christmas-at-pemberley-manor/"

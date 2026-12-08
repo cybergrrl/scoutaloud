@@ -5,6 +5,7 @@ description = "Ebenezer Scrooge, the ultimate Victorian miser, hasn't a good wor
 
 [taxonomies]
 xmas_genres = ["Drama", "Fantasy", "Horror", "A Christmas Carol"]
+xmas_decades = ["1930s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/scrooge-1935/"

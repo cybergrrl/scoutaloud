@@ -5,6 +5,7 @@ description = "When bookish CIA researcher Joe Turner finds all his co-workers d
 
 [taxonomies]
 xmas_genres = ["Thriller", "Mystery"]
+xmas_decades = ["1970s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/three-days-of-the-condor/"

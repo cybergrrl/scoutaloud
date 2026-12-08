@@ -5,6 +5,7 @@ description = "As her Christmas Eve wedding draws near, Jennifer is visited by a
 
 [taxonomies]
 xmas_genres = ["Romance", "TV Movie", "Drama", "Fantasy", "Queer"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-new-york-christmas-wedding/"

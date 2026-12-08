@@ -5,6 +5,7 @@ description = "At a vacation winter lake house, seven high school seniors are at
 
 [taxonomies]
 xmas_genres = ["Horror"]
+xmas_decades = ["2010s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/dismembering-christmas/"

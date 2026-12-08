@@ -5,6 +5,7 @@ description = "Kevin, Nick, and Joe Jonas face a series of escalating obstacles 
 
 [taxonomies]
 xmas_genres = ["Comedy", "Music", "Musical"]
+xmas_decades = ["2020s"]
 
 [extra]
 film_url = "https://letterboxd.com/film/a-very-jonas-christmas-movie/"
