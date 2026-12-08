@@ -1,0 +1,4 @@
+{%- set films = get_section(path="projects/xmas-movie-discovery/films/_index.md") -%}
+[{% for film in films.pages %}
+{"title":{{ film.title | json_encode() | safe }},"year":{{ film.extra.year | default(value="null") }},"rating":{{ film.extra.average_rating | default(value="null") }},"url":{{ film.path | json_encode() | safe }},"poster":{% if film.extra.tmdb_poster_path and film.extra.tmdb_poster_path != "None" %}{{ film.extra.tmdb_poster_path | json_encode() | safe }}{% else %}null{% endif %},"genres":{{ film.taxonomies.xmas_genres | default(value=[]) | json_encode() | safe }}}{% if not loop.last %},{% endif %}
+{%- endfor %}]

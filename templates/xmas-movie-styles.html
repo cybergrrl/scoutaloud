@@ -395,6 +395,19 @@ main {
   text-align: center;
 }
 
+.movie-card__stars {
+  display: block;
+  width: fit-content;
+  margin: 0.4rem auto 0;
+  font-size: 1.1rem;
+  line-height: 1;
+  background: linear-gradient(90deg, #c85a3f calc(var(--stars) / 5 * 100%), transparent 0);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  -webkit-text-stroke: 1px #c85a3f;
+}
+
 /* Responsive padding for all xmas movie pages */
 @media (max-width: 768px) {
   main {
@@ -627,4 +640,100 @@ h3 {
   }
 }
 
+</style><style>
+[hidden] {
+  display: none !important;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+.list-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 2rem;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 3rem;
+  padding: 1.5rem;
+  background: rgba(244, 240, 234, 0.05);
+  border-radius: 12px;
+  border: 1px solid rgba(212, 197, 176, 0.15);
+}
+
+.list-controls__group {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.list-controls__label {
+  font-weight: 600;
+  color: var(--cream-tan);
+  font-size: 0.95rem;
+}
+
+.list-controls__select {
+  background: rgba(212, 197, 176, 0.15);
+  color: var(--cream-tan);
+  border: 1px solid rgba(212, 197, 176, 0.3);
+  padding: 0.6rem 2.5rem 0.6rem 1rem;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  font-family: 'Quicksand', sans-serif;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23d4c5b0' d='M6 9L1 4h10z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.8rem center;
+  min-width: 200px;
+}
+
+.list-controls__select:hover {
+  background-color: rgba(212, 197, 176, 0.25);
+  border-color: rgba(212, 197, 176, 0.5);
+}
+
+.list-controls__select:focus {
+  outline: 2px solid var(--cream-tan);
+  outline-offset: 2px;
+}
+
+.list-controls__select option {
+  background: var(--forest-dark);
+  color: var(--cream-light);
+  padding: 0.5rem;
+}
+
+.movie-grid:focus {
+  outline: none;
+}
+
+@media (max-width: 768px) {
+  .list-controls,
+  .list-controls__group {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.8rem;
+  }
+
+  .list-controls__label {
+    text-align: center;
+  }
+
+  .list-controls__select {
+    width: 100%;
+  }
+}
 </style>
