@@ -682,7 +682,8 @@ h3 {
   font-size: 0.95rem;
 }
 
-.list-controls__select {
+.list-controls__select,
+.list-controls__input {
   background: rgba(212, 197, 176, 0.15);
   color: var(--cream-tan);
   border: 1px solid rgba(212, 197, 176, 0.3);
@@ -700,14 +701,34 @@ h3 {
   min-width: 200px;
 }
 
-.list-controls__select:hover {
+.list-controls__select:hover,
+.list-controls__input:hover {
   background-color: rgba(212, 197, 176, 0.25);
   border-color: rgba(212, 197, 176, 0.5);
 }
 
-.list-controls__select:focus {
+.list-controls__select:focus,
+.list-controls__input:focus {
   outline: 2px solid var(--cream-tan);
   outline-offset: 2px;
+}
+
+.list-controls__input {
+  background-image: none;
+  padding-right: 1rem;
+  cursor: text;
+}
+
+.list-controls__input::placeholder {
+  color: var(--cream-tan);
+  opacity: 0.6;
+}
+
+.browse-empty {
+  grid-column: 1 / -1;
+  text-align: center;
+  color: var(--cream-tan);
+  font-size: 1.1rem;
 }
 
 .list-controls__select option {
@@ -732,7 +753,8 @@ h3 {
     text-align: center;
   }
 
-  .list-controls__select {
+  .list-controls__select,
+  .list-controls__input {
     width: 100%;
   }
 }

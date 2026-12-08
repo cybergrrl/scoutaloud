@@ -1,9 +1,12 @@
 const FILMS_PER_PAGE = 50;
+const SEARCH_DELAY_MS = 250;
 const POSTER_BASE_URL = "https://image.tmdb.org/t/p/w342";
 
 const filmsUrl = document.currentScript.dataset.filmsUrl;
 const grid = document.querySelector(".movie-grid");
 const controls = document.querySelector(".list-controls");
+const searchForm = document.querySelector("form[role='search']");
+const searchInput = document.querySelector("#title-search");
 const sortSelect = document.querySelector("#sort-select");
 const cardTemplate = document.querySelector("#movie-card-template");
 const statusRegion = document.querySelector("#browse-status");
@@ -11,9 +14,12 @@ const baseUrl = grid.dataset.baseUrl;
 const genre = grid.dataset.genre;
 
 const zolaCards = [...grid.children];
+const zolaPagePath = location.pathname;
 const zolaPagination = document.querySelector(".pagination");
+const noPagination = document.createComment("pagination");
 let shownPagination = zolaPagination;
 let filmsRequest;
+let searchTimer;
 
 const titleCollator = new Intl.Collator("en", { numeric: true, sensitivity: "base" });
 const byTitle = (a, b) => titleCollator.compare(a.title, b.title);
@@ -28,12 +34,23 @@ function byNumber(key, direction) {
 }
 
 const sorts = {
+  "": { compare: byTitle, label: "title, A to Z" },
   "title-desc": { compare: (a, b) => byTitle(b, a), label: "title, Z to A" },
   "year-desc": { compare: byNumber("year", -1), label: "year, newest first" },
   "year-asc": { compare: byNumber("year", 1), label: "year, oldest first" },
   "rating-desc": { compare: byNumber("rating", -1), label: "rating, highest first" },
   "rating-asc": { compare: byNumber("rating", 1), label: "rating, lowest first" },
 };
+
+function normaliseForSearch(text) {
+  return text
+    .normalize("NFD")
+    .replace(/\p{Diacritic}/gu, "")
+    .toLowerCase()
+    .replace(/[^\p{L}\p{N}\s]/gu, "")
+    .replace(/\s+/g, " ")
+    .trim();
+}
 
 function loadFilms() {
   filmsRequest ??= fetch(filmsUrl)
@@ -42,19 +59,26 @@ function loadFilms() {
       return response.text();
     })
     // Trims the live-reload script that `zola serve` appends to HTML responses.
-    .then((text) => JSON.parse(text.slice(0, text.lastIndexOf("]") + 1)));
+    .then((text) => JSON.parse(text.slice(0, text.lastIndexOf("]") + 1)))
+    .then((films) => films.map((film) => ({ ...film, searchTitle: normaliseForSearch(film.title) })));
   return filmsRequest;
 }
 
 function readUrlState() {
   const params = new URLSearchParams(location.search);
-  const sort = sorts[params.get("sort")] ? params.get("sort") : "";
+  const sort = params.get("sort") in sorts ? params.get("sort") : "";
+  const query = params.get("q") ?? "";
   const page = Math.max(1, parseInt(params.get("page"), 10) || 1);
-  return { sort, page };
+  return { query, sort, page };
 }
 
-function urlFor(sort, page) {
-  return `${baseUrl}?sort=${sort}&page=${page}`;
+function urlFor({ query, sort, page }) {
+  const params = new URLSearchParams();
+  if (query) params.set("q", query);
+  if (sort) params.set("sort", sort);
+  if (page > 1) params.set("page", page);
+  const search = params.toString();
+  return search ? `${baseUrl}?${search}` : baseUrl;
 }
 
 function element(tag, className, text) {
@@ -82,23 +106,24 @@ function createCard(film) {
   return card;
 }
 
-function pageLink(sort, page, className, text) {
+function pageLink(state, page, className, text) {
   const link = element("a", className, text);
-  link.href = urlFor(sort, page);
+  link.href = urlFor({ ...state, page });
   link.dataset.page = page;
   return link;
 }
 
-function stepButton(sort, page, enabled, direction) {
+function stepButton(state, page, enabled, direction) {
   const className = `pagination-btn ${direction === "previous" ? "prev-btn" : "next-btn"}`;
-  const button = enabled ? pageLink(sort, page, className) : element("span", `${className} disabled`);
+  const button = enabled ? pageLink(state, page, className) : element("span", `${className} disabled`);
   const arrow = element("span", "arrow", direction === "previous" ? "←" : "→");
   if (direction === "previous") button.append(arrow, " Previous");
   else button.append("Next ", arrow);
   return button;
 }
 
-function buildPagination(sort, current, pageCount, filmsOnPage) {
+function buildPagination(state, pageCount, filmsOnPage) {
+  const current = state.page;
   const nav = element("nav", "pagination");
   nav.setAttribute("aria-label", "Page navigation");
   nav.dataset.browsePagination = "";
@@ -112,7 +137,7 @@ function buildPagination(sort, current, pageCount, filmsOnPage) {
 
   const numbers = element("div", "page-numbers");
   const addNumber = (page) =>
-    numbers.append(page === current ? element("span", "page-number current", page) : pageLink(sort, page, "page-number", page));
+    numbers.append(page === current ? element("span", "page-number current", page) : pageLink(state, page, "page-number", page));
 
   if (current > 3) {
     addNumber(1);
@@ -126,9 +151,9 @@ function buildPagination(sort, current, pageCount, filmsOnPage) {
 
   const pageControls = element("div", "pagination-controls");
   pageControls.append(
-    stepButton(sort, current - 1, current > 1, "previous"),
+    stepButton(state, current - 1, current > 1, "previous"),
     numbers,
-    stepButton(sort, current + 1, current < pageCount, "next"),
+    stepButton(state, current + 1, current < pageCount, "next"),
   );
 
   nav.append(info, pageControls);
@@ -140,12 +165,21 @@ function showPagination(pagination) {
   shownPagination = pagination;
 }
 
-async function render({ sort, page }, moveFocus) {
-  sortSelect.value = sort;
+function describe({ query, sort }, matchCount, page, pageCount) {
+  const position = `sorted by ${sorts[sort].label}, page ${page} of ${pageCount}`;
+  if (!query) return position.charAt(0).toUpperCase() + position.slice(1);
+  if (matchCount === 0) return `No movies match "${query}"`;
+  return `${matchCount} movies match "${query}", ${position}`;
+}
 
-  if (!sort) {
+async function render(state, moveFocus) {
+  if (sortSelect.value !== state.sort) sortSelect.value = state.sort;
+  if (document.activeElement !== searchInput && searchInput.value !== state.query) searchInput.value = state.query;
+
+  if (!state.query && !state.sort) {
     grid.replaceChildren(...zolaCards);
     showPagination(zolaPagination);
+    statusRegion.textContent = "";
     return;
   }
 
@@ -154,20 +188,27 @@ async function render({ sort, page }, moveFocus) {
     films = await loadFilms();
   } catch {
     filmsRequest = undefined;
-    sortSelect.value = "";
-    statusRegion.textContent = "Sorry, sorting is unavailable right now.";
+    statusRegion.textContent = "Sorry, searching and sorting are unavailable right now.";
     return;
   }
 
-  const matching = genre ? films.filter((film) => film.genres.includes(genre)) : films;
-  const sorted = [...matching].sort(sorts[sort].compare);
+  const searchTerm = normaliseForSearch(state.query);
+  const matching = films.filter(
+    (film) => (!genre || film.genres.includes(genre)) && (!searchTerm || film.searchTitle.includes(searchTerm)),
+  );
+  const sorted = matching.sort(sorts[state.sort].compare);
   const pageCount = Math.max(1, Math.ceil(sorted.length / FILMS_PER_PAGE));
-  const current = Math.min(page, pageCount);
-  const shown = sorted.slice((current - 1) * FILMS_PER_PAGE, current * FILMS_PER_PAGE);
+  const page = Math.min(state.page, pageCount);
+  const shown = sorted.slice((page - 1) * FILMS_PER_PAGE, page * FILMS_PER_PAGE);
 
-  grid.replaceChildren(...shown.map(createCard));
-  showPagination(buildPagination(sort, current, pageCount, shown.length));
-  statusRegion.textContent = `Sorted by ${sorts[sort].label}, page ${current} of ${pageCount}`;
+  if (shown.length) {
+    grid.replaceChildren(...shown.map(createCard));
+    showPagination(buildPagination({ ...state, page }, pageCount, shown.length));
+  } else {
+    grid.replaceChildren(element("p", "browse-empty", `No movies match "${state.query}".`));
+    showPagination(noPagination);
+  }
+  statusRegion.textContent = describe(state, matching.length, page, pageCount);
 
   if (moveFocus) {
     controls.scrollIntoView({ block: "start" });
@@ -175,13 +216,41 @@ async function render({ sort, page }, moveFocus) {
   }
 }
 
-sortSelect.addEventListener("change", () => {
-  if (!sortSelect.value) {
+function currentControlsState() {
+  return { query: searchInput.value.trim(), sort: sortSelect.value, page: 1 };
+}
+
+function applySearch() {
+  clearTimeout(searchTimer);
+  const state = currentControlsState();
+  if (state.query === readUrlState().query) return;
+  if (!state.query && !state.sort && zolaPagePath !== baseUrl) {
     location.assign(baseUrl);
     return;
   }
-  history.pushState(null, "", urlFor(sortSelect.value, 1));
-  render(readUrlState(), true);
+  const startingSearch = !readUrlState().query;
+  history[startingSearch ? "pushState" : "replaceState"](null, "", urlFor(state));
+  render(state, false);
+}
+
+searchInput.addEventListener("input", () => {
+  clearTimeout(searchTimer);
+  searchTimer = setTimeout(applySearch, SEARCH_DELAY_MS);
+});
+
+searchForm.addEventListener("submit", (event) => {
+  event.preventDefault();
+  applySearch();
+});
+
+sortSelect.addEventListener("change", () => {
+  const state = currentControlsState();
+  if (!state.query && !state.sort) {
+    location.assign(baseUrl);
+    return;
+  }
+  history.pushState(null, "", urlFor(state));
+  render(state, true);
 });
 
 document.addEventListener("click", (event) => {
@@ -194,7 +263,7 @@ document.addEventListener("click", (event) => {
 
 window.addEventListener("popstate", () => render(readUrlState(), false));
 
-document.querySelectorAll("[data-sort-control]").forEach((el) => (el.hidden = false));
+document.querySelectorAll("[data-browse-control]").forEach((el) => (el.hidden = false));
 
 const initialState = readUrlState();
-if (initialState.sort) render(initialState, false);
+if (initialState.query || initialState.sort) render(initialState, false);
