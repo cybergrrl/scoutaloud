@@ -59,25 +59,20 @@
           </div>
         </div>
         {% endif %}
+      </div>
+    </div>
 
+    <div class="film-info">
+      <div class="film-header">
+        <h1 class="film-title">{{ page.title }}</h1>
         {% if page.extra.average_rating %}
-        <div class="tombstone-section tombstone-rating">
+        <div class="film-rating">
           <span class="tombstone-label">Letterboxd Rating</span>
           <span class="sr-only">{{ page.extra.average_rating }} out of 5</span>
           <div class="rating-stars" aria-hidden="true">
-            {% set rating = page.extra.average_rating %}
-            {% set full_stars = rating | round(method="floor") %}
-            {% set decimal = rating - full_stars %}
-            {% if decimal < 0.25 %}
-              {% set display_stars = full_stars %}
-              {% set has_half = false %}
-            {% elif decimal <= 0.75 %}
-              {% set display_stars = full_stars %}
-              {% set has_half = true %}
-            {% else %}
-              {% set display_stars = full_stars + 1 %}
-              {% set has_half = false %}
-            {% endif %}
+            {% set rounded_to_half = (page.extra.average_rating * 2) | round / 2 %}
+            {% set display_stars = rounded_to_half | round(method="floor") %}
+            {% set has_half = rounded_to_half > display_stars %}
             {% for i in range(end=5) %}
               {% if i < display_stars %}
                 <span class="star filled">★</span>
@@ -91,10 +86,6 @@
         </div>
         {% endif %}
       </div>
-    </div>
-
-    <div class="film-info">
-      <h1 class="film-title">{{ page.title }}</h1>
       
       <p class="film-description">{{ page.description | safe }}</p>
 
@@ -108,12 +99,15 @@
       <div class="film-detail cast-section">
         <strong>Cast:</strong>
         <div class="cast-list">
-          {{ page.extra.cast[:10] | join(sep=", ") }}{% if page.extra.cast | length > 10 %}, and {{ page.extra.cast | length - 10 }} more{% endif %}
+          {{ page.extra.cast | join(sep=", ") }}{% if page.extra.cast_count > 10 %}, and {{ page.extra.cast_count - 10 }} more{% endif %}
         </div>
       </div>
       {% endif %}
 
-      <a class="letterboxd-link" href="{{ page.extra.film_url }}" target="_blank" rel="noopener">View on Letterboxd →</a>
+      <nav class="film-links" aria-label="External links">
+        <a class="film-links__link" href="{{ page.extra.film_url }}" target="_blank" rel="noopener">View on Letterboxd →</a>
+        <a class="film-links__link" href="https://www.themoviedb.org/{{ page.extra.tmdb_type }}/{{ page.extra.tmdb_id }}" target="_blank" rel="noopener">View on TMDB →</a>
+      </nav>
     </div>
   </div>
 </div>
@@ -234,18 +228,6 @@
   font-weight: 500;
 }
 
-.sr-only {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  padding: 0;
-  margin: -1px;
-  overflow: hidden;
-  clip: rect(0, 0, 0, 0);
-  white-space: nowrap;
-  border-width: 0;
-}
-
 .tombstone-item {
   display: flex;
   flex-direction: column;
@@ -266,19 +248,27 @@
   font-weight: 500;
 }
 
-.tombstone-rating {
+.film-header {
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
 }
 
-.tombstone-rating .rating-stars {
-  margin: 0.5rem 0;
+.film-rating {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
 }
 
-.tombstone-rating .rating-number {
-  font-size: 1.1rem;
-  margin-top: 0.5rem;
+.film-rating .tombstone-label {
+  font-size: 0.85rem;
+}
+
+.film-rating .star {
+  font-size: 1.75rem;
 }
 
 .film-info {
@@ -288,7 +278,7 @@
 
 .film-title {
   color: var(--burgundy-deep);
-  margin: 0 0 1rem 0;
+  margin: 0;
   font-size: 2.25rem;
   font-weight: 400;
   line-height: 1.1;
@@ -383,9 +373,15 @@
   color: var(--burgundy-deep);
 }
 
-.letterboxd-link {
-  display: inline-block;
+.film-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
   margin-top: 1rem;
+}
+
+.film-links__link {
+  display: inline-block;
   color: var(--cream-light);
   text-decoration: none;
   font-weight: 600;
@@ -397,12 +393,12 @@
   box-shadow: 0 2px 8px rgba(93, 46, 38, 0.3);
 }
 
-.letterboxd-link:focus {
+.film-links__link:focus {
   outline: 2px solid var(--burgundy-deep);
   outline-offset: 2px;
 }
 
-.letterboxd-link:hover {
+.film-links__link:hover {
   background: var(--terracotta);
   transform: translateY(-2px);
   box-shadow: 0 4px 12px rgba(93, 46, 38, 0.4);

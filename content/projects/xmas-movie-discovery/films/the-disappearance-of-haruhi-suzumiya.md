@@ -1,0 +1,24 @@
++++
+title = "The Disappearance of Haruhi Suzumiya"
+template = "xmas-movie-page.html"
+description = "A week before Christmas, Kyon wakes up in a world where the SOS Brigade doesn't exist. Mikuru and Yuki don't recognize him, and Haruhi and Itsuki seem to have vanished."
+
+[taxonomies]
+xmas_genres = ["Animation", "Science Fiction", "Mystery", "Drama", "Global"]
+xmas_decades = ["2010s"]
+
+[extra]
+film_url = "https://letterboxd.com/film/the-disappearance-of-haruhi-suzumiya/"
+tmdb_type = "movie"
+tmdb_id = "36865"
+tmdb_poster_path = "/x52WmUnfpB2AB0YUNGWJZaRzcBx.jpg"
+year = 2010
+director = "Yasuhiro Takemoto, Tatsuya Ishihara"
+runtime = 162
+countries = ["Japan"]
+original_language = "Japanese"
+spoken_languages = ["Japanese"]
+average_rating = 4.27
+cast = ["Tomokazu Sugita", "Aya Hirano", "Minori Chihara", "Yuko Goto", "Daisuke Ono", "Natsuko Kuwatani", "Yuki Matsuoka", "Minoru Shiraishi", "Megumi Matsumoto", "Sayaka Aoki"]
+cast_count = 10
++++

@@ -6,29 +6,24 @@
 <div class="content-standard">
   <div class="hero-section">
     <h1>{{ term.name | title }}</h1>
-    <p class="subtitle">There are {{ term.pages | length }} festive {{ term.name | lower }} movies.</p>
+    <p class="subtitle">{% block subtitle %}There are {{ term.pages | length }} festive {{ term.name | lower }} movies.{% endblock subtitle %}</p>
   </div>
   <p class="breadcrumb"><a href="/projects/xmas-movie-discovery/">← Back to all movies</a></p>
 
-  <div class="movie-grid">
+  {% set current_genre = "" %}
+  {% set current_decade = "" %}
+  {% if taxonomy.name == "xmas_genres" %}{% set current_genre = term.name %}{% else %}{% set current_decade = term.name %}{% endif %}
+  {% include "xmas-movie-list-controls.html" %}
+
+  <div class="movie-grid" tabindex="-1" data-base-url="{{ term.path }}">
   {% for page in paginator.pages %}
-    <div class="movie-card">
-      <a href="{{ page.permalink }}" class="movie-link">
-        <div class="poster-wrapper">
-          {% if page.extra.tmdb_poster_path and page.extra.tmdb_poster_path != "None" %}
-          <img class="movie-poster" src="https://image.tmdb.org/t/p/w342/{{ page.extra.tmdb_poster_path }}" alt="{{ page.title }} poster">
-          {% else %}
-          <img class="movie-poster" src="/projects/xmas-movie-discovery/xmas-placeholder.svg" alt="{{ page.title }} poster">
-          {% endif %}
-        </div>
-        <h3 class="movie-title">{{ page.title }}</h3>
-      </a>
-    </div>
+    {{<movie_card url={page.permalink} title={page.title} poster_path={page.extra.tmdb_poster_path or ""} rating={page.extra.average_rating or 0} />}}
   {% endfor %}
 </div>
 
 {% set base_url = term.permalink %}
 {% include "xmas-movie-pagination.html" %}
+{% include "xmas-movie-browse-assets.html" %}
 </div>
 {% endblock content %}
 

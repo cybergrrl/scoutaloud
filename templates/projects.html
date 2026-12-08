@@ -13,12 +13,7 @@
         {% set subsec = get_section(path=subsection) %}
         <div class="listing__item">
             <h3>
-                {% if subsec.title == "Xmas Movie Discovery" %}
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"></path>
-                    <path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"></path>
-                </svg>
-                {% endif %}
+                {% if subsec.title == "Xmas Movie Discovery" %}{% include "xmas-project-icon.html" %}{% endif %}
                 <a href="{{ subsec.permalink }}">{{ subsec.title }}</a>
             </h3>
             {% if subsec.description %}
@@ -29,7 +24,10 @@
     {# List pages directly under this section #}
     {% for page in section.pages %}
         <div class="listing__item">
-            <h3><a href="{{ page.permalink }}">{{ page.title }}</a></h3>
+            <h3>
+                {% if page.extra.xmas %}{% include "xmas-project-icon.html" %}{% endif %}
+                <a href="{{ page.extra.external_url or page.permalink }}">{{ page.title }}</a>
+            </h3>
             {% if page.description %}
                 <p>{{ page.description }}</p>
             {% endif %}

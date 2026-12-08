@@ -1,0 +1,24 @@
++++
+title = "Swept Up by Christmas"
+template = "xmas-movie-page.html"
+description = "An antique seller and a cleaner clash over how to downsize a magnificent estate right before Christmas. As the two uncover the house’s treasures, they find a way to reconnect the reclusive owner with his own Christmases past."
+
+[taxonomies]
+xmas_genres = ["TV Movie", "Romance", "Hallmark"]
+xmas_decades = ["2020s"]
+
+[extra]
+film_url = "https://letterboxd.com/film/swept-up-by-christmas/"
+tmdb_type = "movie"
+tmdb_id = "746478"
+tmdb_poster_path = "/lOMggLnPGHoDHPEYS8Xr39lTVqb.jpg"
+year = 2020
+director = "Philippe Gagnon"
+runtime = 80
+countries = ["United States"]
+original_language = "English"
+spoken_languages = ["English"]
+average_rating = 2.85
+cast = ["Lindy Booth", "Justin Bruening", "Jillian Harris", "Jessica Abruzzese", "Tristan D. Lalla", "Vlasta Vrana", "Jane Wheeler", "Frank Schorpion", "Bruce Dinsmore", "Holly Gauthier-Frankel"]
+cast_count = 13
++++

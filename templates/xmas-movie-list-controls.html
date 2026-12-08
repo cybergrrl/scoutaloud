@@ -1,0 +1,44 @@
+<div class="list-controls" data-home-url="/projects/xmas-movie-discovery/" hidden>
+  <form class="list-controls__search" role="search">
+    <label for="title-search" class="sr-only">Search movie titles</label>
+    <input type="search" id="title-search" class="list-controls__input" placeholder="Search movie titles…" autocomplete="off">
+  </form>
+  <div class="list-controls__row">
+    <div class="list-controls__group" role="group" aria-labelledby="filter-label">
+      <span id="filter-label" class="list-controls__label">Filter</span>
+      <label for="genre-select" class="sr-only">Genre</label>
+      <select id="genre-select" class="list-controls__select">
+        <option value="">All genres</option>
+        {% set genres = get_taxonomy(kind="xmas_genres") %}
+        {% for genre in genres.items %}
+          {% set_global count = genre.pages | length %}
+          {% if current_decade %}
+            {% set_global count = 0 %}
+            {% for film in genre.pages %}{% if film.taxonomies.xmas_decades is containing(pat=current_decade) %}{% set_global count = count + 1 %}{% endif %}{% endfor %}
+          {% endif %}
+          {% if count > 0 %}
+          <option value="{{ genre.name }}" data-path="{{ genre.path }}"{% if genre.name == current_genre %} selected{% endif %}>{{ genre.name | title }} ({{ count }})</option>
+          {% endif %}
+        {% endfor %}
+      </select>
+      <label for="decade-select" class="sr-only">Decade</label>
+      <select id="decade-select" class="list-controls__select">
+        <option value="">All decades</option>
+        {% set decades = get_taxonomy(kind="xmas_decades") %}
+        {% for decade in decades.items %}{% if decade.name == "Before 1930" %}{% include "xmas-movie-decade-option.html" %}{% endif %}{% endfor %}
+        {% for decade in decades.items | sort(attribute="name") %}{% if decade.name != "Before 1930" %}{% include "xmas-movie-decade-option.html" %}{% endif %}{% endfor %}
+      </select>
+    </div>
+    <div class="list-controls__group">
+      <label for="sort-select" class="list-controls__label">Sort</label>
+      <select id="sort-select" class="list-controls__select">
+        <option value="">Title (A–Z)</option>
+        <option value="title-desc">Title (Z–A)</option>
+        <option value="year-desc">Year (newest)</option>
+        <option value="year-asc">Year (oldest)</option>
+        <option value="rating-desc">Rating (highest)</option>
+        <option value="rating-asc">Rating (lowest)</option>
+      </select>
+    </div>
+  </div>
+</div>

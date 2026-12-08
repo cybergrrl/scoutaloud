@@ -1,0 +1,24 @@
++++
+title = "Christmas in Harmony"
+template = "xmas-movie-page.html"
+description = "Harmony is tricked into auditioning for the Holiday Chorus — directed by an ex-boyfriend. By Christmas Eve, they could be harmonizing in the key of love."
+
+[taxonomies]
+xmas_genres = ["Comedy", "Romance", "TV Movie", "Drama", "Hallmark"]
+xmas_decades = ["2020s"]
+
+[extra]
+film_url = "https://letterboxd.com/film/christmas-in-harmony/"
+tmdb_type = "movie"
+tmdb_id = "874220"
+tmdb_poster_path = "/gf5hz6scIOfMj4VogPqxHaRFAre.jpg"
+year = 2021
+director = "Rusty Cundieff"
+runtime = 84
+countries = ["United States"]
+original_language = "English"
+spoken_languages = ["English"]
+average_rating = 2.94
+cast = ["Ashleigh Murray", "Luke James", "Loretta Devine", "Michelle Williams", "Basil Wallace", "Brian Patrick Whitted", "Tia Streaty", "Phillip Simon Lynch", "Hannah Black", "Ashley Tru Ward"]
+cast_count = 18
++++

@@ -1,0 +1,24 @@
++++
+title = "Who Killed Santa? A Murderville Murder Mystery"
+template = "xmas-movie-page.html"
+description = "A holiday-hating detective is forced to solve a murder — and save Christmas — with help from famous trainees who must improv their way through the case."
+
+[taxonomies]
+xmas_genres = ["Comedy", "Crime", "TV Movie"]
+xmas_decades = ["2020s"]
+
+[extra]
+film_url = "https://letterboxd.com/film/who-killed-santa-a-murderville-murder-mystery/"
+tmdb_type = "movie"
+tmdb_id = "1050266"
+tmdb_poster_path = "/ycy6Ks6Ort2k3A8VQKgEsJkJbp8.jpg"
+year = 2022
+director = "Laura Murphy"
+runtime = 53
+countries = ["United States", "United Kingdom"]
+original_language = "English"
+spoken_languages = ["English"]
+average_rating = 3.37
+cast = ["Will Arnett", "Jason Bateman", "Maya Rudolph", "Pete Davidson", "Sean Hayes", "Tawny Newsome", "Lilan Bowden", "Kurt Braunohler", "Eliza Coupe", "Courtney Parchman"]
+cast_count = 17
++++

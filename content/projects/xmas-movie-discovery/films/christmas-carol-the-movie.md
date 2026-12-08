@@ -1,0 +1,24 @@
++++
+title = "Christmas Carol: The Movie"
+template = "xmas-movie-page.html"
+description = "Warned by the ghost of his old business partner Marley that his sins would lead to punishment in the afterlife, the cruel and greedy Scrooge is visited by the Ghosts of Christmas Past, Present and Future to show him how the course of his life led him to where he is - and where it will lead if he doesn't change his ways."
+
+[taxonomies]
+xmas_genres = ["Animation", "Family", "Drama", "A Christmas Carol"]
+xmas_decades = ["2000s"]
+
+[extra]
+film_url = "https://letterboxd.com/film/christmas-carol-the-movie/"
+tmdb_type = "movie"
+tmdb_id = "35257"
+tmdb_poster_path = "/38NCcPC1zJ6hzQYvzPor5uguvDs.jpg"
+year = 2001
+director = "Jimmy T. Murakami"
+runtime = 81
+countries = ["United Kingdom", "Germany", "Belgium", "United States"]
+original_language = "English"
+spoken_languages = ["English"]
+average_rating = 2.4
+cast = ["Simon Callow", "Kate Winslet", "Nicolas Cage", "Jane Horrocks", "Michael Gambon", "Rhys Ifans", "Juliet Stevenson", "Robert Llewellyn", "Iain Jones", "Colin McFarlane"]
+cast_count = 16
++++

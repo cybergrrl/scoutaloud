@@ -1,0 +1,24 @@
++++
+title = "The Elf"
+template = "xmas-movie-page.html"
+description = "Nick is haunted by night terrors stemming from a tragic murder he saw when he was young. After inheriting an old toy shop, he discovers a cursed elf doll sealed inside an ancient chest with a naughty list of his family's names written on it. He soon discovers the elf's evil secret."
+
+[taxonomies]
+xmas_genres = ["Horror"]
+xmas_decades = ["2010s"]
+
+[extra]
+film_url = "https://letterboxd.com/film/the-elf/"
+tmdb_type = "movie"
+tmdb_id = "485906"
+tmdb_poster_path = "/tzzISeHwvV7WtJjZyzL0xAhQXwi.jpg"
+year = 2016
+director = "Tristan Price"
+runtime = 91
+countries = ["United States"]
+original_language = "English"
+spoken_languages = ["English"]
+average_rating = 1.78
+cast = ["Natassia Halabi", "Gabriel Miller", "Lisa May", "Lassiter Holmes", "Les Best", "Viviana Ozuna", "Joseph Daniel Ellis", "Loren Haskins", "Leo Garza", "Amy Jo Guthrie"]
+cast_count = 14
++++
