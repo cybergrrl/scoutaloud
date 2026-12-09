@@ -10,7 +10,7 @@
 ## Set up locally
 
 ```sh
-brew install zola   # check: zola --version  → should be 0.23.6
+mise install        # installs the pinned Zola version
 zola serve          # http://127.0.0.1:1111
 zola serve --drafts # include draft posts
 ```
@@ -53,7 +53,7 @@ Three, each a folder in `content/` with an `_index.md`. The nav is hardcoded in 
 
 ## Taxonomies
 
-Declared once in `config.toml`: `tags`, `categories` (both for the blog), and `xmas_genres` (Christmas-movies section only). Each generates term pages at `/tags/<term>/` etc., rendered as pills on post cards and post pages.
+Declared once in `config.toml`: `tags` and `categories`, both for the blog. Each generates term pages at `/tags/<term>/` etc., rendered as pills on post cards and post pages.
 
 In practice: use **tags** freely, keep casing consistent (`books` and `Books` are two different pages). **categories** are wired up but left empty; only start using them if a small fixed set of broad buckets would help.
 

@@ -13,7 +13,6 @@
         {% set subsec = get_section(path=subsection) %}
         <div class="listing__item">
             <h3>
-                {% if subsec.title == "Xmas Movie Discovery" %}{% include "xmas-project-icon.html" %}{% endif %}
                 <a href="{{ subsec.permalink }}">{{ subsec.title }}</a>
             </h3>
             {% if subsec.description %}

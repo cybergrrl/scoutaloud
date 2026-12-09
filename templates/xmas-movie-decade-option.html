@@ -1,8 +1,0 @@
-{% set_global count = decade.pages | length %}
-{% if current_genre %}
-  {% set_global count = 0 %}
-  {% for film in decade.pages %}{% if film.taxonomies.xmas_genres is containing(pat=current_genre) %}{% set_global count = count + 1 %}{% endif %}{% endfor %}
-{% endif %}
-{% if count > 0 %}
-<option value="{{ decade.name }}" data-path="{{ decade.path }}"{% if decade.name == current_decade %} selected{% endif %}>{{ decade.name }} ({{ count }})</option>
-{% endif %}

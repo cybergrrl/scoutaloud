@@ -19,3 +19,18 @@ command = "zola build --base-url $DEPLOY_PRIME_URL"
 
 [context.branch-deploy]
 command = "zola build --base-url $DEPLOY_PRIME_URL"
+
+[[redirects]]
+from = "/projects/xmas-movie-discovery/*"
+to = "https://christmas-films.netlify.app/:splat"
+status = 301
+
+[[redirects]]
+from = "/xmas-genres/*"
+to = "https://christmas-films.netlify.app/genres/:splat"
+status = 301
+
+[[redirects]]
+from = "/xmas-decades/*"
+to = "https://christmas-films.netlify.app/decades/:splat"
+status = 301
